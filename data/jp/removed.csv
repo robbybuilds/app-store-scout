@@ -1,8 +1,10 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-299081353,AllSubway,carmat,Travel,top-paid,6003,36,2026-11-26,2026-11-27,,
-6736971742,Health Partner: Daily Wellness,"Shanghai Kenige Trade Co., Ltd.",Health & Fitness,top-grossing,6013,52,2026-11-22,2026-11-27,,
-862773459,Noisli,Noisli Labs UG (haftungsbeschraenkt),Health & Fitness,top-paid,6013,59,2026-11-26,2026-11-27,,
-6757209828,Money Tracker: Budget Manager,Pham Thi Hong Nhung,Finance,top-grossing,6015,83,2026-11-24,2026-11-27,,
+6755757265,寝息プレーヤー,MASAHIRO HIRAGA,Health & Fitness,top-paid,6013,19,2026-11-19,2026-11-28,,
+6814215783,SimpleAINR,康行 Nagasima,Photo & Video,top-paid,6008,99,2026-11-17,2026-11-28,,
+299081353,AllSubway,carmat,Travel,top-paid,6003,36,2026-11-26,2026-11-27,2026-11-28,
+6736971742,Health Partner: Daily Wellness,"Shanghai Kenige Trade Co., Ltd.",Health & Fitness,top-grossing,6013,52,2026-11-22,2026-11-27,2026-11-28,
+862773459,Noisli,Noisli Labs UG (haftungsbeschraenkt),Health & Fitness,top-paid,6013,59,2026-11-26,2026-11-27,2026-11-28,
+6757209828,Money Tracker: Budget Manager,Pham Thi Hong Nhung,Finance,top-grossing,6015,83,2026-11-24,2026-11-27,2026-11-28,
 883994808,Fine° Rise,Yoshihiko Eto,Weather,top-paid,6001,21,2026-11-25,2026-11-26,2026-11-27,
 6763365337,Find My,Georgy Natsvlishvili,Developer Tools,top-grossing,6026,40,2026-11-25,2026-11-26,2026-11-27,
 295106691,State Quiz,Piet Jonas,Games,top-paid,7018,41,2026-11-25,2026-11-26,2026-11-27,
@@ -33,7 +35,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6449959160,Trial Car Driving - Car Crash,Ngoc vinh trading service company limited,Games,top-free,7013,91,2026-11-10,2026-11-25,2026-11-26,
 6636543626,2段階認証・Authenticatorアプリ,FLOOMIX LTD,Utilities,top-grossing,6002,21,2026-11-22,2026-11-24,2026-11-25,
 6804561823,Beluni,Jonathan David Evans,Graphics & Design,top-grossing,6027,21,2026-11-22,2026-11-24,2026-11-25,
-388837069,Solitaire Favourites,Mastersoft,Games,top-paid,7009,24,2026-11-21,2026-11-24,2026-11-25,
+388837069,Solitaire Favourites,Mastersoft,Games,top-paid,7009,24,2026-11-21,2026-11-24,2026-11-25,2026-11-28
 6479545461,Seeya,宇华 高,Food & Drink,top-grossing,6023,52,2026-11-22,2026-11-24,2026-11-25,
 6820876045,"Trekly,",Max Parker,Travel,top-grossing,6003,57,2026-11-22,2026-11-24,2026-11-25,
 6828439581,Pixlet.,STIVO TECH LTD EOOD,Graphics & Design,top-free,6027,62,2026-11-22,2026-11-24,2026-11-25,

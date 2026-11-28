@@ -1,6 +1,6 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-862773459,Noisli,Noisli Labs UG (haftungsbeschraenkt),Health & Fitness,top-paid,6013,38,2026-11-26,2026-11-27,,
-6739747450,BeFreed : Plus intelligent,"beFreed, Inc",Book,top-grossing,6018,44,2026-11-22,2026-11-27,,
+862773459,Noisli,Noisli Labs UG (haftungsbeschraenkt),Health & Fitness,top-paid,6013,38,2026-11-26,2026-11-27,2026-11-28,
+6739747450,BeFreed : Plus intelligent,"beFreed, Inc",Book,top-grossing,6018,44,2026-11-22,2026-11-27,2026-11-28,
 1539971192,Afrique Media,Arole Kenfack,News,top-paid,6009,1,2026-11-25,2026-11-26,2026-11-27,
 6763365337,Find My,Georgy Natsvlishvili,Developer Tools,top-grossing,6026,6,2026-11-25,2026-11-26,2026-11-27,
 813187935,Menu Semaines - Planifiez votre cuisine avec votre livre de recettes personnelles - iPhone Edition,Organize Tech Labs AB,Food & Drink,top-paid,6023,17,2026-11-25,2026-11-26,2026-11-27,
@@ -34,7 +34,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6833670326,PolyBuzz • Fate Cards,Erlangga Putrawan,Book,top-free,6018,82,2026-11-22,2026-11-24,2026-11-25,
 583728698,Assistant de jeux de lettres,Diagonal SAS,Games,top-grossing,7019,83,2026-11-22,2026-11-24,2026-11-25,
 287658146,Dictionnaire Allemand PONS,PONS Langenscheidt GmbH,Reference,top-paid,6006,84,2026-11-22,2026-11-24,2026-11-25,
-388837069,Solitaire Favourites,Mastersoft,Games,top-paid,7005,87,2026-11-22,2026-11-24,2026-11-25,
+388837069,Solitaire Favourites,Mastersoft,Games,top-paid,7005,87,2026-11-22,2026-11-24,2026-11-25,2026-11-28
 6804561823,Beluni,Jonathan David Evans,Graphics & Design,top-grossing,6027,92,2026-11-22,2026-11-24,2026-11-25,
 1138034723,Jumping Horses Champions 2,Lucas Ferreira Franca,Games,top-paid,7016,94,2026-11-22,2026-11-24,2026-11-25,
 6828467823,Dunovi,Nguyen Xuan Mai,Graphics & Design,top-free,6027,50,2026-11-15,2026-11-22,2026-11-24,
@@ -160,6 +160,6 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 595972982,Greeting Cards App - Pro,Sublime applications pty limited,Social Networking,top-paid,6005,87,2026-11-04,2026-11-11,2026-11-12,
 814977594,Surgeon Simulator,Infogrames LLC,Games,top-paid,7014,94,2026-11-03,2026-11-11,2026-11-12,
 6472889123,Blackjack Strategy Training,"NT2 Gaming, LLC",Games,top-paid,7006,96,2026-11-05,2026-11-11,2026-11-12,
-6444051455,Message texte privé sécurisé,ibrahim karagz,Social Networking,top-paid,6005,97,2026-11-09,2026-11-11,2026-11-12,
+6444051455,Message texte privé sécurisé,ibrahim karagz,Social Networking,top-paid,6005,97,2026-11-09,2026-11-11,2026-11-12,2026-11-28
 6811792557,Bobo - GO Chat | Video，Talk,GRAYSON PARKER,Lifestyle,top-grossing,6012,97,2026-11-05,2026-11-11,2026-11-12,
 6770487378,Vrefix Studio,"Beijing Liushui Technology Co., Ltd.",Photo & Video,top-grossing,6008,100,2026-11-04,2026-11-11,2026-11-12,

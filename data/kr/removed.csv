@@ -1,7 +1,7 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-299081353,AllSubway,carmat,Travel,top-paid,6003,24,2026-11-26,2026-11-27,,
-862773459,Noisli,Noisli Labs UG (haftungsbeschraenkt),Health & Fitness,top-paid,6013,30,2026-11-26,2026-11-27,,
-6739747450,BeFreed: 매일 더 똑똑하게,"beFreed, Inc",Book,top-grossing,6018,90,2026-11-21,2026-11-27,,
+299081353,AllSubway,carmat,Travel,top-paid,6003,24,2026-11-26,2026-11-27,2026-11-28,
+862773459,Noisli,Noisli Labs UG (haftungsbeschraenkt),Health & Fitness,top-paid,6013,30,2026-11-26,2026-11-27,2026-11-28,
+6739747450,BeFreed: 매일 더 똑똑하게,"beFreed, Inc",Book,top-grossing,6018,90,2026-11-21,2026-11-27,2026-11-28,
 6763365337,Find My,Georgy Natsvlishvili,Developer Tools,top-grossing,6026,5,2026-11-25,2026-11-26,2026-11-27,
 883994808,Fine° Rise,Yoshihiko Eto,Weather,top-paid,6001,12,2026-11-25,2026-11-26,2026-11-27,
 331529422,Relax Melodies P: Sleep Sounds,Ipnos Software Inc.,Health & Fitness,top-paid,6013,16,2026-11-25,2026-11-26,2026-11-27,
