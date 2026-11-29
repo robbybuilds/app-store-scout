@@ -1,5 +1,8 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-6754247494,London Underground Planner,Ryan Muradyan,Navigation,top-free,6010,35,2026-11-27,2026-11-28,,
+6755925164,Chess Made Simple,Simon Lam (CA),Games,top-paid,7004,29,2026-11-17,2026-11-29,,
+1573352170,eMates,Unilink Technology Services,Social Networking,top-free,6005,78,2026-11-28,2026-11-29,,
+6737745254,Richify AI Financial Wellbeing,Richify AI Inc.,Finance,top-grossing,6015,78,2026-11-25,2026-11-29,,
+6754247494,London Underground Planner,Ryan Muradyan,Navigation,top-free,6010,35,2026-11-27,2026-11-28,2026-11-29,
 1151579375,Watch Cam for Nest Cam,Marko Radakovic,Lifestyle,top-paid,6012,21,2026-11-26,2026-11-27,2026-11-28,
 6756018607,Adventure Hunters The Mansion,Francisco De La Riva Aguero Fuentes,Games,top-paid,7012,52,2026-11-19,2026-11-27,2026-11-28,
 862773459,Noisli,Noisli Labs UG (haftungsbeschraenkt),Health & Fitness,top-paid,6013,55,2026-11-26,2026-11-27,2026-11-28,
@@ -38,7 +41,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6800211040,CarTV - M3U IPTV Player & Cast,Lyntra Technology Ltd,Utilities,top-grossing,6002,39,2026-11-24,2026-11-25,2026-11-26,
 6449959160,Trial Car Driving - Car Crash,Ngoc vinh trading service company limited,Games,top-free,7013,85,2026-11-17,2026-11-25,2026-11-26,
 6502456017,Cleaner: Photo Cleanup,Codespace Dijital Hizmetler Anonim Şirketi,Utilities,top-grossing,6002,89,2026-11-24,2026-11-25,2026-11-26,
-1292263903,Duty Pro - Pocket Police Guide,Simon King,Reference,top-paid,6006,12,2026-11-17,2026-11-24,2026-11-25,
+1292263903,Duty Pro - Pocket Police Guide,Simon King,Reference,top-paid,6006,12,2026-11-17,2026-11-24,2026-11-25,2026-11-29
 474236235,Race Horses Champions for iPhone,Lucas Ferreira Franca,Games,top-paid,7013,30,2026-11-22,2026-11-24,2026-11-25,
 378272803,German Learner's Dictionary,Langenscheidt-Verlag Gesellschaft m.b.H.,Reference,top-paid,6006,45,2026-11-11,2026-11-24,2026-11-25,
 417187334,Verto Studio 3D,Verto Studio LLC,Productivity,top-paid,6007,49,2026-11-16,2026-11-24,2026-11-25,

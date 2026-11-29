@@ -13,6 +13,7 @@ id,rating,version,date,title,body
 13753342396,3,1.5.0,2026-02-15,Buggy,Codex will stuck at asking for permission forever
 13728444427,3,1.5.0,2026-02-08,Permissions Broken,Permissions is currently broken. Otherwise the app is very interesting and promising
 13209631973,3,1.5.0,2025-10-01,"Great idea, buggy execution","Love the idea, glad someone is building it! But wow it’s a bit clunky to set up. The mobile app of tens tells me to “open the mobile app” and do something to continue, seemingly thinking I’m on web. There’s no way to log in to an existing account via the mobile app it seems - only manually typing in your secret key"
+14770928940,4,1.8.0,2026-11-09,Model,There is no gpt 6.1 model
 13399117858,4,1.5.0,2025-11-15,add image support,"love using happy, please add support for pasting and inserting images"
 13335979255,4,1.5.0,2025-10-31,Ok,Using it
 13087229488,4,1.4.1,2025-09-01,Works great except for this voice mode,"Really awesome user experience, sinking it up and interacting with the one caveat that the voice mode on the mobile app does not work"

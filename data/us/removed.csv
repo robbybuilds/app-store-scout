@@ -1,6 +1,10 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-6763016391,WireApp AI: Mobile App Builder,Marta Holub,Developer Tools,top-grossing,6026,78,2026-11-25,2026-11-28,,
-1532014748,iHealth MyVitals,iHealth Labs Inc.,Health & Fitness,top-free,6013,100,2026-11-22,2026-11-28,,
+1561689617,TVfit,Simon Lam (CA),Shopping,top-paid,6024,18,2026-11-28,2026-11-29,,
+6755925164,Chess Made Simple,Simon Lam (CA),Games,top-paid,7004,65,2026-11-20,2026-11-29,,
+1336453012,Lose Your Mummy Tummy,Stefan Roobol,Health & Fitness,top-paid,6013,84,2026-11-20,2026-11-29,,
+1669067268,Airports.,Foyer Objet Inc.,Reference,top-paid,6006,89,2026-11-21,2026-11-29,,
+6763016391,WireApp AI: Mobile App Builder,Marta Holub,Developer Tools,top-grossing,6026,78,2026-11-25,2026-11-28,2026-11-29,
+1532014748,iHealth MyVitals,iHealth Labs Inc.,Health & Fitness,top-free,6013,100,2026-11-22,2026-11-28,2026-11-29,
 862773459,Noisli,Noisli Labs UG (haftungsbeschraenkt),Health & Fitness,top-paid,6013,23,2026-11-26,2026-11-27,2026-11-28,
 6757653475,FloodRoute,"Axiomic, LLC",Weather,top-free,6001,41,2026-11-26,2026-11-27,2026-11-28,
 1151579375,Watch Cam for Nest Cam,Marko Radakovic,Lifestyle,top-paid,6012,43,2026-11-26,2026-11-27,2026-11-28,
@@ -81,7 +85,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 1146344676,Greek-English Lexicon to the New Testament,Trang Hoai,Book,top-paid,6018,30,2026-11-11,2026-11-20,2026-11-21,2026-11-22
 6813012111,ATC Radio - Live Air Traffic,Kovan Apps,Travel,top-grossing,6003,65,2026-11-15,2026-11-20,2026-11-21,
 1138626916,Greek English Lexicon - LSJ,Trang Hoai,Reference,top-paid,6006,75,2026-11-08,2026-11-20,2026-11-21,2026-11-22
-6754299363,ShotTrackr: GLP-1 & Peptide,Blaine Cobban,Medical,top-paid,6020,75,2026-11-19,2026-11-20,2026-11-21,
+6754299363,ShotTrackr: GLP-1 & Peptide,Blaine Cobban,Medical,top-paid,6020,75,2026-11-19,2026-11-20,2026-11-21,2026-11-29
 1125715379,A Greek Grammar for Colleges,Trang Hoai,Reference,top-paid,6006,93,2026-11-06,2026-11-20,2026-11-21,2026-11-22
 6827505184,Andarium,宜 谢,Developer Tools,top-grossing,6026,93,2026-11-19,2026-11-20,2026-11-21,
 1173555241,Tolerances: An Orthopaedic Reference Manual,Loma Linda University Adventist Health Sciences Center,Education,top-paid,6017,95,2026-11-17,2026-11-20,2026-11-21,
