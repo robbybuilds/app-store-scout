@@ -1,4 +1,18 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
+6831544737,Drapiq.,Andrew Richards,Shopping,top-grossing,6024,13,2026-11-29,2026-12-01,,
+6805803640,Keyora - Cute Keyboard,Ha Bui Thi Minh,Developer Tools,top-free,6026,16,2026-11-29,2026-12-01,,
+6740543352,Iqra App Arabe Francais,"SABRI, MARWANE ABID",Book,top-free,6018,36,2026-11-16,2026-12-01,,
+6505021506,PowerAmp Music Player Premium,Collabrains Technologies LTD,Music,top-paid,6011,40,2026-11-26,2026-12-01,,
+6796249758,The Shinobi Era: Sage,AURORA WATER GAME,Games,top-grossing,7002,40,2026-11-29,2026-12-01,,
+6463662930,Cashew—Suivi dépenses & budget,James Kokoska,Finance,top-grossing,6015,44,2026-11-22,2026-12-01,,
+1304280138,VPOP® PRO,VetSOS Education,Medical,top-grossing,6020,50,2026-11-22,2026-12-01,,
+6762768695,YTV Pro,Abdessalam Zaroual,Productivity,top-free,6007,54,2026-11-22,2026-12-01,,
+6783514044,Czytelnia – Niemiecki Fyrtel,Joanna Pelczyska-Fryske,Education,top-paid,6017,57,2026-11-16,2026-12-01,,
+6759083974,缤纷少女:纯白誓约 日系少女放置手游,Garfield Online Entertainment Limited,Games,top-grossing,7002,69,2026-11-18,2026-12-01,,
+6789124094,Blade of the Sun,BAIPUBANG GAME,Games,top-grossing,7005,92,2026-11-15,2026-12-01,,
+6795054361,Veomix,Danielle Allie Tettleton,Photo & Video,top-grossing,6008,96,2026-11-22,2026-12-01,,
+6833945766,Loafen,FMT AYAM TRANSPORT SRL,Food & Drink,top-grossing,6023,97,2026-11-24,2026-12-01,,
+6762179191,Lingua - AI Learn English,Khanh Thong Le,Education,top-free,6017,98,2026-11-27,2026-12-01,,
 862773459,Noisli,Noisli Labs UG (haftungsbeschraenkt),Health & Fitness,top-paid,6013,38,2026-11-26,2026-11-27,2026-11-28,
 6739747450,BeFreed : Plus intelligent,"beFreed, Inc",Book,top-grossing,6018,44,2026-11-22,2026-11-27,2026-11-28,
 1539971192,Afrique Media,Arole Kenfack,News,top-paid,6009,1,2026-11-25,2026-11-26,2026-11-27,
@@ -27,7 +41,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6753168194,Moto Racing: Driving Simulator,Ngoc vinh trading service company limited,Games,top-free,7013,74,2026-11-24,2026-11-25,2026-11-26,
 6747885186,QR Master Plus,XAVIER REISS,Productivity,top-paid,6007,20,2026-11-22,2026-11-24,2026-11-25,
 6458000100,Partage d'écran ：Caster sur TV,Hong Kong Runhe Industrial Limited,Utilities,top-grossing,6002,21,2026-11-22,2026-11-24,2026-11-25,
-427255979,Constantes Biologiques,Pierre Robinson Debut,Medical,top-paid,6020,23,2026-11-22,2026-11-24,2026-11-25,
+427255979,Constantes Biologiques,Pierre Robinson Debut,Medical,top-paid,6020,23,2026-11-22,2026-11-24,2026-11-25,2026-12-01
 6820876045,"Trekly,",Max Parker,Travel,top-grossing,6003,65,2026-11-16,2026-11-24,2026-11-25,
 474236235,Race Horses Champions for iPhone,Lucas Ferreira Franca,Games,top-paid,7016,66,2026-11-22,2026-11-24,2026-11-25,
 6818526253,SongPopper,ET Edutainment,Games,top-grossing,7011,79,2026-11-10,2026-11-24,2026-11-25,
@@ -105,8 +119,8 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6794248220,LocFind: GPS Family Tracker,Princess Limited,Utilities,top-grossing,6002,82,2026-11-08,2026-11-16,2026-11-17,
 6821247616,Seeklet : chasseur d'emploi IA,HUGO SANCHEZ,Business,top-free,6000,96,2026-11-15,2026-11-16,2026-11-17,
 1114170869,Day of the Tentacle Remastered,"Double Fine Productions, Inc.",Games,top-paid,7009,13,2026-11-14,2026-11-15,2026-11-16,2026-11-19
-1498357712,Heating History Pro,Jason Wragg,Utilities,top-paid,6002,34,2026-11-14,2026-11-15,2026-11-16,
-1346501102,FSNotes,Oleksandr Hlushchenko,Productivity,top-paid,6007,35,2026-11-14,2026-11-15,2026-11-16,
+1498357712,Heating History Pro,Jason Wragg,Utilities,top-paid,6002,34,2026-11-14,2026-11-15,2026-11-16,2026-12-01
+1346501102,FSNotes,Oleksandr Hlushchenko,Productivity,top-paid,6007,35,2026-11-14,2026-11-15,2026-11-16,2026-12-01
 978524071,Grim Fandango Remastered,"Double Fine Productions, Inc.",Games,top-paid,7002,54,2026-11-12,2026-11-15,2026-11-16,2026-11-19
 6810597698,Withe - Make New Friends,SONA INTERNATIONAL MANPOWER SUPPLY AND SERVICES JOINT STOCK COMPANY,Social Networking,top-grossing,6005,96,2026-11-14,2026-11-15,2026-11-16,
 6754900760,Authenticator ℠ App,BEGAMOB GLOBAL LIMITED,Utilities,top-grossing,6002,5,2026-11-13,2026-11-14,2026-11-15,

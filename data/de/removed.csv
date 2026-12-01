@@ -1,10 +1,21 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-1318137375,ABCDE-Schema,Stefan Roobol,Medical,top-paid,6020,20,2026-11-25,2026-11-29,,
-1336453012,Abnehmen nach der Geburt,Stefan Roobol,Health & Fitness,top-paid,6013,29,2026-11-28,2026-11-29,,
-6833120681,WolfTime - Kurtların Savaşı,RAMAZAN CAKICI,Games,top-free,7002,51,2026-11-28,2026-11-29,,
-1032354996,Schreiben lernen 1,Kai Langhans,Education,top-paid,6017,52,2026-11-27,2026-11-29,,
-1350490436,Lesen lernen 1,Kai Langhans,Education,top-paid,6017,55,2026-11-27,2026-11-29,,
-1359210295,Sätze lesen,Kai Langhans,Education,top-paid,6017,60,2026-11-27,2026-11-29,,
+6831544737,Drapiq.,Andrew Richards,Shopping,top-grossing,6024,9,2026-11-29,2026-12-01,,
+6796249758,The Shinobi Era: Sage,AURORA WATER GAME,Games,top-grossing,7002,28,2026-11-29,2026-12-01,,
+6805803640,Keyora - Cute Keyboard,Ha Bui Thi Minh,Developer Tools,top-free,6026,32,2026-11-29,2026-12-01,,
+6838770080,IoyClub - Just Connections,SIGERITH EVERSHAW,Reference,top-free,6006,45,2026-11-29,2026-12-01,,
+932337449,TicketSwap: Ticket An-/Verkauf,TicketSwap B.V.,Entertainment,top-free,6016,49,2026-11-29,2026-12-01,,
+6505021506,PowerAmp Music Player Premium,Collabrains Technologies LTD,Music,top-paid,6011,70,2026-11-26,2026-12-01,,
+6463662930,Cashew—Ausgaben & Budget,James Kokoska,Finance,top-grossing,6015,77,2026-11-26,2026-12-01,,
+6769728691,Bond of Blades,Moby Sea Game,Games,top-grossing,7002,82,2026-11-27,2026-12-01,,
+1304280138,VPOP® PRO,VetSOS Education,Medical,top-grossing,6020,95,2026-11-29,2026-12-01,,
+6832496497,DreamFolio,Hande Parlayan,Book,top-free,6018,99,2026-11-26,2026-12-01,,
+6776972987,Ovlin,KAC LOGISTICS LLC,Productivity,top-grossing,6007,100,2026-11-25,2026-12-01,,
+1318137375,ABCDE-Schema,Stefan Roobol,Medical,top-paid,6020,20,2026-11-25,2026-11-29,2026-12-01,
+1336453012,Abnehmen nach der Geburt,Stefan Roobol,Health & Fitness,top-paid,6013,29,2026-11-28,2026-11-29,2026-12-01,
+6833120681,WolfTime - Kurtların Savaşı,RAMAZAN CAKICI,Games,top-free,7002,51,2026-11-28,2026-11-29,2026-12-01,
+1032354996,Schreiben lernen 1,Kai Langhans,Education,top-paid,6017,52,2026-11-27,2026-11-29,2026-12-01,
+1350490436,Lesen lernen 1,Kai Langhans,Education,top-paid,6017,55,2026-11-27,2026-11-29,2026-12-01,
+1359210295,Sätze lesen,Kai Langhans,Education,top-paid,6017,60,2026-11-27,2026-11-29,2026-12-01,
 680699926,Kinder Anästhesie XS,Dr. Steve Müller,Medical,top-paid,6020,24,2026-11-27,2026-11-28,2026-11-29,
 1490026001,Notfallmedikamente Pro 4,Dr. Steve Müller,Medical,top-paid,6020,37,2026-11-15,2026-11-28,2026-11-29,
 6759576811,AMA ECAM Reset and BITE Test,ERTUGRUL GULERYUZ,Reference,top-paid,6006,61,2026-11-13,2026-11-28,2026-11-29,
@@ -12,7 +23,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 1390397435,Laborwerte Pro,Dr. Steve Müller,Medical,top-paid,6020,93,2026-11-27,2026-11-28,2026-11-29,
 862773459,Noisli,Noisli Labs UG (haftungsbeschraenkt),Health & Fitness,top-paid,6013,36,2026-11-26,2026-11-27,2026-11-28,
 6756019477,Adventure Hunters The Tower,Francisco De La Riva Aguero Fuentes,Games,top-paid,7012,65,2026-11-17,2026-11-27,2026-11-28,
-6756017553,Big Hustler Club,Social Casino Games Development LLC,Games,top-free,7006,66,2026-11-26,2026-11-27,2026-11-28,
+6756017553,Big Hustler Club,Social Casino Games Development LLC,Games,top-free,7006,66,2026-11-26,2026-11-27,2026-11-28,2026-12-01
 6755744842,Adventure Hunters The Temple,Francisco De La Riva Aguero Fuentes,Games,top-paid,7012,77,2026-11-16,2026-11-27,2026-11-28,
 6756018607,Adventure Hunters The Mansion,Francisco De La Riva Aguero Fuentes,Games,top-paid,7012,77,2026-11-15,2026-11-27,2026-11-28,
 6739747450,BeFreed: Täglich klüger,"beFreed, Inc",Book,top-grossing,6018,90,2026-11-22,2026-11-27,2026-11-28,
@@ -76,7 +87,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 382389533,Englisch XL Pro Wörterbuch,Langenscheidt-Verlag Gesellschaft m.b.H.,Reference,top-grossing,6006,81,2026-11-21,2026-11-24,2026-11-25,
 378262882,Großes Französisch Wörterbuch,Langenscheidt-Verlag Gesellschaft m.b.H.,Reference,top-paid,6006,82,2026-11-22,2026-11-24,2026-11-25,
 388837069,Solitaire Favourites,Mastersoft,Games,top-paid,7005,82,2026-11-22,2026-11-24,2026-11-25,2026-11-28
-427255979,Laborwerte,Pierre Robinson Debut,Medical,top-paid,6020,84,2026-11-22,2026-11-24,2026-11-25,
+427255979,Laborwerte,Pierre Robinson Debut,Medical,top-paid,6020,84,2026-11-22,2026-11-24,2026-11-25,2026-12-01
 6833670326,PolyBuzz • Fate Cards,Erlangga Putrawan,Book,top-free,6018,85,2026-11-22,2026-11-24,2026-11-25,
 6823098660,Yebbi: Ink Painting Studio,Marine Olivier,Graphics & Design,top-free,6027,88,2026-11-22,2026-11-24,2026-11-25,
 1519965003,Online Casino: Real Money,Real Slots Games SL,Games,top-free,7006,92,2026-11-21,2026-11-24,2026-11-25,
@@ -124,14 +135,14 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 1219948639,TeacherTool Complete,Udo Hilwerling,Education,top-grossing,6017,61,2026-11-12,2026-11-20,2026-11-21,2026-11-24
 414120314,40 Patiencen,Giorgio Di Falco,Games,top-paid,7005,63,2026-11-19,2026-11-20,2026-11-21,
 6764001819,HashPower-BTC,United states happy Banana Inc,Business,top-grossing,6000,69,2026-11-13,2026-11-20,2026-11-21,
-6770676459,Thermify: Rezepte umwandeln,Markus Springer,Food & Drink,top-grossing,6023,69,2026-11-19,2026-11-20,2026-11-21,
+6770676459,Thermify: Rezepte umwandeln,Markus Springer,Food & Drink,top-grossing,6023,69,2026-11-19,2026-11-20,2026-11-21,2026-12-01
 1181968938,invoiz - Rechnung schreiben,Buhl Data Service GmbH,Finance,top-grossing,6015,71,2026-11-19,2026-11-20,2026-11-21,
 6757801598,Custom Cars: Online Drive,FEYZULLAH KAR,Games,top-paid,7013,2,2026-11-18,2026-11-19,2026-11-20,
 1219359184,GALERIA,GALERIA S.a r.l. & Co. KG,Shopping,top-free,6024,4,2026-11-18,2026-11-19,2026-11-20,2026-11-26
 1255141711,iFake - Funny Fake Messages Creator,Tien Nguyen,Social Networking,top-paid,6005,5,2026-11-18,2026-11-19,2026-11-20,
 6755708389,Termiux,TERMUX LIMITED LIABILITY COMPANY,Developer Tools,top-grossing,6026,12,2026-11-18,2026-11-19,2026-11-20,
 1611983535,Imposter Spy Party Spiel,TGTOOLS LTD,Games,top-grossing,7019,34,2026-11-18,2026-11-19,2026-11-20,
-6670382447,Kennzeichen sammeln Wiki,Yannick Lung,Reference,top-free,6006,37,2026-11-18,2026-11-19,2026-11-20,
+6670382447,Kennzeichen sammeln Wiki,Yannick Lung,Reference,top-free,6006,37,2026-11-18,2026-11-19,2026-11-20,2026-12-01
 6771683268,Luxoria,迪 黎,Photo & Video,top-paid,6008,40,2026-11-18,2026-11-19,2026-11-20,
 6755671530,Poly Chat KI,Gold Mesa 1 LLC,Productivity,top-free,6007,41,2026-11-18,2026-11-19,2026-11-20,
 6758005480,Pyroid,TERMUX LIMITED LIABILITY COMPANY,Developer Tools,top-grossing,6026,43,2026-11-15,2026-11-19,2026-11-20,
@@ -147,7 +158,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 1575194801,Scan Shot: Dokumente Scannen,Scanner App PDF Tool,Business,top-grossing,6000,10,2026-11-17,2026-11-18,2026-11-19,
 6736970537,Übersetzer One: KI-Übersetzer,Tung To Dinh,Reference,top-grossing,6006,10,2026-11-17,2026-11-18,2026-11-19,
 6799098034,Casino | Vegas Slots & Games,JPW TECH LTD,Games,top-free,7006,12,2026-11-17,2026-11-18,2026-11-19,
-1264424436,Wacky Wheels HD Kart Racing,Cascadia Games LLC,Games,top-paid,7013,22,2026-11-17,2026-11-18,2026-11-19,
+1264424436,Wacky Wheels HD Kart Racing,Cascadia Games LLC,Games,top-paid,7013,22,2026-11-17,2026-11-18,2026-11-19,2026-12-01
 1536466512,Flaschengeld,Michael Ecke,Shopping,top-paid,6024,29,2026-11-17,2026-11-18,2026-11-19,2026-11-27
 6766087133,Felli,Thomas Brandl,Games,top-paid,7004,35,2026-11-14,2026-11-18,2026-11-19,
 6742743876,KassenCheck Preisscanner,Thomas Brandl,Shopping,top-paid,6024,38,2026-11-17,2026-11-18,2026-11-19,
@@ -172,7 +183,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 1114170869,Day of the Tentacle Remastered,"Double Fine Productions, Inc.",Games,top-paid,7009,4,2026-11-14,2026-11-15,2026-11-16,2026-11-19
 6756706325,CoinLens: KI-Münzscanner,Moruk LLC,Reference,top-paid,6006,15,2026-11-10,2026-11-15,2026-11-16,2026-11-18
 6747261524,Rizzman KI-Datinghilfe,Moruk LLC,Lifestyle,top-paid,6012,16,2026-11-06,2026-11-15,2026-11-16,2026-11-18
-1346501102,FSNotes,Oleksandr Hlushchenko,Productivity,top-paid,6007,18,2026-11-14,2026-11-15,2026-11-16,
+1346501102,FSNotes,Oleksandr Hlushchenko,Productivity,top-paid,6007,18,2026-11-14,2026-11-15,2026-11-16,2026-12-01
 6756239674,Praxiom Life 2.0,Costin Marinescu,Health & Fitness,top-paid,6013,24,2026-11-06,2026-11-15,2026-11-16,
 960976819,Motorrad - Führerschein 2026,Contronus Limited,Education,top-paid,6017,56,2026-11-13,2026-11-15,2026-11-16,
 452257395,Radio Köln,Hörfunk Service GmbH & Co. KG,Music,top-free,6011,63,2026-11-11,2026-11-15,2026-11-16,2026-11-18

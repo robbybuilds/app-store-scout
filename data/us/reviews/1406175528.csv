@@ -1,0 +1,32 @@
+id,rating,version,date,title,body
+12545477459,1,39.1,2025-04-15,😄,"Already paid, but prompted to pay again after switching the app store region, and unable to access previously purchased features."
+12171716090,1,37.2,2025-01-11,Who knows,Can’t do anything meaningful without paying. No info on website. Support? Explanations? What are “views”? Can you make forms that pull in info from multiple tables? Just no idea.
+11653648018,1,36.1,2024-08-26,Can’t save is dumb,Workbench is open source
+10514680680,1,31.0,2023-10-25,Just doesn’t work,Entered exact credentials for my DB on the same network it failed to connect. Tried pasting in the URL and it failed to populate any data. This was all after paying for premium so I could even save the connections. Just can’t recommend supporting this app at this time
+9543045038,1,26.0,2023-01-24,too complex for a simple task,"Do user face for this app is not intuitive, there are no easy to understand hits of any kind, and it lacks any reasonable way of doing the simple task of opening and reading a database that is local to the iPad."
+6973799066,1,19.1,2021-02-09,Complex and hard to use,Cant see my table due to complexity
+6787711279,1,19.1,2020-12-24,very difficult to use,waste of money
+5353703782,1,12.0,2020-01-03,Cannot enter SSH keys,"There is no way to confirm and close the text window when entering in the SSH keys. In fact, there is no way to close the text prompt without force closing the app. In trying to work around the issue, I tried creating a new connection with the default settings, which appears cannot be edited or deleted. I cannot say much more about the app, as I was never able to connect to my server. The app looks like it could be nice, if these bugs were fixed."
+4316190713,1,11.0,2019-06-14,Quits immediately on launch.,"Great program when it opens, but at the moment it won’t even open on my iPad Pro 12.9"
+13714282839,2,43.0,2026-02-05,9.9dollar or nothing,Price should be told earlier. Not when you get all my password
+12902599071,2,41.0,2025-07-17,Crippled,The free app is so crippled it’s useless
+9026912255,2,23.1,2022-08-28,Setup,Having trouble with setup to MySQL database. Any instruction on how to setup DB host name? Using ipv4 and it will not connect. Any help would be appreciated
+6958723625,2,19.1,2021-02-05,Very Bad experience,App crashes when i try to edit my tables so yea not fun
+4352901882,2,11.1,2019-06-22,Unusable,"You fixed the startup crash, but queries no longer work. App is un usable now."
+10042413091,4,29.0,2023-06-17,Greatly useful tool,"Wonderfully easy to connect and use. Can run queries, view, delete , update. Simply wonderful."
+14799023441,5,50.0,2026-11-16,Easy MySQL interface,Great tool for managing data in my MySQL database running on my Mac. I do queries and update my gardening database from my iPad. Works perfectly.
+13734882054,5,43.0,2026-02-10,Chart Issue,The chart selection doesn’t allow you to select a chart in CarPlay Widgets.
+13339213762,5,42.0,2025-10-31,Amazing - Complete Desktop Client,I really cannot say enough about this app. It has every feature you would expect from a MySQL management app. This is desktop quality.
+12892894247,5,41.0,2025-07-15,Very intuitive,I love being able to view my database from my phone while I am traveling. This makes my life way easier
+12762704471,5,39.1,2025-06-11,Excellent App,This app does everything I need it to do. I use it to access a MySQL database for a personal project.
+12264265607,5,38.2,2025-02-03,Best MySQL App,This is the best MySQL App I have used.
+11961713841,5,36.1,2024-11-17,The one to get!,Simple yet powerful. Simple as in layout and straight to the point but not simple in functionality. There’s a lot to configure if you want. If you want to keep it simple you can. From beginner to power user so far I have to say this is it! Hope updates are coming for it when needed. I’ll update this when and if needed.
+11209568636,5,34.0,2024-04-28,MySQL Nice REVIEW BY Cellcop,Nice app would recomend. Like the fix cost and it does the job perfectly.
+9665916917,5,27.2,2023-02-28,why the pro feature doesn’t share my another device?,"I have ipad mini and ipad. (2device same apple Id) . I bought the pro feature on ipad mini, bu when i try to us this app on another device (ipad), a popup apeared to buy pro feature."
+9391176862,5,25.0,2022-12-13,是个很好的软件,但是我害怕他不安全
+7799612848,5,20.1,2021-09-12,Outstanding,"This App puts your database in your pocket. It is thin on documentation but is so intuitive documentation is hardly required. There are a few questions I intend to ask the developer, but overall, it is extremely useful. Ed Roberts"
+7207082147,5,19.2,2021-04-10,Unusable with large numbers of schemas and tables,"This would be great if it actually limited the tables displayed to the schemas you wanted to use. I have a large number of databases with a massive number of tables. In the query designer, for instance, you can't filter on just the tables in the schema you have selected. Trying to find a way to get in touch with the developer so maybe this will work."
+4989269695,5,11.1,2019-10-20,By far the best mysql app for ios,"This was so good, I upgraded to pro within five minutes of opening the app for the first time. Good app experience."
+4140611175,5,10.0,2019-05-12,I’m Impressed,This is truly the best MYSQL Tool I’ve used. It’s very efficient and responsive.
+3339563689,5,4.0,2018-10-24,Best MySQL client I’ve found yet.,"Out of all the clients I’ve tried, this has been the best I’ve found. Big kudos to the developer. Also appreciate the one-time in-app purchase over a subscription model. Definitely worth my $5.00."
+3028845113,5,2.1,2018-08-07,Awesome Support from the Developer,"Man I have had the worst time getting support from devs and other stuff, but when I had a question about the application I was able to email the Dev and get a response extremely fast. I really appreciated that as well as it shows that the dev cares about feedback when their email is attached to the description of the application. Kudos my dude!"

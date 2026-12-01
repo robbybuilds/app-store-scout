@@ -1,7 +1,22 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-6755925164,Chess Made Simple,Simon Lam (CA),Games,top-paid,7004,29,2026-11-17,2026-11-29,,
-1573352170,eMates,Unilink Technology Services,Social Networking,top-free,6005,78,2026-11-28,2026-11-29,,
-6737745254,Richify AI Financial Wellbeing,Richify AI Inc.,Finance,top-grossing,6015,78,2026-11-25,2026-11-29,,
+6807729703,Ruli - Make a new start,Ria Siti Juariah,Travel,top-grossing,6003,12,2026-11-29,2026-12-01,,
+286861782,Roget's II: New Thesaurus,"Enfour, Inc.",Reference,top-paid,6006,23,2026-11-12,2026-12-01,,
+394337484,Oxford Dictionary of English.,"Enfour, Inc.",Reference,top-paid,6006,23,2026-11-29,2026-12-01,,
+6831544737,Drapiq.,Andrew Richards,Shopping,top-grossing,6024,23,2026-11-29,2026-12-01,,
+1304280138,VPOP® PRO,VetSOS Education,Medical,top-grossing,6020,25,2026-11-28,2026-12-01,,
+6826612752,صوّت التجار,Ministry Of Interior (Oman),Developer Tools,top-free,6026,37,2026-11-24,2026-12-01,,
+6805803640,Keyora - Cute Keyboard,Ha Bui Thi Minh,Developer Tools,top-grossing,6026,38,2026-11-29,2026-12-01,,
+6837588721,Structlane,Cihan Yetkin,Developer Tools,top-free,6026,40,2026-11-27,2026-12-01,,
+6796249758,The Shinobi Era: Sage,AURORA WATER GAME,Games,top-grossing,7002,46,2026-11-29,2026-12-01,,
+6505021506,PowerAmp Music Player Premium,Collabrains Technologies LTD,Music,top-paid,6011,59,2026-11-19,2026-12-01,,
+307233030,Oxford Deluxe (ODE and OTE),"Enfour, Inc.",Reference,top-paid,6006,73,2026-11-03,2026-12-01,,
+6812708666,Beastmon Quest,Odette Gautier,Games,top-free,7014,79,2026-11-20,2026-12-01,,
+6786222100,Echoverse - Soft Resonance,Nathaniel Hayes,Social Networking,top-grossing,6005,80,2026-11-25,2026-12-01,,
+6779721485,Character AI Chat & RPG: Lyra,"LyraVega Tech, Inc.",Entertainment,top-free,6016,98,2026-11-20,2026-12-01,,
+6754545011,Soluna-Across Time Chat&Video,Terra Forge Tech INC,Social Networking,top-free,6005,99,2026-11-19,2026-12-01,,
+6755925164,Chess Made Simple,Simon Lam (CA),Games,top-paid,7004,29,2026-11-17,2026-11-29,2026-12-01,
+1573352170,eMates,Unilink Technology Services,Social Networking,top-free,6005,78,2026-11-28,2026-11-29,2026-12-01,
+6737745254,Richify AI Financial Wellbeing,Richify AI Inc.,Finance,top-grossing,6015,78,2026-11-25,2026-11-29,2026-12-01,
 6754247494,London Underground Planner,Ryan Muradyan,Navigation,top-free,6010,35,2026-11-27,2026-11-28,2026-11-29,
 1151579375,Watch Cam for Nest Cam,Marko Radakovic,Lifestyle,top-paid,6012,21,2026-11-26,2026-11-27,2026-11-28,
 6756018607,Adventure Hunters The Mansion,Francisco De La Riva Aguero Fuentes,Games,top-paid,7012,52,2026-11-19,2026-11-27,2026-11-28,
@@ -105,12 +120,12 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 415007304,Sexy Maria,LET Software ApS,Entertainment,top-paid,6016,16,2026-11-14,2026-11-18,2026-11-19,2026-11-21
 1575194801,Scan Shot・PDF Document Scanner,Scanner App PDF Tool,Business,top-grossing,6000,18,2026-11-17,2026-11-18,2026-11-19,
 339408916,Hacker News,Michael Grinich,News,top-paid,6009,22,2026-11-17,2026-11-18,2026-11-19,
-1264424436,Wacky Wheels HD Kart Racing,Cascadia Games LLC,Games,top-paid,7013,25,2026-11-07,2026-11-18,2026-11-19,
+1264424436,Wacky Wheels HD Kart Racing,Cascadia Games LLC,Games,top-paid,7013,25,2026-11-07,2026-11-18,2026-11-19,2026-12-01
 6792386170,Roulette Grand Royale,SIGNAL INDUSTRIES LTD,Games,top-free,7006,60,2026-11-05,2026-11-18,2026-11-19,
 6740326134,Talkie Lab - AI Playground,SUBSUP PTE. LTD.,Entertainment,top-free,6016,76,2026-11-16,2026-11-18,2026-11-19,
 6799875347,3D Designs for Bambu Lab Handy,Munir Ahmad,Graphics & Design,top-grossing,6027,80,2026-11-12,2026-11-18,2026-11-19,
 6799098034,Casino | Vegas Slots & Games,JPW TECH LTD,Games,top-free,7006,84,2026-11-14,2026-11-18,2026-11-19,
-850089184,2-bit Cowboy,Cascadia Games LLC,Games,top-paid,7002,84,2026-11-09,2026-11-18,2026-11-19,
+850089184,2-bit Cowboy,Cascadia Games LLC,Games,top-paid,7002,84,2026-11-09,2026-11-18,2026-11-19,2026-12-01
 6754109896,SportzFy TV: Sports LiveScore,Rambhe Qahosha,Sports,top-free,6004,10,2026-11-16,2026-11-17,2026-11-18,
 6768346604,Акафистник: все акафисты App,Oksana Nikita,Book,top-paid,6018,16,2026-11-16,2026-11-17,2026-11-18,2026-11-19
 6804464523,Pocket Publisher: For KDP,Dead Cool Apps,Business,top-paid,6000,16,2026-11-11,2026-11-17,2026-11-18,2026-11-28
@@ -119,7 +134,6 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6819295797,Rarest Krill: Trivia & Quiz,Celian Ghelid,Games,top-grossing,7018,6,2026-11-15,2026-11-16,2026-11-17,
 6825787585,Krillion: Daily Trivia Dive,Adnan Ali,Games,top-free,7018,10,2026-11-15,2026-11-16,2026-11-17,
 6793774467,DreamWeave AI:AI Art Generator,"L.A.M. BB, s.r.o.",Graphics & Design,top-grossing,6027,21,2026-11-15,2026-11-16,2026-11-17,
-286861782,Roget's II: New Thesaurus,"Enfour, Inc.",Reference,top-paid,6006,23,2026-11-12,2026-11-16,2026-11-17,2026-11-18
 6828364746,Krillion Dive: Krillionaire,Magic Eigenvector,Games,top-free,7018,24,2026-11-15,2026-11-16,2026-11-17,
 6821672329,Krillion Daily Dive: Fathom,ZEYNEP CEREN GEMICI,Games,top-grossing,7018,28,2026-11-15,2026-11-16,2026-11-17,
 6831618502,Pretend Piano: Air Instruments,剑锋 梁,Music,top-paid,6011,40,2026-11-15,2026-11-16,2026-11-17,2026-11-19
@@ -129,13 +143,12 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6475205482,Solar System Simulation - S3,Taliyo Ltd,Education,top-paid,6017,50,2026-11-08,2026-11-16,2026-11-17,2026-11-18
 6830351470,Noillirk - Reverse Krillion,BlueMind Software,Games,top-free,7018,60,2026-11-15,2026-11-16,2026-11-17,
 6759792530,iAmor Family Location Tracker,Esame Marketing Limited,Navigation,top-free,6010,66,2026-11-15,2026-11-16,2026-11-17,
-307233030,Oxford Deluxe (ODE and OTE),"Enfour, Inc.",Reference,top-paid,6006,73,2026-11-03,2026-11-16,2026-11-17,2026-11-18
 6828355017,VenueDrama,Galere Vermaz,Entertainment,top-free,6016,74,2026-11-15,2026-11-16,2026-11-17,
 6819960626,Krillion - Trivia Dive,Alexander Canton,Games,top-free,7018,81,2026-11-14,2026-11-16,2026-11-17,
 6826721306,Krillion Trivia Descend,BlueMind Software,Games,top-grossing,7018,91,2026-11-15,2026-11-16,2026-11-17,
 6832499503,Beadryl,Victor Ross Haverhill,Graphics & Design,top-free,6027,100,2026-11-15,2026-11-16,2026-11-17,
 1114170869,Day of the Tentacle Remastered,"Double Fine Productions, Inc.",Games,top-paid,7009,20,2026-11-14,2026-11-15,2026-11-16,2026-11-20
-1498357712,Heating History Pro,Jason Wragg,Utilities,top-paid,6002,32,2026-11-14,2026-11-15,2026-11-16,
+1498357712,Heating History Pro,Jason Wragg,Utilities,top-paid,6002,32,2026-11-14,2026-11-15,2026-11-16,2026-12-01
 978524071,Grim Fandango Remastered,"Double Fine Productions, Inc.",Games,top-paid,7002,53,2026-11-12,2026-11-15,2026-11-16,2026-11-20
 6756239674,Praxiom Life 2.0,Costin Marinescu,Health & Fitness,top-paid,6013,83,2026-11-03,2026-11-15,2026-11-16,
 6754900760,Authenticator App - 2FA MFA,BEGAMOB GLOBAL LIMITED,Utilities,top-grossing,6002,5,2026-11-13,2026-11-14,2026-11-15,
