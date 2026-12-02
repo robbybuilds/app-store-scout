@@ -1,0 +1,101 @@
+date,term,position,app_id,name,publisher,rating_count,released_at
+2026-12-02,recipe,1,1593779280,ReciMe: Recipes & Meal Planner,ReciMe Pty Ltd,346811,2021-11-12
+2026-12-02,recipe,2,1217456898,"Tasty: Recipes, Cooking Videos",BuzzFeed,433036,2017-07-27
+2026-12-02,recipe,3,974683711,Recipe Keeper,Tudorspan Limited,31771,2015-04-02
+2026-12-02,recipe,4,911422904,NYT Cooking: Quick Tasty Meals,The New York Times Company,551970,2014-09-17
+2026-12-02,recipe,5,312101965,Bon Appétit: Recipes & Cooking,Advance Magazine Publishers Inc.,99367,2009-04-24
+2026-12-02,recipe,6,1433840494,RecipeBox - Save Your Recipes!,"RecipeBox, LLC",14064,2018-11-13
+2026-12-02,recipe,7,1610039604,Simply Recipes for iOS,Christian Stevenson,79,2022-03-08
+2026-12-02,recipe,8,1303222868,Paprika Recipe Manager 4,Hindsight Labs LLC,54771,2017-11-15
+2026-12-02,recipe,9,1477747816,SuperCook Recipe By Ingredient,AMR Systems LLC,21914,2019-09-25
+2026-12-02,recipe,10,771068291,Kitchen Stories Easy Recipes,AJNS New Media,22776,2014-02-11
+2026-12-02,novel,1,6446470442,Novelmates-Best Stories&Novels,HK IReader Technology Limited,4573,2023-03-30
+2026-12-02,novel,2,6801094167,NovelO - Read Books & Novels,Kynix Group Limited,167,2026-08-24
+2026-12-02,novel,3,1503128132,"GoodNovel - Booktok, Stories",SINGAPORE NEW READING TECHNOLOGY PTE. LTD.,239201,2020-04-23
+2026-12-02,novel,4,306310789,Wattpad - Read & Write Stories,Wattpad Corp,706128,2009-03-08
+2026-12-02,novel,5,1234939196,WebNovel - Read Novels & Manga,Cloudary Holdings Limited,48856,2017-05-16
+2026-12-02,novel,6,1627205148,NovelFlow-Unlimited Books,RNOVEL PTE. LTD.,12026,2022-06-06
+2026-12-02,novel,7,1421091911,Dreame - Read Best Romance,STARY PTE. LTD.,170569,2018-08-13
+2026-12-02,novel,8,1437708163,NovelReader - World of Novels,Bui Vu,4184,2018-11-15
+2026-12-02,novel,9,1380362212,Inkitt Galatea: Audio & eBooks,Inkitt,307071,2018-05-14
+2026-12-02,novel,10,1600844711,MegaNovel - fiction & webtoon,SINGAPORE NEW READING TECHNOLOGY PTE. LTD.,12919,2022-01-12
+2026-12-02,merge,1,1643509748,Merge Cooking®,Happibits,53129,2022-09-19
+2026-12-02,merge,2,1484442152,Merge Mansion: Mystery Story,Metacore Games Oy,204455,2020-09-16
+2026-12-02,merge,3,1521236603,Travel Town - Merge Adventure,Moon Active,195897,2021-02-12
+2026-12-02,merge,4,6503603603,Mystery Town: Merge Games,Cedar Games Studio,20791,2024-10-18
+2026-12-02,merge,5,1208952944,Merge Dragons!,Gram Games,423216,2017-06-28
+2026-12-02,merge,6,6755455500,Hollywood Merge,VoyagerOne,54564,2026-02-27
+2026-12-02,merge,7,6618142292,Flambé®: Merge and Cook,Microfun Limited,16483,2025-05-08
+2026-12-02,merge,8,6471045672,Tasty Travels: Merge Game,Century Games Pte. Ltd.,65468,2024-04-11
+2026-12-02,merge,9,6760998152,Family Farm Merge,Century Games Innovation Pte. Ltd.,4840,2026-05-09
+2026-12-02,merge,10,1623318294,Gossip Harbor®: Merge & Story,Microfun Limited,217852,2022-07-07
+2026-12-02,gps,1,585027354,Google Maps,Google,7481511,2012-12-13
+2026-12-02,gps,2,915056765,Apple Maps,Apple,65138,2016-06-01
+2026-12-02,gps,3,425589565,GPS Tracks,David Morneault,17895,2011-05-26
+2026-12-02,gps,4,585193266,"Sygic: GPS Navigation, 3D Maps",Sygic a. s.,56965,2013-04-24
+2026-12-02,gps,5,1610276914,GPS Live Navigation & Live Map,Erasoft Technology,135,2022-02-17
+2026-12-02,gps,6,494286614,Coordinates – GPS Converter,Mapnitude Company Limited,6846,2012-01-18
+2026-12-02,gps,7,1123033235,GPS Fields Area Measure Map,Rento UAB,13329,2016-06-15
+2026-12-02,gps,8,711323002,GPS Speedometer: Track Speed,AppAspect Technologies Pvt. Ltd.,1486,2013-10-01
+2026-12-02,gps,9,1335952038,My GPS Coordinates °,MYSTIC MOBILE APPS LLC,2106,2018-02-15
+2026-12-02,gps,10,416436167,iSharing: GPS Location Tracker,"ISHARINGSOFT, INC.",36738,2011-01-29
+2026-12-02,party,1,1484143447,Sporcle Party: Social Trivia,"Sporcle, Inc",3016,2020-04-11
+2026-12-02,party,2,1662982304,Partiful: Party Invite Maker,Partiful,300260,2023-08-21
+2026-12-02,party,3,1571242274,"Party Star -Live, Chat & Games",GUMDROP ENTERTAINMENT PTE. LTD.,1772,2021-07-18
+2026-12-02,party,4,1556928106,Posh – Create & Find Events,Posh Group Inc.,61374,2021-03-31
+2026-12-02,party,5,1467762267,Stickman Party: 4 Player Games,Maxim Krivokonev,42241,2019-08-01
+2026-12-02,party,6,6813545317,Mimic Party !,FoliesAPP,2482,2026-10-12
+2026-12-02,party,7,1433495524,Batch: Let’s Party,The Bach LLC,21914,2018-12-10
+2026-12-02,party,8,1222923708,Cheers - Party Games,Peter Skarheim,16043,2017-04-14
+2026-12-02,party,9,6744562776,Buzzy Party: Chat & Games,Mahmoud Hamed,80,2025-04-23
+2026-12-02,party,10,6738647276,Wooden Block - Party Game,Baoyong Ltd,47122,2024-11-27
+2026-12-02,flight,1,382233851,Flightradar24 | Flight Tracker,Flightradar24 AB,690376,2010-07-21
+2026-12-02,flight,2,1358823008,Flighty – Live Flight Tracker,Flighty LLC,165774,2019-08-19
+2026-12-02,flight,3,316793974,FlightAware Flight Tracker,FlightAware,396183,2009-06-04
+2026-12-02,flight,4,415458524,Skyscanner Flights & Travel,Skyscanner,504723,2011-02-17
+2026-12-02,flight,5,904052407,"Hopper: Flights, Hotels & Cars",Hopper,1232035,2015-01-28
+2026-12-02,flight,6,427916203,"Expedia: Hotels, Flights, Cars","Expedia, Inc.",6041149,2011-04-07
+2026-12-02,flight,7,449945214,United Airlines,United Airlines,8519576,2011-07-20
+2026-12-02,flight,8,382698565,American Airlines,American Airlines,1838842,2010-07-26
+2026-12-02,flight,9,344542975,Southwest Airlines: Travel App,Southwest Airlines Co.,7304255,2009-12-18
+2026-12-02,flight,10,533365777,Flight Tracker +,Impala Studios,291215,2012-07-20
+2026-12-02,client,1,1466793305,SimplePractice Client Portal,"SimplePractice, LLC.",40244,2022-11-07
+2026-12-02,client,2,1188807211,"Clients: Your Client Book, CRM",Dmitry Petrushin,412,2017-04-08
+2026-12-02,client,3,1129911695,Parallels Client,Parallels International GmbH,58,2016-11-02
+2026-12-02,client,4,1135064690,Cisco Secure Client,Cisco,2098,2017-06-14
+2026-12-02,client,5,1236906322,Email Client - Boomerang Mail,Baydin Inc.,4662,2017-10-18
+2026-12-02,client,6,421864154,Lords & Knights - Mobile Kings,XYRALITY GmbH,1965,2011-08-11
+2026-12-02,client,7,6446814690,V2Box - V2ray Client,techlaim,99262,2023-04-07
+2026-12-02,client,8,6475484569,Client Note Tracker - Easy CRM,Sandpiper Apps LLC,107,2024-02-13
+2026-12-02,client,9,564769273,Celtic Tribes - Strategy MMO,XYRALITY GmbH,46,2012-11-01
+2026-12-02,client,10,1527224059,Masters - beauty appointments,Jam Soft LLC,132,2021-03-19
+2026-12-02,ide,1,1447489375,Koder Code Editor,Reny Mustika,12379,2018-12-23
+2026-12-02,ide,2,6444399635,Python Coding Editor & IDE App,Cloudbit d.o.o.,3200,2022-11-16
+2026-12-02,ide,3,6450535928,Code Runner App Compiler & IDE,Cloudbit d.o.o.,116,2023-06-29
+2026-12-02,ide,4,6444809156,Visual Code,Start App Ltd,3623,2022-11-29
+2026-12-02,ide,5,1436650069,Pyto IDE,Develobile S.p.A.,168,2018-09-24
+2026-12-02,ide,6,1397424959,CodeSnack IDE: AI Coding Agent,"Mobibean, LLC",1562,2018-07-30
+2026-12-02,ide,7,6775024014,Code IDE: Python Java C++ Html,Mohammad Abdul Malik,6,2026-06-09
+2026-12-02,ide,8,6450872424,WebForge IDE,Parallax Dynamics Inc.,1,2023-08-15
+2026-12-02,ide,9,1614022293,Replit: Vibe Code with AI Fast,Replit,21863,2022-10-18
+2026-12-02,ide,10,6747937898,CodeArt - Processinng IDE,"TidalAurum, LLC",9,2025-09-10
+2026-12-02,forecast,1,295646461,The Weather Channel - Radar,The Weather Channel Interactive,6168011,2008-11-09
+2026-12-02,forecast,2,6742382846,Bill Budget Calendar Forecast,Rainier Paige Dirawatun,22,2025-03-10
+2026-12-02,forecast,3,300048137,AccuWeather: Weather Forecast,"AccuWeather International, Inc.",1496218,2008-12-22
+2026-12-02,forecast,4,1069513131,Weather,Apple,1886193,2016-05-10
+2026-12-02,forecast,5,322439990,MyRadar Accurate Weather Radar,"Aviation Data Systems, Inc",1087706,2009-07-17
+2026-12-02,forecast,6,749133753,Clime: NOAA Weather Radar Live,Mosaic S.r.l.,1057941,2013-11-25
+2026-12-02,forecast,7,525994479,Foreca Weather & Radar,Foreca Oy,5100,2012-05-29
+2026-12-02,forecast,8,1031653653,What The Forecast?!!,"Affiliated Apps, LLC",10630,2015-11-03
+2026-12-02,forecast,9,749083919,Weather Live° - Local Forecast,Mosaic S.r.l.,400923,2013-11-26
+2026-12-02,forecast,10,281940292,WeatherBug: Weather Forecast,WeatherBug,2194806,2019-02-07
+2026-12-02,bible,1,282935706,Bible,Life.Church,13918543,2019-02-12
+2026-12-02,bible,2,6448849666,Bible Chat: Daily Devotional,Book Vitals Inc.,378903,2023-05-11
+2026-12-02,bible,3,1357464684,Bible - Daily Bible Verse KJV,Ozion,500173,2018-04-22
+2026-12-02,bible,4,391514185,K.J.V. Holy Bible,ThoughtFul,507669,2010-09-21
+2026-12-02,bible,5,1255711035,#Bible - Verse of the Day,Godward LLC,394207,2017-10-21
+2026-12-02,bible,6,6503387382,Haven - Bible Chat,E12 Holdings,150952,2024-06-03
+2026-12-02,bible,7,1472850697,Bible Offline - KJV Holy Bible,PANDAS OF CARIBBEAN LIMITED,147008,2019-07-29
+2026-12-02,bible,8,6479348235,Bible For Women.,PANDAS OF CARIBBEAN LIMITED,284785,2024-03-26
+2026-12-02,bible,9,1447879414,Bible for Women & Daily Study,Nataliia Shukalovich,118586,2019-01-01
+2026-12-02,bible,10,365547505,Blue Letter Bible,Blue Letter Bible,365610,2010-05-17
