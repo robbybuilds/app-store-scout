@@ -160,6 +160,7 @@ id,rating,version,date,title,body
 5236559995,3,4.0.0,2019-12-05,Oof,I want surge 3
 5112784232,3,4.0.0,2019-11-09,Ok but always charge too much and too frequently,"I don't know, maybe the developer does not have enough customers or some other reason. He tried to exploit the existing users so much by charging people over and over again."
 3672057138,3,3.5.0,2019-01-20,I am so l̲̅o̲̅s̲̅t̲̅,s̲̅o̲̅m̲̅e̲̅o̲̅n̲̅e̲̅ h̲̅e̲̅l̲̅p̲̅ m̲̅e̲̅ ... h̲̅o̲̅w̲̅ d̲̅o̲̅ i̲̅ u̲̅s̲̅e̲̅ t̲̅h̲̅i̲̅s̲̅
+14860849684,4,6.0.1,2026-12-02,没升级订阅就不能用了,没理解为什么 enable 后，就一直 waiting，也不知哪个功能导致的。也没有加上 tailscale。
 14584004824,4,5.22.1,2026-09-23,bug,最近請求不顯示了，我明明只設置了不顯示Apple請求，為什麼其他的的網路請求也不再顯示了，看到麻煩解決一下這個問題
 14322761370,4,5.19.0,2026-07-19,mac和ios组合订阅收费,建议增加mac和ios组合订阅收费，每次续费还得两边都看，都维护
 13355265042,4,5.16.2,2025-11-04,更新ios26以后会崩溃,更新ios26以后一天会崩溃无数次，用的TF版本也会崩溃，不知道什么原因

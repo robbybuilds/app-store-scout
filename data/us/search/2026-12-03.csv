@@ -1,0 +1,101 @@
+date,term,position,app_id,name,publisher,rating_count,released_at
+2026-12-03,recipe,1,1593779280,ReciMe: Recipes & Meal Planner,ReciMe Pty Ltd,346929,2021-11-12
+2026-12-03,recipe,2,1217456898,"Tasty: Recipes, Cooking Videos",BuzzFeed,433035,2017-07-27
+2026-12-03,recipe,3,974683711,Recipe Keeper,Tudorspan Limited,31772,2015-04-02
+2026-12-03,recipe,4,911422904,NYT Cooking: Quick Tasty Meals,The New York Times Company,552005,2014-09-17
+2026-12-03,recipe,5,312101965,Bon Appétit: Recipes & Cooking,Advance Magazine Publishers Inc.,99367,2009-04-24
+2026-12-03,recipe,6,1433840494,RecipeBox - Save Your Recipes!,"RecipeBox, LLC",14065,2018-11-13
+2026-12-03,recipe,7,1610039604,Simply Recipes for iOS,Christian Stevenson,79,2022-03-08
+2026-12-03,recipe,8,1303222868,Paprika Recipe Manager 4,Hindsight Labs LLC,54776,2017-11-15
+2026-12-03,recipe,9,1477747816,SuperCook Recipe By Ingredient,AMR Systems LLC,21916,2019-09-25
+2026-12-03,recipe,10,771068291,Kitchen Stories Easy Recipes,AJNS New Media,22776,2014-02-11
+2026-12-03,novel,1,6446470442,Novelmates-Best Stories&Novels,HK IReader Technology Limited,4577,2023-03-30
+2026-12-03,novel,2,6801094167,NovelO - Read Books & Novels,Kynix Group Limited,170,2026-08-24
+2026-12-03,novel,3,1503128132,"GoodNovel - Booktok, Stories",SINGAPORE NEW READING TECHNOLOGY PTE. LTD.,239392,2020-04-23
+2026-12-03,novel,4,306310789,Wattpad - Read & Write Stories,Wattpad Corp,706118,2009-03-08
+2026-12-03,novel,5,1234939196,WebNovel - Read Novels & Manga,Cloudary Holdings Limited,48861,2017-05-16
+2026-12-03,novel,6,1627205148,NovelFlow-Unlimited Books,RNOVEL PTE. LTD.,12040,2022-06-06
+2026-12-03,novel,7,1421091911,Dreame - Read Best Romance,STARY PTE. LTD.,170567,2018-08-13
+2026-12-03,novel,8,1437708163,NovelReader - World of Novels,Bui Vu,4184,2018-11-15
+2026-12-03,novel,9,1600844711,MegaNovel - fiction & webtoon,SINGAPORE NEW READING TECHNOLOGY PTE. LTD.,12945,2022-01-12
+2026-12-03,novel,10,1380362212,Inkitt Galatea: Audio & eBooks,Inkitt,307287,2018-05-14
+2026-12-03,idle,1,1116645064,Idle Miner Tycoon clicker game,Kolibri Games GmbH,869054,2016-07-01
+2026-12-03,idle,2,1526599527,Idle Slayer: Addictive Clicker,Pablo Leban,28514,2020-09-10
+2026-12-03,idle,3,1460772578,Idle Theme Park - Tycoon Game,Codigames,159360,2019-05-29
+2026-12-03,idle,4,993492744,"Egg, Inc.","Auxbrain, Inc.",563669,2016-07-14
+2026-12-03,idle,5,927006017,AdVenture Capitalist Tycoon,Hyper Hippo Publishing Ltd.,383869,2015-02-19
+2026-12-03,idle,6,6475233313,Revolution Idle,Oni Gaming,19281,2024-10-11
+2026-12-03,idle,7,1612163874,Idle Guy: Life Simulator games,Heatherglade Publishing Kft,73608,2022-03-22
+2026-12-03,idle,8,1436213906,Hooked Inc: Fishing Games,Lion Studios,505748,2018-09-24
+2026-12-03,idle,9,1442064951,Idle Supermarket Tycoon - Shop,Codigames,149463,2019-02-07
+2026-12-03,idle,10,6771789648,Archmage Idle,TopCog LLC,288,2026-06-18
+2026-12-03,merge,1,1643509748,Merge Cooking®,Happibits,53163,2022-09-19
+2026-12-03,merge,2,1484442152,Merge Mansion: Mystery Story,Metacore Games Oy,204478,2020-09-16
+2026-12-03,merge,3,1521236603,Travel Town - Merge Adventure,Moon Active,196020,2021-02-12
+2026-12-03,merge,4,6755455500,Hollywood Merge,VoyagerOne,54761,2026-02-27
+2026-12-03,merge,5,1208952944,Merge Dragons!,Gram Games,423236,2017-06-28
+2026-12-03,merge,6,6503603603,Mystery Town: Merge Games,Cedar Games Studio,20852,2024-10-18
+2026-12-03,merge,7,6618142292,Flambé®: Merge and Cook,Microfun Limited,16504,2025-05-08
+2026-12-03,merge,8,6471045672,Tasty Travels: Merge Game,Century Games Pte. Ltd.,65645,2024-04-11
+2026-12-03,merge,9,6760998152,Family Farm Merge,Century Games Innovation Pte. Ltd.,4874,2026-05-09
+2026-12-03,merge,10,1623318294,Gossip Harbor®: Merge & Story,Microfun Limited,218020,2022-07-07
+2026-12-03,flight,1,382233851,Flightradar24 | Flight Tracker,Flightradar24 AB,691021,2010-07-21
+2026-12-03,flight,2,1358823008,Flighty – Live Flight Tracker,Flighty LLC,166183,2019-08-19
+2026-12-03,flight,3,316793974,FlightAware Flight Tracker,FlightAware,396599,2009-06-04
+2026-12-03,flight,4,415458524,Skyscanner Flights & Travel,Skyscanner,504890,2011-02-17
+2026-12-03,flight,5,904052407,"Hopper: Flights, Hotels & Cars",Hopper,1232353,2015-01-28
+2026-12-03,flight,6,427916203,"Expedia: Hotels, Flights, Cars","Expedia, Inc.",6045628,2011-04-07
+2026-12-03,flight,7,382698565,American Airlines,American Airlines,1846468,2010-07-26
+2026-12-03,flight,8,449945214,United Airlines,United Airlines,8524227,2011-07-20
+2026-12-03,flight,9,344542975,Southwest Airlines: Travel App,Southwest Airlines Co.,7307015,2009-12-18
+2026-12-03,flight,10,388491656,Fly Delta,"Delta Air Lines, Inc.",7003201,2010-09-01
+2026-12-03,gps,1,585027354,Google Maps,Google,7482960,2012-12-13
+2026-12-03,gps,2,323229106,Waze Navigation & Live Traffic,Waze Inc.,3207267,2009-08-01
+2026-12-03,gps,3,915056765,Apple Maps,Apple,65154,2016-06-01
+2026-12-03,gps,4,425589565,GPS Tracks,David Morneault,17898,2011-05-26
+2026-12-03,gps,5,585193266,"Sygic: GPS Navigation, 3D Maps",Sygic a. s.,56972,2013-04-24
+2026-12-03,gps,6,384830320,Life360: Family Safety & GPS,Life360,3179418,2010-08-10
+2026-12-03,gps,7,316126557,MapQuest GPS Navigation & Maps,MapQuest Holdings LLC,30631,2009-06-11
+2026-12-03,gps,8,1610276914,GPS Live Navigation & Live Map,Erasoft Technology,135,2022-02-17
+2026-12-03,gps,9,494286614,Coordinates – GPS Converter,Mapnitude Company Limited,6850,2012-01-18
+2026-12-03,gps,10,1123033235,GPS Fields Area Measure Map,Rento UAB,13338,2016-06-15
+2026-12-03,read,1,302584613,Amazon Kindle: Reading App,AMZN Mobile LLC,5902974,2009-03-04
+2026-12-03,read,2,6796197302,Actually Read: Focus Reader,Prism32 LLC,130,2026-09-02
+2026-12-03,read,3,364709193,Apple Books,Apple,178804,2010-04-02
+2026-12-03,read,4,306310789,Wattpad - Read & Write Stories,Wattpad Corp,706118,2009-03-08
+2026-12-03,read,5,355833469,Goodreads: Book Tracker & More,Goodreads,782144,2010-02-16
+2026-12-03,read,6,1076402606,"Libby, the library app","OverDrive, Inc.",4654588,2016-12-12
+2026-12-03,read,7,1209815023,Speechify – Text to Speech PDF,Speechify Inc.,530234,2017-03-02
+2026-12-03,read,8,1503128132,"GoodNovel - Booktok, Stories",SINGAPORE NEW READING TECHNOLOGY PTE. LTD.,239392,2020-04-23
+2026-12-03,read,9,894546091,"WEBTOON: Manga, Comics, Manhwa",NAVER WEBTOON Ltd.,521130,2014-07-13
+2026-12-03,read,10,1421091911,Dreame - Read Best Romance,STARY PTE. LTD.,170567,2018-08-13
+2026-12-03,ide,1,6444399635,Python Coding Editor & IDE App,Cloudbit d.o.o.,3208,2022-11-16
+2026-12-03,ide,2,1447489375,Koder Code Editor,Reny Mustika,12385,2018-12-23
+2026-12-03,ide,3,6450535928,Code Runner App Compiler & IDE,Cloudbit d.o.o.,116,2023-06-29
+2026-12-03,ide,4,6444809156,Visual Code,Start App Ltd,3625,2022-11-29
+2026-12-03,ide,5,1436650069,Pyto IDE,Develobile S.p.A.,169,2018-09-24
+2026-12-03,ide,6,1397424959,CodeSnack IDE: AI Coding Agent,"Mobibean, LLC",1562,2018-07-30
+2026-12-03,ide,7,6775024014,Code IDE: Python Java C++ Html,Mohammad Abdul Malik,6,2026-06-09
+2026-12-03,ide,8,6450872424,WebForge IDE,Parallax Dynamics Inc.,1,2023-08-15
+2026-12-03,ide,9,6747937898,CodeArt - Processinng IDE,"TidalAurum, LLC",9,2025-09-10
+2026-12-03,ide,10,1614022293,Replit: Vibe Code with AI Fast,Replit,21879,2022-10-18
+2026-12-03,forecast,1,295646461,The Weather Channel - Radar,The Weather Channel Interactive,6169475,2008-11-09
+2026-12-03,forecast,2,6742382846,Bill Budget Calendar Forecast,Rainier Paige Dirawatun,22,2025-03-10
+2026-12-03,forecast,3,1069513131,Weather,Apple,1887057,2016-05-10
+2026-12-03,forecast,4,300048137,AccuWeather: Weather Forecast,"AccuWeather International, Inc.",1496231,2008-12-22
+2026-12-03,forecast,5,322439990,MyRadar Accurate Weather Radar,"Aviation Data Systems, Inc",1087770,2009-07-17
+2026-12-03,forecast,6,525994479,Foreca Weather & Radar,Foreca Oy,5108,2012-05-29
+2026-12-03,forecast,7,749133753,Clime: NOAA Weather Radar Live,Mosaic S.r.l.,1057998,2013-11-25
+2026-12-03,forecast,8,1031653653,What The Forecast?!!,"Affiliated Apps, LLC",10652,2015-11-03
+2026-12-03,forecast,9,749083919,Weather Live° - Local Forecast,Mosaic S.r.l.,400931,2013-11-26
+2026-12-03,forecast,10,281940292,WeatherBug: Weather Forecast,WeatherBug,2194803,2019-02-07
+2026-12-03,radar,1,322439990,MyRadar Accurate Weather Radar,"Aviation Data Systems, Inc",1087813,2009-07-17
+2026-12-03,radar,2,382233851,Flightradar24 | Flight Tracker,Flightradar24 AB,690883,2010-07-21
+2026-12-03,radar,3,295646461,The Weather Channel - Radar,The Weather Channel Interactive,6170187,2008-11-09
+2026-12-03,radar,4,1099797635,Radarbot: GPS Speed Cameras,Iteration Mobile S.L,97020,2016-09-04
+2026-12-03,radar,5,749133753,Clime: NOAA Weather Radar Live,Mosaic S.r.l.,1058079,2013-11-25
+2026-12-03,radar,6,1216396545,Storm Radar: Weather Tracker,The Weather Channel Interactive,140861,2017-06-15
+2026-12-03,radar,7,288419283,RadarScope,"Base Velocity, LLC",2819,2019-02-12
+2026-12-03,radar,8,649264704,Weather Radar - NOAA Channel,Impala Studios,252547,2013-06-11
+2026-12-03,radar,9,1075599309,Police Scanner: Crime Radar,Sepia Software LLC,28472,2016-01-26
+2026-12-03,radar,10,458225159,Weather Hi-Def Radar Forecast,"Maple Media Apps, LLC",76710,2011-09-01
