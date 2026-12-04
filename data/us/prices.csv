@@ -68,16 +68,16 @@ app_id,item,price,price_text,period,checked_at
 1273366668,SQLPro Studio - Lifetime,153.99,$153.99,lifetime,2026-12-02
 1273366668,SQLPro Premium (Monthly),10.99,$10.99,monthly,2026-12-02
 1273366668,SQLPro Premium,75.99,$75.99,other,2026-12-02
-1280464759,Premium,1.99,$1.99,other,2026-11-27
-1280464759,Premium,14.99,$14.99,other,2026-11-27
-1280464759,Mixel Premium,49.99,$49.99,other,2026-11-27
-1280464759,User Creations Pack,0,$0.00,other,2026-11-27
-1280464759,Base Upgrade,3.99,$3.99,other,2026-11-27
-1280464759,Whiskey Pack,1.99,$1.99,other,2026-11-27
-1280464759,Gin Pack,0.99,$0.99,other,2026-11-27
-1280464759,Tiki Pack,1.99,$1.99,other,2026-11-27
-1280464759,Vodka Pack,0.99,$0.99,other,2026-11-27
-1280464759,Tequila & Mezcal Pack,0.99,$0.99,other,2026-11-27
+1280464759,Premium,1.99,$1.99,other,2026-12-04
+1280464759,Premium,14.99,$14.99,other,2026-12-04
+1280464759,Mixel Premium,49.99,$49.99,other,2026-12-04
+1280464759,User Creations Pack,0,$0.00,other,2026-12-04
+1280464759,Base Upgrade,3.99,$3.99,other,2026-12-04
+1280464759,Whiskey Pack,1.99,$1.99,other,2026-12-04
+1280464759,Gin Pack,0.99,$0.99,other,2026-12-04
+1280464759,Tiki Pack,1.99,$1.99,other,2026-12-04
+1280464759,Vodka Pack,0.99,$0.99,other,2026-12-04
+1280464759,Tequila & Mezcal Pack,0.99,$0.99,other,2026-12-04
 1297896111,Diamond Membership,9.99,$9.99,other,2026-11-27
 1297896111,Monthly Diamond Membership,19.99,$19.99,monthly,2026-11-27
 1297896111,500 gold coins,0.99,$0.99,other,2026-11-27
@@ -533,12 +533,12 @@ app_id,item,price,price_text,period,checked_at
 1643541348,Premium,6.99,$6.99,other,2026-11-10
 1643541348,Python IDE Yearly,29.99,$29.99,yearly,2026-11-10
 1643541348,Python IDE Weekly,2.99,$2.99,weekly,2026-11-10
-1644911162,Premium Features,0,$0.00,other,2026-11-21
-1644911162,Premium Features Yearly,39.99,$39.99,yearly,2026-11-21
-1644911162,Premium Features Monthly,9.99,$9.99,monthly,2026-11-21
-1644911162,Premium Features,34.99,$34.99,other,2026-11-21
-1644911162,Premium Features,29.99,$29.99,other,2026-11-21
-1644911162,Premium Features,7.99,$7.99,other,2026-11-21
+1644911162,Premium Features,0,$0.00,other,2026-12-04
+1644911162,Premium Features Yearly,39.99,$39.99,yearly,2026-12-04
+1644911162,Premium Features Monthly,9.99,$9.99,monthly,2026-12-04
+1644911162,Premium Features,34.99,$34.99,other,2026-12-04
+1644911162,Premium Features,29.99,$29.99,other,2026-12-04
+1644911162,Premium Features,7.99,$7.99,other,2026-12-04
 1661045349,1 Week Premium,3.99,$3.99,weekly,2026-11-11
 1661045349,1 Year Premium,59.99,$59.99,yearly,2026-11-11
 1661045349,1 Month Premium,9.99,$9.99,monthly,2026-11-11
@@ -667,13 +667,21 @@ app_id,item,price,price_text,period,checked_at
 6443646933,All Access Pass,3.99,$3.99,other,2026-11-13
 6443646933,20 Game Tickets,1.99,$1.99,other,2026-11-13
 6443646933,Premium Lifetime,17.99,$17.99,lifetime,2026-11-13
-6444286049,Developer Upgrade Yearly,39.99,$39.99,yearly,2026-11-27
-6444286049,Developer Upgrade Monthly,11.99,$11.99,monthly,2026-11-27
-6444286049,Developer Lite,39.99,$39.99,other,2026-11-27
-6444286049,Developer Upgrade,19.99,$19.99,other,2026-11-27
-6444286049,Remove Ads,6.99,$6.99,other,2026-11-27
-6444286049,Developer Upgrade Offer,9.99,$9.99,other,2026-11-27
-6444286049,Developer Yearly Upgrade,39.99,$39.99,yearly,2026-11-27
+6444286049,Developer Upgrade Yearly,39.99,$39.99,yearly,2026-12-04
+6444286049,Developer Upgrade Monthly,11.99,$11.99,monthly,2026-12-04
+6444286049,Developer Lite,39.99,$39.99,other,2026-12-04
+6444286049,Developer Upgrade,19.99,$19.99,other,2026-12-04
+6444286049,Remove Ads,6.99,$6.99,other,2026-12-04
+6444286049,Developer Upgrade Offer,9.99,$9.99,other,2026-12-04
+6444286049,Developer Yearly Upgrade,39.99,$39.99,yearly,2026-12-04
+6444289836,Month,7.99,$7.99,monthly,2026-12-04
+6444289836,Year,52.99,$52.99,yearly,2026-12-04
+6444289836,Year,39.99,$39.99,yearly,2026-12-04
+6444289836,Week,7.99,$7.99,weekly,2026-12-04
+6444289836,Month,9.99,$9.99,monthly,2026-12-04
+6444289836,Year,26.49,$26.49,yearly,2026-12-04
+6444289836,Year,35.99,$35.99,yearly,2026-12-04
+6444289836,Month,4.99,$4.99,monthly,2026-12-04
 6444399635,Developer Upgrade,39.99,$39.99,other,2026-12-02
 6444399635,Developer Upgrade,11.99,$11.99,other,2026-12-02
 6444399635,Developer Lite Upgrade,49.99,$49.99,other,2026-12-02
@@ -1112,9 +1120,9 @@ app_id,item,price,price_text,period,checked_at
 6739734548,Weekly Subscription,9.99,$9.99,weekly,2026-11-18
 6739734548,One-time Purechase $14.99,14.99,$14.99,lifetime,2026-11-18
 6739734548,Weekly Subscription,4.99,$4.99,weekly,2026-11-18
-6739738501,Yearly,39.99,$39.99,yearly,2026-11-27
-6739738501,Monthly,6.99,$6.99,monthly,2026-11-27
-6739738501,Lifetime,99.99,$99.99,lifetime,2026-11-27
+6739738501,Yearly,39.99,$39.99,yearly,2026-12-04
+6739738501,Monthly,6.99,$6.99,monthly,2026-12-04
+6739738501,Lifetime,99.99,$99.99,lifetime,2026-12-04
 6740013449,Get Full Access,9.99,$9.99,other,2026-11-17
 6740013449,Get Full Access,6.99,$6.99,other,2026-11-17
 6740013449,etranslater vip annual,29.99,$29.99,yearly,2026-11-17
@@ -1223,16 +1231,16 @@ app_id,item,price,price_text,period,checked_at
 6744311637,Coins Package 17,2.99,$2.99,other,2026-12-01
 6744311637,Coins Package 5,4.99,$4.99,other,2026-12-01
 6744556427,Weekly Subscription,9.99,$9.99,weekly,2026-11-14
-6744812012,Giftbag5,4.99,$4.99,other,2026-11-19
-6744812012,Giftbag7,19.99,$19.99,other,2026-11-19
-6744812012,Giftbag6,9.99,$9.99,other,2026-11-19
-6744812012,Giftbag1,0.99,$0.99,other,2026-11-19
-6744812012,Giftbag9,49.99,$49.99,other,2026-11-19
-6744812012,Giftbag10,99.99,$99.99,other,2026-11-19
-6744812012,Giftbag2,1.99,$1.99,other,2026-11-19
-6744812012,Giftbag8,24.99,$24.99,other,2026-11-19
-6744812012,Giftbag4,3.99,$3.99,other,2026-11-19
-6744812012,Giftbag3,2.99,$2.99,other,2026-11-19
+6744812012,Giftbag5,4.99,$4.99,other,2026-12-04
+6744812012,Giftbag7,19.99,$19.99,other,2026-12-04
+6744812012,Giftbag6,9.99,$9.99,other,2026-12-04
+6744812012,Giftbag1,0.99,$0.99,other,2026-12-04
+6744812012,Giftbag9,49.99,$49.99,other,2026-12-04
+6744812012,Giftbag10,99.99,$99.99,other,2026-12-04
+6744812012,Giftbag2,1.99,$1.99,other,2026-12-04
+6744812012,Giftbag8,24.99,$24.99,other,2026-12-04
+6744812012,Giftbag4,3.99,$3.99,other,2026-12-04
+6744812012,Giftbag3,2.99,$2.99,other,2026-12-04
 6744909694,JetBack Pro Membership,99.99,$99.99,other,2026-12-01
 6744909694,JetBack Pro Membership,49.99,$49.99,other,2026-12-01
 6745089763,Weekly VIP,29.99,$29.99,weekly,2026-11-21
@@ -1412,6 +1420,14 @@ app_id,item,price,price_text,period,checked_at
 6749782053,Yearly Special,19.99,$19.99,yearly,2026-11-25
 6749782053,Aurora Forecast Yearly,54.99,$54.99,yearly,2026-11-25
 6749782053,AuroraMe Special Offer,19.99,$19.99,other,2026-11-25
+6749889618,A Bit of Gems,1.99,$1.99,other,2026-12-04
+6749889618,A Few Gems,4.99,$4.99,other,2026-12-04
+6749889618,Event Pack,3.99,$3.99,other,2026-12-04
+6749889618,Super Pass Ticket,7.99,$7.99,other,2026-12-04
+6749889618,A Pile of Gems,9.99,$9.99,other,2026-12-04
+6749889618,Event Pack,6.99,$6.99,other,2026-12-04
+6749889618,Special Bundle,3.99,$3.99,other,2026-12-04
+6749889618,Special Bundle,2.99,$2.99,other,2026-12-04
 6749938291,NovaScale Pro Annual,14.99,$14.99,yearly,2026-11-27
 6749938291,NovaScale Pro Monthly,2.99,$2.99,monthly,2026-11-27
 6749938291,NovaScale Pro Lifetime,39.99,$39.99,lifetime,2026-11-27
@@ -1535,27 +1551,27 @@ app_id,item,price,price_text,period,checked_at
 6754365181,500 Coins,4.99,$4.99,other,2026-12-03
 6754413004,Premium,49.99,$49.99,other,2026-12-01
 6754413004,Monthly,7.99,$7.99,monthly,2026-12-01
-6754511325,Tapzz Weekly Subscription,5.99,$5.99,weekly,2026-11-27
-6754511325,Tapzz Monthly Subscription,9.99,$9.99,monthly,2026-11-27
-6754511325,Tapzz Yearly Subscription,34.99,$34.99,yearly,2026-11-27
-6754511325,1 Week pass,9.99,$9.99,weekly,2026-11-27
-6754511325,1 Year pass,29.99,$29.99,yearly,2026-11-27
-6754511325,1 Month pass,14.99,$14.99,monthly,2026-11-27
+6754511325,Tapzz Weekly Subscription,5.99,$5.99,weekly,2026-12-04
+6754511325,Tapzz Monthly Subscription,9.99,$9.99,monthly,2026-12-04
+6754511325,Tapzz Yearly Subscription,34.99,$34.99,yearly,2026-12-04
+6754511325,1 Week pass,9.99,$9.99,weekly,2026-12-04
+6754511325,1 Year pass,29.99,$29.99,yearly,2026-12-04
+6754511325,1 Month pass,14.99,$14.99,monthly,2026-12-04
 6754548876,Weatherly Premium 1 week,6.99,$6.99,weekly,2026-12-03
 6754548876,Weatherly Premium 1 week,9.99,$9.99,weekly,2026-12-03
 6754548876,Weatherly Premium 1 Year,19.99,$19.99,yearly,2026-12-03
 6754548876,Weatherly Premium 1 Year,29.99,$29.99,yearly,2026-12-03
 6754548876,Weatherly Premium 1 Year,39.99,$39.99,yearly,2026-12-03
-6754626612,500 Coins,4.99,$4.99,other,2026-11-17
-6754626612,1000 Coins,9.99,$9.99,other,2026-11-17
-6754626612,Weekly Coin Pack 3,19.99,$19.99,weekly,2026-11-17
-6754626612,Weekly Coin Pack 1,9.99,$9.99,weekly,2026-11-17
-6754626612,2000 Coins,19.99,$19.99,other,2026-11-17
-6754626612,300 COINS,2.99,$2.99,other,2026-11-17
-6754626612,3000 Coins,29.99,$29.99,other,2026-11-17
-6754626612,Weekly Subscription,5.99,$5.99,weekly,2026-11-17
-6754626612,Monthly Coin Pack 2,49.99,$49.99,monthly,2026-11-17
-6754626612,5000 Coins,49.99,$49.99,other,2026-11-17
+6754626612,500 Coins,4.99,$4.99,other,2026-12-04
+6754626612,Weekly Coin Pack 1,9.99,$9.99,weekly,2026-12-04
+6754626612,Weekly Coin Pack 3,19.99,$19.99,weekly,2026-12-04
+6754626612,1000 Coins,9.99,$9.99,other,2026-12-04
+6754626612,2000 Coins,19.99,$19.99,other,2026-12-04
+6754626612,3000 Coins,29.99,$29.99,other,2026-12-04
+6754626612,Weekly Subscription,5.99,$5.99,weekly,2026-12-04
+6754626612,Monthly Coin Pack 2,49.99,$49.99,monthly,2026-12-04
+6754626612,300 COINS,2.99,$2.99,other,2026-12-04
+6754626612,5000 Coins,49.99,$49.99,other,2026-12-04
 6754861642,Imposter Pro — Monthly,4.99,$4.99,monthly,2026-12-01
 6754861642,Imposter Pro — Annual,29.99,$29.99,yearly,2026-12-01
 6754861642,Imposter Pro — Annual,59.99,$59.99,yearly,2026-12-01
@@ -1780,13 +1796,13 @@ app_id,item,price,price_text,period,checked_at
 6758762494,VIP(yearly),149.99,$149.99,yearly,2026-11-11
 6758762494,Coins Pack 15,14.99,$14.99,other,2026-11-11
 6758762494,VIP(weekly),1.99,$1.99,weekly,2026-11-11
-6758783243,RecipeVault Premium,29.99,$29.99,other,2026-11-27
-6758783243,RecipeVault Premium,49.99,$49.99,other,2026-11-27
-6758783243,RecipeVault Premium,39.99,$39.99,other,2026-11-27
-6758783243,RecipeVault Premium,9.99,$9.99,other,2026-11-27
-6758783243,Lifetime Plan,59.99,$59.99,lifetime,2026-11-27
-6758783243,RecipeVault Premium,24.99,$24.99,other,2026-11-27
-6758783243,RecipeVault Premium,2.99,$2.99,other,2026-11-27
+6758783243,RecipeVault Premium,49.99,$49.99,other,2026-12-04
+6758783243,RecipeVault Premium,29.99,$29.99,other,2026-12-04
+6758783243,RecipeVault Premium,9.99,$9.99,other,2026-12-04
+6758783243,RecipeVault Premium,39.99,$39.99,other,2026-12-04
+6758783243,Lifetime Plan,59.99,$59.99,lifetime,2026-12-04
+6758783243,RecipeVault Premium,24.99,$24.99,other,2026-12-04
+6758783243,RecipeVault Premium,2.99,$2.99,other,2026-12-04
 6758960270,GitSync.md Lifetime,9.99,$9.99,lifetime,2026-12-01
 6758984040,Starter Special Pack,0.99,$0.99,other,2026-12-03
 6758984040,Small Gem Pack,1.99,$1.99,other,2026-12-03
@@ -1865,10 +1881,10 @@ app_id,item,price,price_text,period,checked_at
 6760676817,Holy Bible Yearly - Trial,29.99,$29.99,yearly,2026-12-02
 6760676817,Holy Bible Yearly,29.99,$29.99,yearly,2026-12-02
 6760676817,Holy Bible Monthly Pro,9.99,$9.99,monthly,2026-12-02
-6760681118,Claude Drops Pro Annual,12.99,$12.99,yearly,2026-11-10
-6760681118,Claude Drops Pro Monthly,1.99,$1.99,monthly,2026-11-10
-6760681118,Claude Drops Pro,4.99,$4.99,other,2026-11-10
-6760681118,Claude Drops Pro Annual,2.99,$2.99,yearly,2026-11-10
+6760681118,Claude Drops Pro Monthly,1.99,$1.99,monthly,2026-12-04
+6760681118,Claude Drops Pro Annual,12.99,$12.99,yearly,2026-12-04
+6760681118,Claude Drops Pro,4.99,$4.99,other,2026-12-04
+6760681118,Claude Drops Pro Annual,2.99,$2.99,yearly,2026-12-04
 6760705487,SSHive Pro,11.99,$11.99,other,2026-11-06
 6760998152,Offer 2,1.99,$1.99,other,2026-12-01
 6760998152,Offer 3,2.99,$2.99,other,2026-12-01
@@ -1944,9 +1960,9 @@ app_id,item,price,price_text,period,checked_at
 6764201639,Prestige Rebirth,1.99,$1.99,other,2026-12-03
 6764201639,Luxury Weekly Ticket,7.99,$7.99,weekly,2026-12-03
 6764201639,Mine Pack,5.99,$5.99,other,2026-12-03
-6765922336,Flying Pro Annual,59.99,$59.99,yearly,2026-11-27
-6765922336,Flying Pro Weekly,4.99,$4.99,weekly,2026-11-27
-6765922336,Flying Pro Friends,119.99,$119.99,other,2026-11-27
+6765922336,Flying Pro Annual,59.99,$59.99,yearly,2026-12-04
+6765922336,Flying Pro Weekly,4.99,$4.99,weekly,2026-12-04
+6765922336,Flying Pro Friends,119.99,$119.99,other,2026-12-04
 6766297786,Coin 1500,1.99,$1.99,other,2026-12-01
 6766297786,Coin 7000,8.99,$8.99,other,2026-12-01
 6766297786,No Ads,9.99,$9.99,other,2026-12-01
@@ -2081,6 +2097,9 @@ app_id,item,price,price_text,period,checked_at
 6779167923,Group Pack 4,14.99,$14.99,other,2026-11-17
 6779167923,ULTRA BUNDLE,39.99,$39.99,other,2026-11-17
 6779167923,NO ADS BUNDLE,11.99,$11.99,other,2026-11-17
+6779451649,Scale,99.99,$99.99,other,2026-12-04
+6779451649,Growth,29.99,$29.99,other,2026-12-04
+6779451649,Starter,9.99,$9.99,other,2026-12-04
 6779701143,Daily Bite Pro Yearly,59.99,$59.99,yearly,2026-12-01
 6779701143,Daily Bite Pro Monthly,7.99,$7.99,monthly,2026-12-01
 6779701143,Daily Bite Pro Yearly,29.99,$29.99,yearly,2026-12-01
@@ -2255,9 +2274,9 @@ app_id,item,price,price_text,period,checked_at
 6804429760,Mgrs - Land Navigation Weekly Pro,49.99,$49.99,weekly,2026-12-02
 6804429760,"MilGPS , UTM & MGRS Special Offer",29.99,$29.99,other,2026-12-02
 6804429760,UTM - Tactical Navigation Lifetime,99.99,$99.99,lifetime,2026-12-02
-6804464432,Unlimited Access,9.99,$9.99,other,2026-11-27
-6804464432,Unlimited Access,14.99,$14.99,other,2026-11-27
-6804464432,Unlimited Access,29.99,$29.99,other,2026-11-27
+6804464432,Unlimited Access,9.99,$9.99,other,2026-12-04
+6804464432,Unlimited Access,14.99,$14.99,other,2026-12-04
+6804464432,Unlimited Access,29.99,$29.99,other,2026-12-04
 6804930165,Scavenger Pro Weekly,15,$15.00,weekly,2026-11-29
 6804930165,Scavenger Pro Monthly,30,$30.00,monthly,2026-11-29
 6804930165,Scavenger Pro Monthly,47,$47.00,monthly,2026-11-29
@@ -2332,12 +2351,12 @@ app_id,item,price,price_text,period,checked_at
 6821392318,PlayerMap Weekly,4.99,$4.99,weekly,2026-12-02
 6821392318,PlayerMap Lifetime,49.99,$49.99,lifetime,2026-12-02
 6821392318,PlayerMap Monthly,7.99,$7.99,monthly,2026-12-02
-6821960062,Python IDE Pro Lifetime,29.99,$29.99,lifetime,2026-11-11
-6821960062,100 AI Credits,6.99,$6.99,other,2026-11-11
-6821960062,50 AI Credits,3.99,$3.99,other,2026-11-11
-6821960062,Python IDE Pro Weekly,3.99,$3.99,weekly,2026-11-11
-6821960062,Python IDE Pro Yearly,39.99,$39.99,yearly,2026-11-11
-6821960062,Python IDE Pro Monthly,11.99,$11.99,monthly,2026-11-11
+6821960062,Python IDE Pro Lifetime,29.99,$29.99,lifetime,2026-12-04
+6821960062,100 AI Credits,6.99,$6.99,other,2026-12-04
+6821960062,50 AI Credits,3.99,$3.99,other,2026-12-04
+6821960062,Python IDE Pro Weekly,3.99,$3.99,weekly,2026-12-04
+6821960062,Python IDE Pro Yearly,39.99,$39.99,yearly,2026-12-04
+6821960062,Python IDE Pro Monthly,11.99,$11.99,monthly,2026-12-04
 6821961454,14-day Trial,0,$0.00,other,2026-11-24
 6821961454,Lifetime Unlock,5,$5.00,lifetime,2026-11-24
 6822730153,GeoShare Premium Trial,8.99,$8.99,other,2026-11-29
@@ -2347,16 +2366,16 @@ app_id,item,price,price_text,period,checked_at
 6824291797,Lifetime Access,29.99,$29.99,lifetime,2026-11-26
 6824291797,1 Week Access,4.99,$4.99,weekly,2026-11-26
 6824291797,1 Year Access,29.99,$29.99,yearly,2026-11-26
-6824464908,Hushee Sparks,2.99,$2.99,other,2026-11-27
-6824464908,Hushee Sparks,9.99,$9.99,other,2026-11-27
-6824464908,Hushee Sparks,19.99,$19.99,other,2026-11-27
-6824464908,Hushee Sparks,39.99,$39.99,other,2026-11-27
-6824464908,Hushee Pro Monthly,14.99,$14.99,monthly,2026-11-27
-6824464908,Hushee Sparks,79.99,$79.99,other,2026-11-27
-6824464908,Hushee Ultra Monthly,44.99,$44.99,monthly,2026-11-27
-6824464908,Hushee Lite Monthly,4.99,$4.99,monthly,2026-11-27
-6824464908,Hushee Sparks,199.99,$199.99,other,2026-11-27
-6824464908,Hushee Ultra Yearly,299.99,$299.99,yearly,2026-11-27
+6824464908,Hushee Sparks,2.99,$2.99,other,2026-12-04
+6824464908,Hushee Sparks,9.99,$9.99,other,2026-12-04
+6824464908,Hushee Sparks,19.99,$19.99,other,2026-12-04
+6824464908,Hushee Sparks,39.99,$39.99,other,2026-12-04
+6824464908,Hushee Sparks,4.99,$4.99,other,2026-12-04
+6824464908,Hushee Sparks,14.99,$14.99,other,2026-12-04
+6824464908,Hushee Pro Monthly,14.99,$14.99,monthly,2026-12-04
+6824464908,Hushee Sparks,79.99,$79.99,other,2026-12-04
+6824464908,Hushee Ultra Monthly,44.99,$44.99,monthly,2026-12-04
+6824464908,Hushee Lite Monthly,4.99,$4.99,monthly,2026-12-04
 6827649633,Shredder Pro Monthly,9,$9.00,monthly,2026-12-03
 6827649633,Shredder Pro Annual,49,$49.00,yearly,2026-12-03
 6829435739,Pro Lifetime,14.99,$14.99,lifetime,2026-11-22
