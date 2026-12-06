@@ -1,5 +1,5 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-6839183960,Sifted.,"Affiliated Resource Group, Inc.",Food & Drink,top-grossing,6023,44,2026-12-04,2026-12-05,,
+6839183960,Sifted.,"Affiliated Resource Group, Inc.",Food & Drink,top-grossing,6023,44,2026-12-04,2026-12-05,2026-12-06,
 6824348645,Miki Sings,Autodidasker Pty Ltd,Education,top-paid,6017,6,2026-11-22,2026-12-04,2026-12-05,
 6833669070,Chai — Night Letters,Augusto Peixoto,Book,top-free,6018,7,2026-12-03,2026-12-04,2026-12-05,
 6831817039,Farflung - Geography Trivia,BlueMind Software,Games,top-grossing,7018,15,2026-12-03,2026-12-04,2026-12-05,
@@ -96,7 +96,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6756355145,Melody Tunes：make music yours,媚 杨,Music,top-free,6011,67,2026-11-17,2026-11-25,2026-11-26,
 6474173988,Car Driving Master:Police Race,Ngoc vinh trading service company limited,Games,top-free,7013,68,2026-11-24,2026-11-25,2026-11-26,
 1441995575,Sushi Train Tap & Pickup,Starrtec Pty Ltd,Food & Drink,top-free,6023,81,2026-11-22,2026-11-25,2026-11-26,
-474236235,Race Horses Champions for iPhone,Lucas Ferreira Franca,Games,top-paid,7013,50,2026-11-22,2026-11-24,2026-11-25,
+474236235,Race Horses Champions for iPhone,Lucas Ferreira Franca,Games,top-paid,7013,50,2026-11-22,2026-11-24,2026-11-25,2026-12-06
 6743828427,阿福,"Ant Yikang (Guangzhou) Information Technology Co., Ltd.",Medical,top-free,6020,51,2026-11-15,2026-11-24,2026-11-25,
 6804561823,Beluni,Jonathan David Evans,Graphics & Design,top-free,6027,51,2026-11-22,2026-11-24,2026-11-25,
 6758007786,AI Cleaner Storage Cleanup,Komal Gangani,Utilities,top-free,6002,57,2026-11-13,2026-11-24,2026-11-25,
@@ -107,7 +107,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6759250236,Fish Crossroad,Real Slots Games SL,Games,top-free,7006,84,2026-11-22,2026-11-24,2026-11-25,
 6808442340,Steal an Egg Game,Mouna Belfakir,Games,top-free,7011,84,2026-11-21,2026-11-24,2026-11-25,
 6823098660,Yebbi: Ink Painting Studio,Marine Olivier,Graphics & Design,top-free,6027,85,2026-11-21,2026-11-24,2026-11-25,
-718360161,Race Horses Champions 2,Lucas Ferreira Franca,Games,top-paid,7013,91,2026-11-22,2026-11-24,2026-11-25,
+718360161,Race Horses Champions 2,Lucas Ferreira Franca,Games,top-paid,7013,91,2026-11-22,2026-11-24,2026-11-25,2026-12-06
 6828467823,Dunovi,Nguyen Xuan Mai,Graphics & Design,top-free,6027,56,2026-11-16,2026-11-22,2026-11-24,
 6444396305,Octopus Members Portal 2,JL & JK PTY LTD,Business,top-free,6000,70,2026-11-15,2026-11-22,2026-11-24,
 1126113478,Touchscreen Test,Vishal Singh,Business,top-paid,6000,92,2026-11-21,2026-11-22,2026-11-24,

@@ -1,8 +1,9 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-1450718618,ナイト・アンド・ドラゴン２：狂乱の時代,Chiori Nakagawa,Games,top-paid,7003,19,2026-12-04,2026-12-05,,
-6738026699,RSS-Filter – News Feed Reader,Volker Koch,News,top-paid,6009,89,2026-12-04,2026-12-05,,
-6829859573,Spisom Bena,Luther Arnold,Graphics & Design,top-free,6027,91,2026-12-03,2026-12-05,,
-6828782668,Veylumi,Tripta Dixit,Graphics & Design,top-free,6027,94,2026-12-04,2026-12-05,,
+6759535975,earmarkIQ,EarmarkIQ Ltd,Finance,top-grossing,6015,70,2026-12-04,2026-12-06,,
+1450718618,ナイト・アンド・ドラゴン２：狂乱の時代,Chiori Nakagawa,Games,top-paid,7003,19,2026-12-04,2026-12-05,2026-12-06,
+6738026699,RSS-Filter – News Feed Reader,Volker Koch,News,top-paid,6009,89,2026-12-04,2026-12-05,2026-12-06,
+6829859573,Spisom Bena,Luther Arnold,Graphics & Design,top-free,6027,91,2026-12-03,2026-12-05,2026-12-06,
+6828782668,Veylumi,Tripta Dixit,Graphics & Design,top-free,6027,94,2026-12-04,2026-12-05,2026-12-06,
 6833669070,Chai — Night Letters,Augusto Peixoto,Book,top-free,6018,3,2026-12-03,2026-12-04,2026-12-05,
 6825670570,Plinkle,Quenwardle,Games,top-free,7006,11,2026-12-03,2026-12-04,2026-12-05,
 1671341729,Poly Buzz: AI Character Pals,Anastasia Zakrevska,Productivity,top-free,6007,15,2026-12-03,2026-12-04,2026-12-05,
@@ -90,7 +91,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6449959160,Trial Car Driving - Car Crash,Ngoc vinh trading service company limited,Games,top-free,7013,85,2026-11-17,2026-11-25,2026-11-26,
 6502456017,Cleaner: Photo Cleanup,Codespace Dijital Hizmetler Anonim Şirketi,Utilities,top-grossing,6002,89,2026-11-24,2026-11-25,2026-11-26,
 1292263903,Duty Pro - Pocket Police Guide,Simon King,Reference,top-paid,6006,12,2026-11-17,2026-11-24,2026-11-25,2026-11-29
-474236235,Race Horses Champions for iPhone,Lucas Ferreira Franca,Games,top-paid,7013,30,2026-11-22,2026-11-24,2026-11-25,
+474236235,Race Horses Champions for iPhone,Lucas Ferreira Franca,Games,top-paid,7013,30,2026-11-22,2026-11-24,2026-11-25,2026-12-06
 378272803,German Learner's Dictionary,Langenscheidt-Verlag Gesellschaft m.b.H.,Reference,top-paid,6006,45,2026-11-11,2026-11-24,2026-11-25,
 417187334,Verto Studio 3D,Verto Studio LLC,Productivity,top-paid,6007,49,2026-11-16,2026-11-24,2026-11-25,
 6804561823,Beluni,Jonathan David Evans,Graphics & Design,top-free,6027,49,2026-11-22,2026-11-24,2026-11-25,
@@ -99,9 +100,9 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 1499291911,Powers of 10,James Tunick,Education,top-paid,6017,69,2026-11-18,2026-11-24,2026-11-25,
 1271226087,ChordAid: Chord Finder,EMSI SOFT,Music,top-paid,6011,73,2026-11-16,2026-11-24,2026-11-25,
 6636492811,Gem Genius AI,Trisphere Apps LLC,Shopping,top-paid,6024,73,2026-11-21,2026-11-24,2026-11-25,
-1138034723,Jumping Horses Champions 2,Lucas Ferreira Franca,Games,top-paid,7013,85,2026-11-22,2026-11-24,2026-11-25,
+1138034723,Jumping Horses Champions 2,Lucas Ferreira Franca,Games,top-paid,7013,85,2026-11-22,2026-11-24,2026-11-25,2026-12-06
 6695743269,Tinnitus Ease,ROLAND PETER SJOBERG,Health & Fitness,top-paid,6013,85,2026-11-09,2026-11-24,2026-11-25,
-718360161,Race Horses Champions 2,Lucas Ferreira Franca,Games,top-paid,7013,99,2026-11-11,2026-11-24,2026-11-25,
+718360161,Race Horses Champions 2,Lucas Ferreira Franca,Games,top-paid,7013,99,2026-11-11,2026-11-24,2026-11-25,2026-12-06
 6828467823,Dunovi,Nguyen Xuan Mai,Graphics & Design,top-free,6027,30,2026-11-16,2026-11-22,2026-11-24,
 6737279420,Growatt Off-Peak Planner,Marc Haywood,Utilities,top-paid,6002,34,2026-11-19,2026-11-22,2026-11-24,2026-11-25
 6733240129,C2W,Nicholas Einhorn,Entertainment,top-paid,6016,78,2026-11-08,2026-11-22,2026-11-24,2026-11-27
@@ -196,7 +197,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 1568546440,culur: Custom Colour by Number,CULUR INC.,Graphics & Design,top-paid,6027,58,2026-11-12,2026-11-13,2026-11-14,
 6824466512,"Bistre,",SANDOR VINCZE,Graphics & Design,top-free,6027,66,2026-11-12,2026-11-13,2026-11-14,
 6749524394,Movia AI: Photo to Video Maker,DEEP LINK META LIMITED,Photo & Video,top-grossing,6008,67,2026-11-09,2026-11-13,2026-11-14,
-6738055495,Piercing AR,nelson rebolo,Lifestyle,top-paid,6012,78,2026-11-03,2026-11-13,2026-11-14,
+6738055495,Piercing AR,nelson rebolo,Lifestyle,top-paid,6012,78,2026-11-03,2026-11-13,2026-11-14,2026-12-06
 6800558343,EtherNova-ETH Cloud Mining,YL Innovation,Finance,top-grossing,6015,93,2026-11-06,2026-11-13,2026-11-14,2026-11-16
 6815534594,A Lone Journey: Isekai,EDU WORLD EDUCATION JOINT STOCK COMPANY,Games,top-free,7002,96,2026-11-04,2026-11-13,2026-11-14,
 1591826245,Miter Angle Calculator,Ronnie Hurst,Productivity,top-paid,6007,36,2026-11-07,2026-11-12,2026-11-13,2026-11-14

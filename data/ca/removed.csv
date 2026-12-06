@@ -1,6 +1,6 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-6839183960,Sifted.,"Affiliated Resource Group, Inc.",Food & Drink,top-grossing,6023,73,2026-12-04,2026-12-05,,
-6828782668,Veylumi,Tripta Dixit,Graphics & Design,top-free,6027,99,2026-12-04,2026-12-05,,
+6839183960,Sifted.,"Affiliated Resource Group, Inc.",Food & Drink,top-grossing,6023,73,2026-12-04,2026-12-05,2026-12-06,
+6828782668,Veylumi,Tripta Dixit,Graphics & Design,top-free,6027,99,2026-12-04,2026-12-05,2026-12-06,
 6833669070,Chai — Night Letters,Augusto Peixoto,Book,top-free,6018,4,2026-12-03,2026-12-04,2026-12-05,
 1671341729,Poly Buzz: AI Character Pals,Anastasia Zakrevska,Productivity,top-free,6007,19,2026-12-03,2026-12-04,2026-12-05,
 6757948021,Popia - AI Stories & Creators,METASTONE PTE. LTD.,Entertainment,top-grossing,6016,19,2026-12-03,2026-12-04,2026-12-05,
@@ -91,18 +91,18 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6815758190,CarScreen - Car Video Player,Emre Ayar,Utilities,top-free,6002,61,2026-11-22,2026-11-25,2026-11-26,
 6474173988,Car Driving Master:Police Race,Ngoc vinh trading service company limited,Games,top-free,7013,63,2026-11-24,2026-11-25,2026-11-26,
 6792095420,TV Cast: Mirror Video & Photos,Ozuna Limited,Utilities,top-grossing,6002,91,2026-11-24,2026-11-25,2026-11-26,
-1138034723,Jumping Horses Champions 2,Lucas Ferreira Franca,Games,top-paid,7016,11,2026-11-22,2026-11-24,2026-11-25,
+1138034723,Jumping Horses Champions 2,Lucas Ferreira Franca,Games,top-paid,7016,11,2026-11-22,2026-11-24,2026-11-25,2026-12-06
 6804561823,Beluni,Jonathan David Evans,Graphics & Design,top-grossing,6027,30,2026-11-22,2026-11-24,2026-11-25,
 583728698,Assistant de jeux de lettres,Diagonal SAS,Games,top-paid,7019,40,2026-11-22,2026-11-24,2026-11-25,
 6636543626,Authenticator－2FA Verification,FLOOMIX LTD,Utilities,top-grossing,6002,45,2026-11-22,2026-11-24,2026-11-25,
 6758007786,AI Cleaner Storage Cleanup,Komal Gangani,Utilities,top-free,6002,49,2026-11-21,2026-11-24,2026-11-25,
 6820876045,"Trekly,",Max Parker,Travel,top-grossing,6003,49,2026-11-18,2026-11-24,2026-11-25,
-474236235,Race Horses Champions for iPhone,Lucas Ferreira Franca,Games,top-paid,7013,56,2026-11-22,2026-11-24,2026-11-25,
+474236235,Race Horses Champions for iPhone,Lucas Ferreira Franca,Games,top-paid,7013,56,2026-11-22,2026-11-24,2026-11-25,2026-12-06
 6743828427,阿福,"Ant Yikang (Guangzhou) Information Technology Co., Ltd.",Medical,top-free,6020,57,2026-11-15,2026-11-24,2026-11-25,
 6636492811,Gem Genius AI,Trisphere Apps LLC,Shopping,top-paid,6024,69,2026-11-21,2026-11-24,2026-11-25,
 6744685731,"Email for Hotmail, Outlook",Hoang Huu Thang,Utilities,top-free,6002,72,2026-11-13,2026-11-24,2026-11-25,
 6753928362,Smart Cleaner-Ai Cleaner,"TINY BOLT (HK) CO., LIMITED",Productivity,top-free,6007,91,2026-11-09,2026-11-24,2026-11-25,2026-12-02
-718360161,Race Horses Champions 2,Lucas Ferreira Franca,Games,top-paid,7013,94,2026-11-22,2026-11-24,2026-11-25,
+718360161,Race Horses Champions 2,Lucas Ferreira Franca,Games,top-paid,7013,94,2026-11-22,2026-11-24,2026-11-25,2026-12-06
 6833097517,Super Light Stage,THACKERY ISLINGTON,Photo & Video,top-free,6008,95,2026-11-19,2026-11-24,2026-11-25,
 6828467823,Dunovi,Nguyen Xuan Mai,Graphics & Design,top-free,6027,62,2026-11-15,2026-11-22,2026-11-24,
 6749500972,哔咔漫岛-二次元日韩耽美漫画大全,wuhanmanciyuan,Book,top-paid,6018,2,2026-11-13,2026-11-21,2026-11-22,

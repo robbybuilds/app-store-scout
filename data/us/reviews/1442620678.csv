@@ -184,6 +184,7 @@ id,rating,version,date,title,body
 5687190969,4,4.0.2,2020-03-20,功能很多体验良好,个人非常喜欢的一款网络代理工具
 5346915686,4,4.0.1,2020-01-01,Great app,Useful and Stable.
 4433085050,4,3.8.1,2019-07-09,什么时候支持ssr,什么时候支持ssr
+14873027657,5,6.0.1,2026-12-05,请支持针对quic的mitm,场景是 tvOS 的 YouTube 走 HTTP/3 导致 MITM 失效。
 14692064309,5,5.23.0,2026-10-21,"Very powerful, reliable, customizable",-
 14557364140,5,5.22.1,2026-09-16,希望以后能支持vless,希望以后能支持vless
 14518708039,5,5.22.0,2026-09-06,very good,very good

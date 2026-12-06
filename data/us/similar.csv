@@ -339,16 +339,16 @@ app_id,position,similar_id,name,developer,checked_at
 1462586500,8,6499447166,eNES: NES & SNES Retro Emu,Mattia La Spina,2026-12-02
 1462586500,9,6475089549,Matter Utilities,DIGITAL FORTRESS COMPANY LIMITED,2026-12-02
 1462586500,10,6469385251,Xogot: Godot for iPad & iPhone,"Xibbon, Inc",2026-12-02
-1465448609,1,1233662353,PostgreSQL Client,Filippo Maguolo,2026-11-03
-1465448609,2,1406175528,MySQL Mobile Client,Filippo Maguolo,2026-11-03
-1465448609,3,6748593720,Ocean for DO,FarFetched,2026-11-03
-1465448609,4,1608857736,Hodor - HTTP(s) Packet Sniffer,"Chengdu Feng Chui Ye Technology Co., Ltd",2026-11-03
-1465448609,5,6443620901,AppsOnAir,Logicwind Technologies LLP,2026-11-03
-1465448609,6,6738366063,SMS Verification Number GetSMS,CODE MAGNET,2026-11-03
-1465448609,7,1581435632,A1 HTML Editor,Merbin Joe,2026-11-03
-1465448609,8,6448794019,"Code Editor: HTML, Python, JS",Julian Lau,2026-11-03
-1465448609,9,1544598494,JDoodle: Code Compiler,Nutpan Pty Ltd,2026-11-03
-1465448609,10,1232603544,HTTPBot: API & HTTP Client,Arvindh Sukumar,2026-11-03
+1465448609,1,1233662353,DB Compass for PostgreSQL,Filippo Maguolo,2026-12-06
+1465448609,2,1406175528,DB Compass for MySQL,Filippo Maguolo,2026-12-06
+1465448609,3,1581435632,A1 HTML Editor,Merbin Joe,2026-12-06
+1465448609,4,6748593720,Ocean for DO,FarFetched,2026-12-06
+1465448609,5,1608857736,Hodor - HTTP(s) Packet Sniffer,"Chengdu Feng Chui Ye Technology Co., Ltd",2026-12-06
+1465448609,6,1544598494,JDoodle: Code Compiler,JDoodle Labs Pty Ltd,2026-12-06
+1465448609,7,6503167083,WIFI Analyzer - DNS Speed Test,Phan Nhut,2026-12-06
+1465448609,8,6448794019,"Code Editor: HTML, Python, JS",Julian Lau,2026-12-06
+1465448609,9,6443620901,AppsOnAir,Logicwind Technologies LLP,2026-12-06
+1465448609,10,6737447574,XML Viewer & XML Editor,Utsav Mangla,2026-12-06
 1465903782,1,1268937966,Camera Translator: AI Picture,FLOWMATIC PTE. LTD,2026-11-17
 1465903782,2,1036725690,Voice Translator: AI Translate,BPMobile,2026-11-17
 1465903782,3,6738304985,Translate AI - Live Translate,HEYOS,2026-11-17
@@ -549,6 +549,16 @@ app_id,position,similar_id,name,developer,checked_at
 1537890432,8,1532016070,5 Second Rule: Party Cards,Kristian Markovic,2026-12-01
 1537890432,9,1453837845,Charades - Family & Party Game,Dmytro Cheverda,2026-12-01
 1537890432,10,623592465,Heads Up!,Warner Bros.,2026-12-01
+1540196240,1,1669762026,Baby Led Weaning App - BLW,Drama Labs GmbH,2026-12-06
+1540196240,2,6477230784,101 before one,101 before one LLC,2026-12-06
+1540196240,3,6443476323,Baby Foods Tracker,Roberto Vieira,2026-12-06
+1540196240,4,409157308,Annabel Karmel Kids Recipes,Annabel Karmel Group Holdings Limited,2026-12-06
+1540196240,5,6469321012,Starting Solids & Baby Food,WISERAPPS YAZILIM HIZMETLERI ANONIM SIRKETI,2026-12-06
+1540196240,6,6744701507,BabyPlate: Starting Solids,HOLYMAKE SP Z O O,2026-12-06
+1540196240,7,1529870663,My Little Food Critic,my little food critic,2026-12-06
+1540196240,8,6744023739,Little Spoon,"Little Spoon, Inc.",2026-12-06
+1540196240,9,1572670746,Little Lunches: Kids Meals,Little Lunches Corp.,2026-12-06
+1540196240,10,6447555609,Nurture Life,"Nurture Life, Inc",2026-12-06
 1542516206,1,1050023752,UAV Forecast,Matthew LLOYD,2026-11-05
 1542516206,2,6737102940,Drone UAV Fly Forecast: AirMap,Phong Pham,2026-11-05
 1542516206,3,288286079,AeroWeather Lite,Lakehorn AG,2026-11-05
@@ -829,6 +839,16 @@ app_id,position,similar_id,name,developer,checked_at
 1630290905,8,6443823893,سوا بلاي,Alef Innovation Network FZ-LLC,2026-11-26
 1630290905,9,6752764540,Jalsat: Play & Chat,PARCHIS HK Limited,2026-11-26
 1630290905,10,1136146687,VIP بلوت,Tamatem Inc.,2026-11-26
+1633046907,1,6443915856,InkTale - Curated Stories,旭意 温,2026-12-06
+1633046907,2,1458083055,TapRead - Read Good Story,SevenCat Interactive Technology Limited,2026-12-06
+1633046907,3,1556961805,PickNovel - Novels & Stories,HONG KONG RUIPAI TECHNOLOGY LIMITED,2026-12-06
+1633046907,4,6443462029,NovelOasis-Read Without Limits,Q-VON PTE. LTD.,2026-12-06
+1633046907,5,1564066347,LeReader- Navigate New Tales,"Q-VON TECHNOLOGY CO., LIMITED",2026-12-06
+1633046907,6,6476182261,"iFnovel - Books,Web Novel","Tianjin Yueyou Culture Technology Co., Ltd.",2026-12-06
+1633046907,7,1524592877,WeRead: Popular Books & Novels,"ChangYi Co.,Ltd",2026-12-06
+1633046907,8,6465031472,MetroNovel - Let Stories Shine,LITERIE PTE. LTD.,2026-12-06
+1633046907,9,6754126211,LeafNovel - Unlimited Stories,"Beijing Shengyan Technology Co., Ltd",2026-12-06
+1633046907,10,6443988199,Yestory - Read Books & Booktok,Yestory Mobile Development Limited.,2026-12-06
 1640037895,1,1542440769,Qaly | ECG Reader,"Qaly, Inc.",2026-12-05
 1640037895,2,1664530786,Fractures: Splinting App,Tom Fadial,2026-12-05
 1640037895,3,327963391,Pedi STAT,James M Kempema MD PA,2026-12-05
@@ -959,6 +979,16 @@ app_id,position,similar_id,name,developer,checked_at
 1673078434,8,6749602635,Provecho,"Provecho, Inc.",2026-11-12
 1673078434,9,1553858589,Only Recipes: Recipe Keeper,Parra LLC,2026-11-12
 1673078434,10,1485684361,Crockpot Recipes-Meal Planner,Riafy Technologies Pvt. Ltd.,2026-11-12
+288419283,1,1439881811,RadarOmega: Doppler Radar App,SDS Weather LLC,2026-12-06
+288419283,2,6739154126,WeatherFront - Radar & Models,WeatherFront LLC,2026-12-06
+288419283,3,6736407724,WeatherWise.app,Interactive Weather Limited,2026-12-06
+288419283,4,528748182,NWS Weather: Deep Weather,Rate Of Climb Industries,2026-12-06
+288419283,5,526831380,Storm Shield,Mosaic S.r.l.,2026-12-06
+288419283,6,325683306,MyRadar Weather Radar Pro,"Aviation Data Systems, Inc",2026-12-06
+288419283,7,1216396545,Storm Radar: Weather Tracker,The Weather Channel Interactive,2026-12-06
+288419283,8,1041249132,Doppler Radar: Live Rain Map,Voros Innovation,2026-12-06
+288419283,9,1171250052,wXL23,Josh Green,2026-12-06
+288419283,10,945662980,Storm Tracker°,Impala Studios,2026-12-06
 340368403,1,1604416308,Ramen Map - Always Jiro,naoki wakata,2026-12-01
 340368403,2,1183241149,TableCheck - Reservations,TableCheck Inc.,2026-12-01
 340368403,3,311691979,楽天ぐるなび,"Gurunavi, Inc.",2026-12-01
@@ -969,16 +999,16 @@ app_id,position,similar_id,name,developer,checked_at
 340368403,8,1001399742,レストランを簡単予約！一休.comレストラン,IKYU Corporation,2026-12-01
 340368403,9,1541129177,The MICHELIN Guide,Tablet Inc,2026-12-01
 340368403,10,1059134258,クラシル - 毎日の献立に！レシピ動画で料理がおいしく作れる,"Kurashiru, Inc",2026-12-01
-409157308,1,1529870663,My Little Food Critic,my little food critic,2026-11-29
-409157308,2,1540196240,BLW Meals: Starting Solids,BLW SOCIAL PTE. LTD.,2026-11-29
-409157308,3,1669762026,Baby Led Weaning App - BLW,Drama Labs GmbH,2026-11-29
-409157308,4,1613090960,Kids Meals: Recipes & Guides,BLW SOCIAL PTE. LTD.,2026-11-29
-409157308,5,6744701507,BabyPlate: Starting Solids,HOLYMAKE SP Z O O,2026-11-29
-409157308,6,1572670746,Little Lunches: Kids Meals,Little Lunches Corp.,2026-11-29
-409157308,7,6477230784,101 before one,101 before one LLC,2026-11-29
-409157308,8,1494799386,Baby Food,Mihran Dovlatyan,2026-11-29
-409157308,9,6469321012,Starting Solids & Baby Food,WISERAPPS YAZILIM HIZMETLERI ANONIM SIRKETI,2026-11-29
-409157308,10,6443476323,Baby Foods Tracker,Roberto Vieira,2026-11-29
+409157308,1,1529870663,My Little Food Critic,my little food critic,2026-12-06
+409157308,2,1540196240,BLW Meals: Starting Solids,BLW SOCIAL PTE. LTD.,2026-12-06
+409157308,3,1669762026,Baby Led Weaning App - BLW,Drama Labs GmbH,2026-12-06
+409157308,4,6744701507,BabyPlate: Starting Solids,HOLYMAKE SP Z O O,2026-12-06
+409157308,5,1613090960,Kids Meals: Recipes & Guides,BLW SOCIAL PTE. LTD.,2026-12-06
+409157308,6,1572670746,Little Lunches: Kids Meals,Little Lunches Corp.,2026-12-06
+409157308,7,6469321012,Starting Solids & Baby Food,WISERAPPS YAZILIM HIZMETLERI ANONIM SIRKETI,2026-12-06
+409157308,8,1494799386,Baby Food,Mihran Dovlatyan,2026-12-06
+409157308,9,6477230784,101 before one,101 before one LLC,2026-12-06
+409157308,10,6443476323,Baby Foods Tracker,Roberto Vieira,2026-12-06
 418032026,1,300412347,OnTheSnow Ski & Snow Report,OnTheSnow / Skiinfo,2026-12-01
 418032026,2,780890907,OpenSnow,"Cloudnine Weather, Inc.",2026-12-01
 418032026,3,1300009673,Snow Report & Forecast,"LW Brands, LLC",2026-12-01
@@ -1209,16 +1239,16 @@ app_id,position,similar_id,name,developer,checked_at
 6448125670,8,6479996118,Ant Colony: Wild Forest Game,HYPERCELL SIA,2026-12-03
 6448125670,9,6469102709,Craft World Builder,VOYA Games GmbH,2026-12-03
 6448125670,10,6745453949,Wild Hive - Build & Survive,Studio 42,2026-12-03
-6448362669,1,1501532023,ServerCat - SSH Terminal & VPS,"Early Moon, LLC",2026-11-26
-6448362669,2,1591150334,Docker Server Admin,婉媚 邵,2026-11-26
-6448362669,3,1581548562,Docker Manager GUI - WhaleDeck,Florian Seida,2026-11-26
-6448362669,4,1336634154,SSH Client - Secure ShellFish,Anders Borum,2026-11-26
-6448362669,5,1566480505,PortX - SSH (Deprecated),"NetSarang Computer, Inc.",2026-11-26
-6448362669,6,1558156247,Terminal & SSH,Pavlo Kravchenko,2026-11-26
-6448362669,7,1356504527,Commands for Linux Terminal,雷 戴,2026-11-26
-6448362669,8,6739386670,Termix: SSH Client & Terminal,Simon Zvara,2026-11-26
-6448362669,9,6470526961,ProxMate,Lars Herres,2026-11-26
-6448362669,10,6446004887,Uptime Kuma Manager,Peng Lyu,2026-11-26
+6448362669,1,1501532023,ServerCat - SSH Terminal & VPS,"Early Moon, LLC",2026-12-06
+6448362669,2,1591150334,Docker Server Admin,婉媚 邵,2026-12-06
+6448362669,3,1336634154,SSH Client - Secure ShellFish,Anders Borum,2026-12-06
+6448362669,4,1581548562,Docker Manager GUI - WhaleDeck,Florian Seida,2026-12-06
+6448362669,5,1566480505,PortX - SSH (Deprecated),"NetSarang Computer, Inc.",2026-12-06
+6448362669,6,1356504527,Commands for Linux Terminal,雷 戴,2026-12-06
+6448362669,7,6739386670,Termix: SSH Client & Terminal,Simon Zvara,2026-12-06
+6448362669,8,6470526961,ProxMate,Lars Herres,2026-12-06
+6448362669,9,6446004887,Uptime Kuma Manager,Peng Lyu,2026-12-06
+6448362669,10,1558156247,Terminal & SSH,Pavlo Kravchenko,2026-12-06
 6450535928,1,6444545478,C++ Shell - C++ code compiler,"Phoenix Lab Technology Co., Ltd.",2026-11-13
 6450535928,2,413897608,Pastel,Steven Troughton-Smith,2026-11-13
 6450535928,3,1608857736,Hodor - HTTP(s) Packet Sniffer,"Chengdu Feng Chui Ye Technology Co., Ltd",2026-11-13
@@ -1259,16 +1289,16 @@ app_id,position,similar_id,name,developer,checked_at
 6464310229,8,1627205148,NovelFlow-Unlimited Books,RNOVEL PTE. LTD.,2026-11-29
 6464310229,9,1600844711,MegaNovel - fiction & webtoon,SINGAPORE NEW READING TECHNOLOGY PTE. LTD.,2026-11-29
 6464310229,10,1529860201,Leera - Reading Best Webnovels,"ChangYi Co.,Ltd",2026-11-29
-6468674686,1,6743496454,CookShelf: Search Cookbooks,CookShelf Inc,2026-11-29
-6468674686,2,1476621703,ckbk: discover great cookbooks,1000 Cookbooks Ltd,2026-11-29
-6468674686,3,1568122827,The Doctor’s Kitchen,Doctor's Kitchen Digital Ltd,2026-11-29
-6468674686,4,6753083711,King Arthur Baking,King Arthur Baking,2026-11-29
-6468674686,5,1572826611,SO VEGAN: Healthy Recipes,Plant Future 22 LTD,2026-11-29
-6468674686,6,1365223384,America's Test Kitchen,America's Test Kitchen LP,2026-11-29
-6468674686,7,6670216494,Mob: Meal Planner and Recipes,Mouth Group Limited,2026-11-29
-6468674686,8,911422904,NYT Cooking: Quick Tasty Meals,The New York Times Company,2026-11-29
-6468674686,9,6469005148,Eater,"Vox Media, Inc.",2026-11-29
-6468674686,10,6446636927,GAIL's Bakery,Gail's,2026-11-29
+6468674686,1,6743496454,CookShelf: Search Cookbooks,CookShelf Inc,2026-12-06
+6468674686,2,1476621703,ckbk: Cookbooks & Recipes,1000 Cookbooks Ltd,2026-12-06
+6468674686,3,6753083711,King Arthur Baking,King Arthur Baking,2026-12-06
+6468674686,4,1568122827,The Doctor’s Kitchen,Doctor's Kitchen Digital Ltd,2026-12-06
+6468674686,5,6670216494,Mob: Meal Planner and Recipes,Mouth Group Limited,2026-12-06
+6468674686,6,1365223384,America's Test Kitchen,America's Test Kitchen LP,2026-12-06
+6468674686,7,1572826611,SO VEGAN: Healthy Recipes,Plant Future 22 LTD,2026-12-06
+6468674686,8,6469005148,Eater,"Vox Media, Inc.",2026-12-06
+6468674686,9,6446636927,GAIL's Bakery,Gail's,2026-12-06
+6468674686,10,911422904,NYT Cooking: Quick Tasty Meals,The New York Times Company,2026-12-06
 6468928108,1,6756808430,Fleet: Planes You’ve Flown,FLEET APP LLC,2026-11-16
 6468928108,2,6742445816,OnlyFlights Live Flight Status,Aliaksandr Huryn,2026-11-16
 6468928108,3,6742110324,2Flights - Live Flight Tracker,Ulugbek Muslitdinov,2026-11-16
@@ -1599,6 +1629,16 @@ app_id,position,similar_id,name,developer,checked_at
 6736395270,8,6747019708,Cafe Life: Coffee Mania,"Supercent, Inc.",2026-12-02
 6736395270,9,6475162035,Hidden Tales - Find Objects!,LEAP BILISIM TEKNOLOJILERI VE YAZILIM TICARET ANONIM SIRKETI,2026-12-02
 6736395270,10,6739613693,Color Juice Craze,"HIGGS TECHNOLOGY CO., LIMITED",2026-12-02
+6736407724,1,6739154126,WeatherFront - Radar & Models,WeatherFront LLC,2026-12-06
+6736407724,2,1439881811,RadarOmega: Doppler Radar App,SDS Weather LLC,2026-12-06
+6736407724,3,288419283,RadarScope,"Base Velocity, LLC",2026-12-06
+6736407724,4,1424517685,Drive Weather,Concept Elements LLC,2026-12-06
+6736407724,5,526831380,Storm Shield,Mosaic S.r.l.,2026-12-06
+6736407724,6,1425879996,DeerCast-Prep. Predict. Pursue,GSM Outdoors,2026-12-06
+6736407724,7,1673731295,Weather Navigation for Car!,byss mobile,2026-12-06
+6736407724,8,649264704,Weather Radar - NOAA Channel,Impala Studios,2026-12-06
+6736407724,9,1216396545,Storm Radar: Weather Tracker,The Weather Channel Interactive,2026-12-06
+6736407724,10,1031653653,What The Forecast?!!,"Affiliated Apps, LLC",2026-12-06
 6736602732,1,6760000154,StormNet,"Cloudnine Weather, Inc.",2026-12-03
 6736602732,2,6462927563,Flash Weather: Future Radar,Flash Scientific Technology,2026-12-03
 6736602732,3,6740167974,WeatherAI - Forecast & Radar,Timothy Morse,2026-12-03
@@ -1969,16 +2009,16 @@ app_id,position,similar_id,name,developer,checked_at
 6745097949,8,6469385251,Xogot: Godot for iPad & iPhone,"Xibbon, Inc",2026-12-03
 6745097949,9,6759795486,Mobile IDE for Antigravity AI,Uladzsislau Luchkouski,2026-12-03
 6745097949,10,6448362669,NeoServer SSH Mosh Terminal,"Space-Time Transformation Technology Co., Ltd.",2026-12-03
-6745120053,1,6754861642,Imposter AI - Timer Party Game,Tomi Arakaki,2026-11-29
-6745120053,2,6749012623,Imposter Game — Fakeit,smak apps,2026-11-29
-6745120053,3,6753783454,Imposter Game - Faky,Prosperize,2026-11-29
-6745120053,4,6751921938,Imposter Game: Who Is It?,Calico Studio Inc.,2026-11-29
-6745120053,5,1299191826,Out of the Loop,Tasty Rook,2026-11-29
-6745120053,6,1562982547,Impostor Party® Games,Jesus Calleja Rodriguez,2026-11-29
-6745120053,7,6473058122,Charades Guess Game · Guessly,smak apps,2026-11-29
-6745120053,8,6752291600,Spaceship Defense TD,Funnel Entertainment,2026-11-29
-6745120053,9,1583243200,Headbands: Charades for Adults,Uniqo Lab.,2026-11-29
-6745120053,10,1436433223,Spy: Imposter Game,Matvey Kavtorov,2026-11-29
+6745120053,1,6754861642,Imposter AI - Timer Party Game,Tomi Arakaki,2026-12-06
+6745120053,2,6749012623,Imposter Game — Fakeit,smak apps,2026-12-06
+6745120053,3,6753783454,Imposter Game - Faky,Prosperize,2026-12-06
+6745120053,4,6751921938,Imposter Game: Who Is It?,Calico Studio Inc.,2026-12-06
+6745120053,5,6473058122,Charades Guess Game · Guessly,smak apps,2026-12-06
+6745120053,6,1583243200,Headbands: Charades for Adults,Uniqo Lab.,2026-12-06
+6745120053,7,1562982547,Impostor Party® Games,Jesus Calleja Rodriguez,2026-12-06
+6745120053,8,1299191826,Out of the Loop,Tasty Rook,2026-12-06
+6745120053,9,1436433223,Spy: Imposter Game,Matvey Kavtorov,2026-12-06
+6745120053,10,6743079008,Blippi's Curiosity Club,Moonbug Entertainment Ltd,2026-12-06
 6745152251,1,6504657055,Explode 2: Get Exposed,Sebastien Menozzi,2026-12-05
 6745152251,2,6743406417,Exposed Party: Game Reveal Fun,Snash UG (haftungsbeschraenkt),2026-12-05
 6745152251,3,6446330973,Exposed Game: Party Lab,MindShark Games Limited,2026-12-05
@@ -2079,16 +2119,16 @@ app_id,position,similar_id,name,developer,checked_at
 6746768148,8,1463931486,Lowrance: app for anglers,Navico Norway AS,2026-11-15
 6746768148,9,1116089313,ActiveCaptain®,Garmin,2026-11-15
 6746768148,10,1305237481,BaseMap: 3D Hunting Maps & GPS,BaseMap Inc,2026-11-15
-6746864440,1,6761975936,Party Roulette Group: PartyGo,Rohitkumar Kansagra,2026-11-29
-6746864440,2,6755069139,TapRush: Party word game,Rmb Studios,2026-11-29
-6746864440,3,1475069754,Hexa Jigsaw Puzzle ®,Ilyon Dynamics Ltd.,2026-11-29
-6746864440,4,6757776346,Taco Car Ghost Cheers Pizza,Two4Tea,2026-11-29
-6746864440,5,1509475852,Password Group Party Game,DH3 Games,2026-11-29
-6746864440,6,6756533285,Imposter: Party & Group Games,Titun LLC,2026-11-29
-6746864440,7,6737725447,5 sec to name 3 things game,Silvia Lang,2026-11-29
-6746864440,8,6758512466,Spectrum: Mind Reading Game,Zinance Inc.,2026-11-29
-6746864440,9,6753659486,Perfect Match: Headsynch,Rmb Studios,2026-11-29
-6746864440,10,6749168388,Guess The Person - Who Am I?,Appcano LLC,2026-11-29
+6746864440,1,6761975936,Party Roulette Group: PartyGo,Rohitkumar Kansagra,2026-12-06
+6746864440,2,6755069139,TapRush: Party word game,Rmb Studios,2026-12-06
+6746864440,3,1475069754,Hexa Jigsaw Puzzle ®,Ilyon Dynamics Ltd.,2026-12-06
+6746864440,4,6757776346,Taco Car Ghost Cheers Pizza,Two4Tea,2026-12-06
+6746864440,5,6757359487,Imposter - Adult Party Games,Iorda Tech Services,2026-12-06
+6746864440,6,1509475852,Password Group Party Game,DH3 Games,2026-12-06
+6746864440,7,6737725447,5 sec to name 3 things game,Silvia Lang,2026-12-06
+6746864440,8,6753659486,Perfect Match: Headsynch,Rmb Studios,2026-12-06
+6746864440,9,6758512466,Spectrum: Mind Reading Game,Zinance Inc.,2026-12-06
+6746864440,10,6749168388,Guess The Person - Who Am I?,Appcano LLC,2026-12-06
 6746973263,1,6761450293,Goodlist: Recipe Manager,Jonathan Garcia,2026-11-15
 6746973263,2,6761620692,Sesame: Recipe Saver,Julien Rumsey,2026-11-15
 6746973263,3,6760093386,Cravie: Recipe Keeper,Arvine Labs,2026-11-15
@@ -2319,6 +2359,16 @@ app_id,position,similar_id,name,developer,checked_at
 6751656923,8,6748107819,Spicy Would You Rather?,Oly Evolutions LLC,2026-11-24
 6751656923,9,1225246161,Most Likely To: Group Games,Boris Mikic,2026-11-24
 6751656923,10,1467887292,Most Likely To ___ Exposed,Kristian Markovic,2026-11-24
+6752374123,1,6760093386,Cravie: Recipe Keeper,Arvine Labs,2026-12-06
+6752374123,2,6807540740,KitchenLoopAI,Ai Kitchen USA LLC,2026-12-06
+6752374123,3,6757978247,Miso Cook: AI Recipe Keeper,Vadym Maistruk,2026-12-06
+6752374123,4,6791303623,Allersense: Food Allergy App,Services Conseils Stampy Technologies Inc,2026-12-06
+6752374123,5,6762162727,TastePapa: Recipes & Meal Plan,Victor Teka,2026-12-06
+6752374123,6,6760202603,Stir: Recipe Saver & Planner,TryWeb Ltd,2026-12-06
+6752374123,7,6756516262,Miso - Recipe Keeper,Cranberry Apps,2026-12-06
+6752374123,8,6760672060,Whiskely: AI Recipe Keeper,Abdullah Javaid,2026-12-06
+6752374123,9,6760462265,Tasto Recipe Manager,ALTFLOW LIMITED,2026-12-06
+6752374123,10,6747031054,PantryAI - Recipe Keeper,FD Digital,2026-12-06
 6752886832,1,6743472188,Pines Peak - Merge Adventure,VIZOR APPS LTD,2026-12-01
 6752886832,2,6758072393,Fallen Beauty: Merge & Story,KINETIC ENERGY WIRELESS(HONG KONG)LIMITED,2026-12-01
 6752886832,3,6779201235,Superstore Story 3D,Pusilung HK Limited,2026-12-01
@@ -2359,6 +2409,16 @@ app_id,position,similar_id,name,developer,checked_at
 6753110925,8,6742455668,Big Farm Homestead,Goodgame Studio,2026-12-01
 6753110925,9,6526467256,Merge Dreamland - Magic Island,ZYMobile,2026-12-01
 6753110925,10,514573343,Janes Farm: Family farmer land,Playcus Limited,2026-12-01
+6753592996,1,6755132266,ATC - Live Air Traffic Radio,Enhanced Radar,2026-12-06
+6753592996,2,6758307448,Sky Radar: Live Flights,Hoang Vixtor,2026-12-06
+6753592996,3,6471097370,Flight Tracker Airplane Radar,Oleksandr Selivanov,2026-12-06
+6753592996,4,6759628645,FlightDeck - Flight Tracker,Attracts,2026-12-06
+6753592996,5,6608970045,Flight Tracker: Plane Radar 24,Sofiia Mertsalova,2026-12-06
+6753592996,6,6446590295,Live Flights Tracker,Nouman Sharif,2026-12-06
+6753592996,7,1382868950,AirNav Radar | Flight Tracker,AirNav Systems,2026-12-06
+6753592996,8,332639548,Spyglass,Pavel Ahafonau,2026-12-06
+6753592996,9,1607823726,RatePunk: Cheap Plane Tickets,Yard Venture,2026-12-06
+6753592996,10,6793533650,FlyTrack－Live Flight Tracking,MOR TOSBAA MOBIL COZUMLER ANONIM,2026-12-06
 6753862216,1,6755166447,Happy Restaurant®3D,DRAGONVALE LIMITED,2026-12-01
 6753862216,2,6744328192,Foodventure Inc: Idle Tycoon,SayGames LTD,2026-12-01
 6753862216,3,6811006356,Foodie Pop!,ABI GLOBAL LTD.,2026-12-01
@@ -2679,16 +2739,16 @@ app_id,position,similar_id,name,developer,checked_at
 6757701908,8,6760681118,Drops for Claude Code,Parra LLC,2026-11-29
 6757701908,9,6757859949,Moshi: herdr/tmux on SSH/MOSH,Moshi Tech Ltd.,2026-11-29
 6757701908,10,6759795486,Mobile IDE for Antigravity AI,Uladzsislau Luchkouski,2026-11-29
-6757722046,1,6758199685,Last Extract,Voodoo,2026-11-29
-6757722046,2,6764201639,Idle Cat Gunner: Shooter RPG,Neptune Company,2026-11-29
-6757722046,3,6752251959,Harvest King: Farm Defense TD,HOMA GAMES,2026-11-29
-6757722046,4,6474403133,Blood Invasion: Vampire RPG,SayGames LTD,2026-11-29
-6757722046,5,6453469520,Idle Cult Empire - Evil Tycoon,Lion Studios Plus,2026-11-29
-6757722046,6,6738657101,Planet Crusher: Mine & Attack,Gryphon Games UG,2026-11-29
-6757722046,7,6747216965,Gear Truck!,Neptune Company,2026-11-29
-6757722046,8,6759000921,Idle Dot Shooter!,"INFINITY GAMES, LDA",2026-11-29
-6757722046,9,6779310326,Coin Collector!,Venturesis Teknoloji Anonim Sirketi,2026-11-29
-6757722046,10,6736930021,Hex Warriors,Voodoo,2026-11-29
+6757722046,1,6758199685,Last Extract,Voodoo,2026-12-06
+6757722046,2,6764201639,Idle Cat Gunner: Shooter RPG,Neptune Company,2026-12-06
+6757722046,3,6752251959,Harvest King: Farm Defense TD,HOMA GAMES,2026-12-06
+6757722046,4,6474403133,Blood Invasion: Vampire RPG,SayGames LTD,2026-12-06
+6757722046,5,6738657101,Planet Crusher: Mine & Attack,Gryphon Games UG,2026-12-06
+6757722046,6,6759000921,Idle Dot Shooter!,"INFINITY GAMES, LDA",2026-12-06
+6757722046,7,6779310326,Coin Collector!,Venturesis Teknoloji Anonim Sirketi,2026-12-06
+6757722046,8,6453469520,Idle Cult Empire - Evil Tycoon,Lion Studios Plus,2026-12-06
+6757722046,9,6755585789,Overgeared Hero: Merge RPG,"5minlab Co., Ltd.",2026-12-06
+6757722046,10,6736930021,Hex Warriors,Voodoo,2026-12-06
 6757859949,1,6828898364,Herdr,"Herdr, Inc.",2026-12-01
 6757859949,2,6766130217,Orca IDE,Lovecast LLC,2026-12-01
 6757859949,3,6787819824,T3 Code - Remote Claude & more,"T3 Tools, Inc.",2026-12-01
@@ -2889,16 +2949,16 @@ app_id,position,similar_id,name,developer,checked_at
 6760310359,8,6782954487,Simple Python,YUKI TANAIKE,2026-11-27
 6760310359,9,6743980111,Pytonic: Python Compiler & IDE,Nikhil Reddy Avuthu,2026-11-27
 6760310359,10,6762922366,Pyodios,James Balamuta,2026-11-27
-6760426161,1,6748650885,Macro Friendly Food,"J&E Financial, LLC DBA Macro Friendly Food",2026-11-03
-6760426161,2,1248495163,Prepear: Meal Planner,"Prepear, Inc.",2026-11-03
-6760426161,3,6538718517,Peachie: Recipes & Groceries,Peachie,2026-11-03
-6760426161,4,6505146235,Iceberg Drive Inn,"Incentivio, Inc.",2026-11-03
-6760426161,5,6739703820,Twisted Sugar,TWISTED SUGAR MANANGEMENT LLC,2026-11-03
-6760426161,6,6464021757,The Sodamix,"Incentivio, Inc.",2026-11-03
-6760426161,7,1591480908,Kent's Market,KJ Management LLC,2026-11-03
-6760426161,8,1532019790,Fixxology,Rigby Rush LLC,2026-11-03
-6760426161,9,6457063336,Thirst Drinks,Olympus Shaving Enterprises LLC,2026-11-03
-6760426161,10,6767017681,PlateBuilder,PlateBuilder LLC,2026-11-03
+6760426161,1,6748650885,Macro Friendly Food,"J&E Financial, LLC DBA Macro Friendly Food",2026-12-06
+6760426161,2,6538718517,Peachie: Recipes & Groceries,Peachie,2026-12-06
+6760426161,3,1248495163,Prepear: Meal Planner,"Prepear, Inc.",2026-12-06
+6760426161,4,6505146235,Iceberg Drive Inn,"Incentivio, Inc.",2026-12-06
+6760426161,5,6739703820,Twisted Sugar,TWISTED SUGAR MANANGEMENT LLC,2026-12-06
+6760426161,6,6457063336,Thirst Drinks,Olympus Shaving Enterprises LLC,2026-12-06
+6760426161,7,6466313325,GoldPass - Premium Local Deals,Local Perks LLC,2026-12-06
+6760426161,8,6478473317,Pizza Plus Utah,LineSkip Inc.,2026-12-06
+6760426161,9,6449451033,The Village Baker,"Village Baker, Inc.",2026-12-06
+6760426161,10,1591480908,Kent's Market,KJ Management LLC,2026-12-06
 6760459330,1,6752278381,pocketvibe - vibe code with ai,Ryan Kotzebue,2026-11-29
 6760459330,2,6756734020,Snapp AI: Build Apps with AI,Sincapp Mobi LTD,2026-11-29
 6760459330,3,6754607882,AI app builder: Vibecode,FREE MOBILE APPS STUDIO ONE MEMBER COMPANY LIMITED,2026-11-29
@@ -3049,6 +3109,16 @@ app_id,position,similar_id,name,developer,checked_at
 6762613708,8,6754365181,NovelSpark - Read Good Stories,Zongheng Culture Limited,2026-11-12
 6762613708,9,6795818725,MangaNests,"QUALITY CHEMICAL CO., LTD.",2026-11-12
 6762613708,10,6755107081,Funovel – Reading Good Books,倩 李,2026-11-12
+6763039347,1,6771954579,Pann: Meal Prep Planner,Levin Fritz,2026-12-06
+6763039347,2,6760981931,SwipeRecipe,Christian Pedersen,2026-12-06
+6763039347,3,6760830483,Meal Planner: Eat Smart,Dt nova,2026-12-06
+6763039347,4,6812849561,Meal Planner Weekly Menu,Yacine Rachidi,2026-12-06
+6763039347,5,6770977472,PrepWeek: Batch Cooking,Lemar Systems Ltd,2026-12-06
+6763039347,6,6747656725,Days or Night Cereal Bar,"PEBLLA, INC",2026-12-06
+6763039347,7,6803560182,Cookin: Meal Planner App,Adrian Topka,2026-12-06
+6763039347,8,6783417537,Expireless: Expiry Scanner,Veranika Aucharova,2026-12-06
+6763039347,9,6748412176,Kabuki Japanese Cuisine,Kabuki Cherry Hill LLC,2026-12-06
+6763039347,10,6783500007,TheTruckTrackr,Jason Lewis,2026-12-06
 6764201639,1,6759000921,Idle Dot Shooter!,"INFINITY GAMES, LDA",2026-12-03
 6764201639,2,6759967969,Idle Ball Escape: Smash Rings,Freeplay LLC,2026-12-03
 6764201639,3,6779310326,Coin Collector!,Venturesis Teknoloji Anonim Sirketi,2026-12-03
@@ -3169,16 +3239,16 @@ app_id,position,similar_id,name,developer,checked_at
 6771766380,8,6771248776,Lunory - Stories&Entertainment,"LAKE GLOBAL TRADING CO., LIMITED",2026-11-11
 6771766380,9,6791053044,Pervanex,HONG KONG FORCE MATRIX NETWORK TECHNOLOGY LIMITED,2026-11-11
 6771766380,10,6809294573,Fandorix,HONG KONG CLOUDPEAK STRATEGY NETWORK TECHNOLOGY LIMITED,2026-11-11
-6772132185,1,6767349770,GitFlow for GitHub Actions,Theo Vankoekelberg,2026-11-03
-6772132185,2,6761061498,LabCoat for GitLab,Commit 451 LLC,2026-11-03
-6772132185,3,6760226252,NativeLab,Altug Sogutoglu,2026-11-03
-6772132185,4,6756522540,GitLabourer,Ackee,2026-11-03
-6772132185,5,6760675648,DangGIT,Datachain Consulting Pty Ltd,2026-11-03
-6772132185,6,6761304176,RepoRoute,Alvin Ashcraft,2026-11-03
-6772132185,7,6446419487,Tanuki for GitLab,Felix Schindler,2026-11-03
-6772132185,8,6766354032,Dashboard For Argo CD,JediLabs,2026-11-03
-6772132185,9,6759457941,Gitzy,Marco Janssen,2026-11-03
-6772132185,10,6749132907,MyLab (OSS),S13 Software Solutions Inc.,2026-11-03
+6772132185,1,6761061498,LabCoat for GitLab,Commit 451 LLC,2026-12-06
+6772132185,2,6767349770,GitFlow for GitHub Actions,Theo Vankoekelberg,2026-12-06
+6772132185,3,6760226252,NativeLab,Altug Sogutoglu,2026-12-06
+6772132185,4,6756522540,GitLabourer,Ackee,2026-12-06
+6772132185,5,6761450099,Grit for GitLab,Nathaniel Bunch,2026-12-06
+6772132185,6,6760675648,DangGIT,Datachain Consulting Pty Ltd,2026-12-06
+6772132185,7,6749132907,MyLab (OSS),S13 Software Solutions Inc.,2026-12-06
+6772132185,8,6766354032,Dashboard For Argo CD,JediLabs,2026-12-06
+6772132185,9,6446419487,Tanuki for GitLab,Felix Schindler,2026-12-06
+6772132185,10,6767851416,GitBoba,Miguel Perez,2026-12-06
 6772170965,1,6791053044,Pervanex,HONG KONG FORCE MATRIX NETWORK TECHNOLOGY LIMITED,2026-11-19
 6772170965,2,6771766380,Novique  – Nonstop Drama & TV,"Hong Kong Xingfeng Network Technology Co., Limited",2026-11-19
 6772170965,3,6809294573,Fandorix,HONG KONG CLOUDPEAK STRATEGY NETWORK TECHNOLOGY LIMITED,2026-11-19
@@ -3349,16 +3419,16 @@ app_id,position,similar_id,name,developer,checked_at
 6783742855,8,6756440767,Localize - Farmers Market,Localize LLC,2026-12-01
 6783742855,9,1593779280,ReciMe: Recipes & Meal Planner,ReciMe Pty Ltd,2026-12-01
 6783742855,10,1133637674,Samsung Food: Meal Planner,Whisk food,2026-12-01
-6783891369,1,6760587250,CFPanel,贺 赵,2026-11-15
-6783891369,2,6762209450,OpsCat - Server Monitor & SSH,望 余,2026-11-15
-6783891369,3,6764725683,SSH Client – Terminal & SFTP,HANSIFY TECHNOLOGIES,2026-11-15
-6783891369,4,6757950534,FlareKit for Cloudflare,Lessmore Apps,2026-11-15
-6783891369,5,6793280544,Luma SSH,OLIVER LIAM FLYNN,2026-11-15
-6783891369,6,6791491909,HTTPS Capture Traffic Decrypt,"Space-Time Transformation Technology Co., Ltd.",2026-11-15
-6783891369,7,6762508307,MDQuill: Markdown Editor,献慧 陈,2026-11-15
-6783891369,8,6747930492,NodePass,Argsment Limited,2026-11-15
-6783891369,9,6761032932,Termi - SSH Client & Terminal,艳 罗,2026-11-15
-6783891369,10,6780054869,"Conduit: SSH, Mosh & SFTP",Grzegorz Witkowski,2026-11-15
+6783891369,1,6760587250,CFPanel,贺 赵,2026-12-06
+6783891369,2,6762209450,OpsCat - Server Monitor & SSH,望 余,2026-12-06
+6783891369,3,6764725683,SSH Client – Terminal & SFTP,HANSIFY TECHNOLOGIES,2026-12-06
+6783891369,4,6757950534,FlareKit for Cloudflare,Lessmore Apps,2026-12-06
+6783891369,5,6793280544,Luma SSH,OLIVER LIAM FLYNN,2026-12-06
+6783891369,6,6791491909,HTTPS Capture Traffic Decrypt,"Space-Time Transformation Technology Co., Ltd.",2026-12-06
+6783891369,7,6761032932,Termi - SSH Client & Terminal,艳 罗,2026-12-06
+6783891369,8,6747930492,NodePass,Argsment Limited,2026-12-06
+6783891369,9,6817167359,Termini - SSH Client,jianjie lian,2026-12-06
+6783891369,10,6762508307,MDQuill: Markdown Editor,献慧 陈,2026-12-06
 6784058421,1,6785884333,Azenelle,"Chengdu Fangyu Cultural Media Co., Ltd",2026-11-03
 6784058421,2,6776539837,Pivexa: Stories in Motion,"HONG KONG YINLI BOYING NETWORK TECHNOLOGY CO., LIMITED",2026-11-03
 6784058421,3,6770538871,WinkNovel,"HONG KONG XINGYUN NETWORK TECHNOLOGY CO.,LIMITED",2026-11-03
@@ -3369,16 +3439,16 @@ app_id,position,similar_id,name,developer,checked_at
 6784058421,8,6764505522,PlotJoy,HONG KONG CREATIVE HIVE NETWORK TECHNOLOGY LIMITED,2026-11-03
 6784058421,9,6764501856,Myrelle,"Tianjin Chuyi Network Technology Co., Ltd.",2026-11-03
 6784058421,10,6771766380,Novique  – Nonstop Drama & TV,"Hong Kong Xingfeng Network Technology Co., Limited",2026-11-03
-6785186457,1,6775775553,TermRover - SSH Terminal,Anh Trinh,2026-11-26
-6785186457,2,6798087089,herdrup: agents in your pocket,Jerry Fanelli,2026-11-26
-6785186457,3,6797263135,Heeler: Agent Console,野 张,2026-11-26
-6785186457,4,6792428012,Drover: Steer AI Coding Agents,KEISUKE NISHITANI,2026-11-26
-6785186457,5,6746274402,ShadowTerm ssh & mosh Terminal,Carlos Savcic,2026-11-26
-6785186457,6,6791874615,HerdrChat,AHMET MERT COBANOGLU,2026-11-26
-6785186457,7,6757482822,VVTerm: Native SSH Client,Vivy Technologies,2026-11-26
-6785186457,8,6758669847,Echo - SSH + Mosh Client,Replay Software Limited,2026-11-26
-6785186457,9,6828898364,Herdr,"Herdr, Inc.",2026-11-26
-6785186457,10,6773499691,Remote Pi - Coding Agent,Jacob Moura,2026-11-26
+6785186457,1,6775775553,TermRover - SSH Terminal,Anh Trinh,2026-12-06
+6785186457,2,6798087089,herdrup: agents in your pocket,Jerry Fanelli,2026-12-06
+6785186457,3,6797263135,Heeler: Agent Console,野 张,2026-12-06
+6785186457,4,6746274402,ShadowTerm ssh & mosh Terminal,Carlos Savcic,2026-12-06
+6785186457,5,6791874615,HerdrChat,AHMET MERT COBANOGLU,2026-12-06
+6785186457,6,6773499691,Remote Pi - Coding Agent,Jacob Moura,2026-12-06
+6785186457,7,6757482822,VVTerm: Native SSH Client,Vivy Technologies,2026-12-06
+6785186457,8,6758669847,Echo - SSH + Mosh Client,Replay Software Limited,2026-12-06
+6785186457,9,6757859949,Moshi: herdr/tmux on SSH/MOSH,Moshi Tech Ltd.,2026-12-06
+6785186457,10,6828898364,Herdr,"Herdr, Inc.",2026-12-06
 6786178362,1,6820213321,GirlyMaps: Girly Car Maps,Stockimg AI Yazilim Teknolojileri A.S,2026-11-24
 6786178362,2,6822074718,Cutie Maps: Girly Navigation,Music AI Studio,2026-11-24
 6786178362,3,6776157131,CARFACE Car Widgets & Lyrics,Kain Suite Pte. Ltd.,2026-11-24
@@ -3519,16 +3589,16 @@ app_id,position,similar_id,name,developer,checked_at
 6794259330,8,6759298323,Sacred Shorts: Bible Videos,Ian Marco Rodriguez,2026-12-02
 6794259330,9,6740540936,Sermon Scribe: Bible Notetaker,JAM AppWorks LLC,2026-12-02
 6794259330,10,6757691579,Bible Voice: Audio&Abide,FunJoy Group,2026-12-02
-6794501026,1,6803276000,Claude Duet by Anthropic,Anthropic PBC,2026-11-12
-6794501026,2,6749645337,Google AI Edge Gallery,Google,2026-11-12
-6794501026,3,6739429409,Granola - AI Meeting Notes,Granola inc,2026-11-12
-6794501026,4,6757471107,Lovable: Build Apps With AI,Lovable Labs Incorporated,2026-11-12
-6794501026,5,6497229487,Wispr Flow: AI Voice Keyboard,"Wispr AI, Inc.",2026-11-12
-6794501026,6,6741426692,Locally AI by LM Studio,Element Labs Inc,2026-11-12
-6794501026,7,6760173601,Muse from Meta,"Meta Platforms, Inc.",2026-11-12
-6794501026,8,6756505519,Google AI Edge Eloquent,Google,2026-11-12
-6794501026,9,6749257650,Typeless: AI Voice Keyboard,Simply CA LLC,2026-11-12
-6794501026,10,6450364080,Plaud: AI Work Companion,PLAUD LLC,2026-11-12
+6794501026,1,6803276000,Claude Duet by Anthropic,Anthropic PBC,2026-12-06
+6794501026,2,6749645337,Google AI Edge Gallery,Google,2026-12-06
+6794501026,3,6497229487,Wispr Flow,"Wispr AI, Inc.",2026-12-06
+6794501026,4,6757471107,Lovable: Build Apps With AI,Lovable Labs Incorporated,2026-12-06
+6794501026,5,6739429409,Granola - AI Meeting Notes,Granola inc,2026-12-06
+6794501026,6,6741426692,Locally AI by LM Studio,Element Labs Inc,2026-12-06
+6794501026,7,1557175442,Obsidian - Connected Notes,Dynalist Inc.,2026-12-06
+6794501026,8,6749257650,Typeless: AI Voice Keyboard,Simply CA LLC,2026-12-06
+6794501026,9,6450364080,Plaud: AI Work Companion,PLAUD LLC,2026-12-06
+6794501026,10,6740909540,Manus - AI Agent & Automation,BUTTERFLY EFFECT PTE. LTD.,2026-12-06
 6795233186,1,6800278507,BLASTED - draft party game,Neil Allen,2026-12-01
 6795233186,2,6764505185,Dronk: 20 Dollar Draft Games,Jacob Gade Hartmann,2026-12-01
 6795233186,3,6761231957,Draftable – Draft With Friends,Andrew Maxwell,2026-12-01
@@ -3559,16 +3629,16 @@ app_id,position,similar_id,name,developer,checked_at
 6796768752,8,6757384646,NextWave: Build Your Empire,Manuel Oppong,2026-12-03
 6796768752,9,6817179376,SIGNED: Rap Life Simulator,Hard Hustla Muzik LLC,2026-12-03
 6796768752,10,6749171927,BeStar: The Music Game,Daniel Riveros,2026-12-03
-6797242077,1,6813969953,MealBright: Meal Planner,Michael Wilson,2026-11-24
-6797242077,2,6757499254,MealsHub,Business & Management Solutions Group,2026-11-24
-6797242077,3,6762059033,Mealhub - Recipe Manager,Fredrik Arntzen Borenstein,2026-11-24
-6797242077,4,6760870301,Suppa: Meal Planner & Recipes,Trevor Atkinson,2026-11-24
-6797242077,5,6753778876,HappyChef: Meal Planner,LDA Prep Labs LLC,2026-11-24
-6797242077,6,6760729049,Share & Save Recipes ReciBites,Raef Makrai,2026-11-24
-6797242077,7,6756858421,Peel: Recipe Saver & Meal Plan,Klip Studio LLC,2026-11-24
-6797242077,8,6745411191,Meal Planner: FoodiePrep AI,Refactor Consulting Ltd,2026-11-24
-6797242077,9,1248495163,Prepear: Meal Planner,"Prepear, Inc.",2026-11-24
-6797242077,10,6717616148,Cook Smarts - Easy Meal Plans,Cook Smarts LLC,2026-11-24
+6797242077,1,6813969953,MealBright: Meal Planner,Michael Wilson,2026-12-06
+6797242077,2,6757499254,MealsHub,Business & Management Solutions Group,2026-12-06
+6797242077,3,6760870301,Suppa: Meal Planner & Recipes,Trevor Atkinson,2026-12-06
+6797242077,4,6762059033,Mealhub - Recipe Manager,Fredrik Arntzen Borenstein,2026-12-06
+6797242077,5,6753778876,HappyChef: Meal Planner,LDA Prep Labs LLC,2026-12-06
+6797242077,6,6777108071,Krydda: Recipes & Meal Planner,Hallman Labs AB,2026-12-06
+6797242077,7,6756858421,Peel: Recipe Saver & Meal Plan,Klip Studio LLC,2026-12-06
+6797242077,8,6760729049,Share & Save Recipes ReciBites,Raef Makrai,2026-12-06
+6797242077,9,1248495163,Prepear: Meal Planner,"Prepear, Inc.",2026-12-06
+6797242077,10,6745411191,Meal Planner: FoodiePrep AI,Refactor Consulting Ltd,2026-12-06
 6798603074,1,6762030901,Talko: Learn English with AI,Soly Limited,2026-11-17
 6798603074,2,6758291757,Pinu – Language Learning,LEAF BOAT TECHNOLOGY LIMITED,2026-11-17
 6798603074,3,6740012904,Smart Translator: AI Translate,Hong Kong Wenzel Limited,2026-11-17
@@ -3679,16 +3749,16 @@ app_id,position,similar_id,name,developer,checked_at
 6804464432,8,975364678,SongPop Classic - Music Trivia,FreshPlanet Inc.,2026-12-04
 6804464432,9,1611752133,Human Fortune,SCOOPS YAZILIM LIMITED SIRKETI,2026-12-04
 6804464432,10,6471419531,Bandle: Guess The Song Games,SAS BANDLE,2026-12-04
-6804930165,1,6762319872,Penny: Deal Scanner & Alerts,Rogue Labs LLC (United States),2026-11-29
-6804930165,2,6799002491,Hidden Clearances: Penny List,Rios LLC,2026-11-29
-6804930165,3,6829435739,"DealsSaver:Claims,Owed,Refund",Esra Yuce,2026-11-29
-6804930165,4,6754340285,Deals Finder Black Friday 2026,Clicflux Ltd,2026-11-29
-6804930165,5,6794188884,Drop: Clearance Finder,PlatePal,2026-11-29
-6804930165,6,6785759548,ClearanceFinds,nicholas vicino,2026-11-29
-6804930165,7,1229313383,BrickSeek,AKSOLOGY LLC,2026-11-29
-6804930165,8,6802011559,Penny List: Clearance Finder,Alex Gameli Heyman,2026-11-29
-6804930165,9,6757320510,DealHawk: Clearance Finder,DealHawk,2026-11-29
-6804930165,10,584632814,Slickdeals: Deals & Discounts,"Slickdeals, LLC",2026-11-29
+6804930165,1,6762319872,Penny: Deal Scanner & Alerts,Rogue Labs LLC (United States),2026-12-06
+6804930165,2,6799002491,Hidden Clearances: Penny List,Rios LLC,2026-12-06
+6804930165,3,6829435739,"DealsSaver:Claims,Owed,Refund",Esra Yuce,2026-12-06
+6804930165,4,6754340285,Christmas Deals Finder 2026,Clicflux Ltd,2026-12-06
+6804930165,5,6794188884,Drop: Clearance Finder,PlatePal,2026-12-06
+6804930165,6,1229313383,BrickSeek,AKSOLOGY LLC,2026-12-06
+6804930165,7,6785759548,ClearanceFinds,nicholas vicino,2026-12-06
+6804930165,8,6802011559,Penny List: Clearance Finder,Alex Gameli Heyman,2026-12-06
+6804930165,9,584632814,Slickdeals: Deals & Discounts,"Slickdeals, LLC",2026-12-06
+6804930165,10,6757320510,DealHawk: Clearance Finder,DealHawk,2026-12-06
 6805897875,1,6793533650,FlyTrack－Live Flight Tracking,MOR TOSBAA MOBIL COZUMLER ANONIM,2026-12-05
 6805897875,2,6784370261,Vrolu: Flight Tracker & Delays,Vrolu LLC,2026-12-05
 6805897875,3,6758215295,Sofly: Flight Tracker & Radar,Zhirayr Melikyan,2026-12-05
@@ -3719,16 +3789,16 @@ app_id,position,similar_id,name,developer,checked_at
 6807456482,8,555769428,FleetworthyGO (Drivewyze),Drivewyze Inc.,2026-12-01
 6807456482,9,362413088,Trucker Tools,"Trucker Tools, LLC",2026-12-01
 6807456482,10,680879975,MacroPoint For Truckers,The Descartes Systems Group,2026-12-01
-6807514592,1,6754786986,Simmerly: Meal Planner,Maybe Blueberries LLC,2026-11-25
-6807514592,2,6792559460,MealPot: Meal Plans & Recipes,Vanette's Place Global LLC,2026-11-25
-6807514592,3,6801052663,ChowWeek: Meal Planner,You Liang Tan,2026-11-25
-6807514592,4,6761489669,Kitchy - Cook Smarter,Andrew Gallagher,2026-11-25
-6807514592,5,6771623461,FridgeWise: Pantry Inventory,"TasteBot, LLC",2026-11-25
-6807514592,6,6793438980,Recipe Keeper & Food Planner,Lyrebird Studio Teknoloji Limited Sirketi,2026-11-25
-6807514592,7,6775867492,Jarremy: Learn to Cook,VODELIF LIMITED,2026-11-25
-6807514592,8,6779701143,Daily Bite: Save Recipes,Jasper Arandela,2026-11-25
-6807514592,9,6761895927,SmartPrep: Batch Cook Planner,Les Nants,2026-11-25
-6807514592,10,6756858421,Peel: Recipe Saver & Meal Plan,Klip Studio LLC,2026-11-25
+6807514592,1,6754786986,Simmerly: Meal Planner,Maybe Blueberries LLC,2026-12-06
+6807514592,2,6792559460,MealPot: Meal Plans & Recipes,Vanette's Place Global LLC,2026-12-06
+6807514592,3,6801052663,ChowWeek: Meal Planner,You Liang Tan,2026-12-06
+6807514592,4,6761489669,Kitchy - Cook Smarter,Andrew Gallagher,2026-12-06
+6807514592,5,6771623461,FridgeWise: Pantry Inventory,"TasteBot, LLC",2026-12-06
+6807514592,6,6775867492,Jarremy: Learn to Cook,VODELIF LIMITED,2026-12-06
+6807514592,7,6779701143,Daily Bite: Save Recipes,Jasper Arandela,2026-12-06
+6807514592,8,6793438980,Recipe Keeper & Food Planner,Lyrebird Studio Teknoloji Limited Sirketi,2026-12-06
+6807514592,9,6791473170,MealList: Meal Planner&Recipes,MPBIWI HK LIMITED,2026-12-06
+6807514592,10,1248495163,Prepear: Meal Planner,"Prepear, Inc.",2026-12-06
 6807729703,1,6790325706,Movas: Your City Companion,com.apexon,2026-11-25
 6807729703,2,6569225297,Out x Out: LGBTQ Map & Friends,"Paxst, LLC",2026-11-25
 6807729703,3,6815594481,LOKAL - Meet Locals,Compassfriends Ltd.,2026-11-25
@@ -3789,6 +3859,16 @@ app_id,position,similar_id,name,developer,checked_at
 6810750447,8,6754511325,Tapzz: Guess the Song Quiz,Aymeric Granier,2026-12-01
 6810750447,9,6670792878,POOLS™,Tensori,2026-12-01
 6810750447,10,6789351696,ColorBox Mustard: Beat Maker,OPTOELECTRONICS FUTURE LTD,2026-12-01
+6810977553,1,6759730689,SnapApp - Build Apps Instantly,abhi.in,2026-12-06
+6810977553,2,6818847543,Meka: AI App Builder & Maker,Semih Yavuz PARLAK,2026-12-06
+6810977553,3,6811618632,Apollo App Builder,James Zampa,2026-12-06
+6810977553,4,6761122109,AppForge: AI App Builder: Text,Kwok LEUNG,2026-12-06
+6810977553,5,6755127363,Codera,Samuel Bjorklund,2026-12-06
+6810977553,6,6760206636,VibeKit - AI App Builder,Brian Boisjoli,2026-12-06
+6810977553,7,6767423666,FreeMilk: Unlimited AI Coding,Milq,2026-12-06
+6810977553,8,6770260745,AI App Builder Architect,Beniamin Bar Chad,2026-12-06
+6810977553,9,6800266871,LocationLab,SHU-CHIH LIN,2026-12-06
+6810977553,10,6759552936,AI App Builder - FlutterPilot,Abrar Malekji,2026-12-06
 6811219601,1,6444051599,JETR Layovers,JETSAVER LLC,2026-11-26
 6811219601,2,1007369193,Aero Crew News,CrewDesk LLC,2026-11-26
 6811219601,3,6761741075,Layoverly - Flight Crew Tools,"Layoverly, LLC",2026-11-26
@@ -3879,16 +3959,16 @@ app_id,position,similar_id,name,developer,checked_at
 6821961454,8,6818813494,T68,"Beijing Golden Enlighten Wisdom Ocean Technology Co., Ltd.",2026-11-24
 6821961454,9,6759075283,Muxly: Native tmux & SSH,Whale shark s. r. o.,2026-11-24
 6821961454,10,6830550859,Herdr: Agents on the Go,Hung Hoang,2026-11-24
-6822730153,1,6738729779,GTag: GPS Map Camera,Devang Kunjadiya,2026-11-29
-6822730153,2,6746744205,"Phone Tracker, Family Location",Miczon LLC,2026-11-29
-6822730153,3,6801191530,CamRoam: Live Map & GPS,HONG KONG WANHONG INTERNATIONAL LIMITED,2026-11-29
-6822730153,4,6748598501,Compass App - Qibla finder,CoreBit Solutions,2026-11-29
-6822730153,5,6810490991,OrbiScope,Beya Network Technology Limited,2026-11-29
-6822730153,6,6753331684,Locator: My Family & Friend,Mazahr Kaleem,2026-11-29
-6822730153,7,6496686696,Real-time GPS Location Sharing,Van Hoa Nguyen,2026-11-29
-6822730153,8,6738332678,GlobeRoam: GPS Camera Map,FIVE OCEANS,2026-11-29
-6822730153,9,6741792642,HaloVoyage: GPS Map Live Cam,"PINGLIN TRADING CO.,LIMITED",2026-11-29
-6822730153,10,6789414919,LiveGlobe: GPS Map Camera,"Yuenhe Innovations Co., Ltd.",2026-11-29
+6822730153,1,6738729779,GTag: GPS Map Camera,Devang Kunjadiya,2026-12-06
+6822730153,2,6801191530,CamRoam: Live Map & GPS,HONG KONG WANHONG INTERNATIONAL LIMITED,2026-12-06
+6822730153,3,6810490991,OrbiScope,Beya Network Technology Limited,2026-12-06
+6822730153,4,6746744205,"Phone Tracker, Family Location",Miczon LLC,2026-12-06
+6822730153,5,6496686696,Real-time GPS Location Sharing,Van Hoa Nguyen,2026-12-06
+6822730153,6,6748598501,Compass App - Qibla finder,CoreBit Solutions,2026-12-06
+6822730153,7,6753331684,Locator: My Family & Friend,Mazahr Kaleem,2026-12-06
+6822730153,8,6779616188,Earthive: GPS Map & Navigation,Funsol Technologies FZE LLC,2026-12-06
+6822730153,9,6738332678,GlobeRoam: GPS Camera Map,FIVE OCEANS,2026-12-06
+6822730153,10,6741792642,HaloVoyage: GPS Map Live Cam,"PINGLIN TRADING CO.,LIMITED",2026-12-06
 6824124102,1,6778920182,Project Jazzgame,VEETEE Games LTD,2026-11-21
 6824124102,2,6749212052,GORAG - Physics Sandbox,Ivan Ivanov,2026-11-21
 6824124102,3,6753212939,Unmatched Basketball 2.0,William Supian,2026-11-21

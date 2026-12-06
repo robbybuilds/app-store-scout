@@ -1,8 +1,8 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-6824501137,Badminton Analyzer,星然 许,Sports,top-paid,6004,32,2026-11-20,2026-12-05,,
-6839183960,Sifted.,"Affiliated Resource Group, Inc.",Food & Drink,top-grossing,6023,55,2026-12-04,2026-12-05,,
-6837278479,Doglog-,TANNE PAES,Lifestyle,top-grossing,6012,62,2026-12-04,2026-12-05,,
-6738026699,RSS-Filter – News Feed Reader,Volker Koch,News,top-paid,6009,77,2026-12-04,2026-12-05,,
+6824501137,Badminton Analyzer,星然 许,Sports,top-paid,6004,32,2026-11-20,2026-12-05,2026-12-06,
+6839183960,Sifted.,"Affiliated Resource Group, Inc.",Food & Drink,top-grossing,6023,55,2026-12-04,2026-12-05,2026-12-06,
+6837278479,Doglog-,TANNE PAES,Lifestyle,top-grossing,6012,62,2026-12-04,2026-12-05,2026-12-06,
+6738026699,RSS-Filter – News Feed Reader,Volker Koch,News,top-paid,6009,77,2026-12-04,2026-12-05,2026-12-06,
 6803642650,Golden Book | Casino Slots,Catalyst Gamer Studios,Games,top-free,7006,1,2026-12-03,2026-12-04,2026-12-05,
 6833669070,Chai — Night Letters,Augusto Peixoto,Book,top-free,6018,4,2026-12-03,2026-12-04,2026-12-05,
 6825670570,Plinkle,Quenwardle,Games,top-free,7006,17,2026-12-03,2026-12-04,2026-12-05,
@@ -118,7 +118,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 416760687,PREMIUM Wörterbuch Englisch,PONS Langenscheidt GmbH,Reference,top-grossing,6006,66,2026-11-21,2026-11-24,2026-11-25,
 287660738,Wörterbuch Italienisch,PONS Langenscheidt GmbH,Reference,top-paid,6006,72,2026-11-22,2026-11-24,2026-11-25,
 6756656688,ADAC Camping / Stellplatz 2026,PiNCAMP GmbH,Travel,top-grossing,6003,72,2026-11-22,2026-11-24,2026-11-25,
-474236235,Race Horses Champions for iPhone,Lucas Ferreira Franca,Games,top-paid,7016,73,2026-11-22,2026-11-24,2026-11-25,
+474236235,Race Horses Champions for iPhone,Lucas Ferreira Franca,Games,top-paid,7016,73,2026-11-22,2026-11-24,2026-11-25,2026-12-06
 590346602,Wörterbuch Bibliothek,PONS Langenscheidt GmbH,Reference,top-grossing,6006,73,2026-11-13,2026-11-24,2026-11-25,
 376977642,Großes Spanisch Wörterbuch,Langenscheidt-Verlag Gesellschaft m.b.H.,Reference,top-paid,6006,79,2026-11-22,2026-11-24,2026-11-25,
 382389533,Englisch XL Pro Wörterbuch,Langenscheidt-Verlag Gesellschaft m.b.H.,Reference,top-grossing,6006,81,2026-11-21,2026-11-24,2026-11-25,
@@ -128,7 +128,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6823098660,Yebbi: Ink Painting Studio,Marine Olivier,Graphics & Design,top-free,6027,88,2026-11-22,2026-11-24,2026-11-25,
 1519965003,Online Casino: Real Money,Real Slots Games SL,Games,top-free,7006,92,2026-11-21,2026-11-24,2026-11-25,
 6758007786,AI Cleaner Speicher Reinigung,Komal Gangani,Utilities,top-free,6002,94,2026-11-21,2026-11-24,2026-11-25,
-1138034723,Jumping Horses Champions 2,Lucas Ferreira Franca,Games,top-paid,7013,96,2026-11-21,2026-11-24,2026-11-25,
+1138034723,Jumping Horses Champions 2,Lucas Ferreira Franca,Games,top-paid,7013,96,2026-11-21,2026-11-24,2026-11-25,2026-12-06
 6821285972,Singfl,Grole Prike,Music,top-grossing,6011,96,2026-11-11,2026-11-24,2026-11-25,
 6828467823,Dunovi,Nguyen Xuan Mai,Graphics & Design,top-free,6027,52,2026-11-15,2026-11-22,2026-11-24,
 1126113478,Touchscreen Test,Vishal Singh,Business,top-paid,6000,70,2026-11-21,2026-11-22,2026-11-24,

@@ -1,0 +1,3 @@
+id,rating,version,date,title,body
+14838907737,1,1.3.4,2026-11-27,Locally Hosted Does Not Work,I have a locally hosted installation of GitLab and it could not connect to it. I literally copied the url from my browser that works to connect to GitLab and it reported that my instance is off line.
+14775483806,5,1.3.4,2026-11-10,Great app,Very useful app for managing GitLab projects and making changes directly from your phone. Love it!

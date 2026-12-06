@@ -1,6 +1,6 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-1441303508,ECG Basics Pro - ECG Made Easy,Sree Hari Reddy Gadekallu,Medical,top-paid,6020,40,2026-12-03,2026-12-05,,
-6839183960,Sifted.,"Affiliated Resource Group, Inc.",Food & Drink,top-grossing,6023,58,2026-12-04,2026-12-05,,
+1441303508,ECG Basics Pro - ECG Made Easy,Sree Hari Reddy Gadekallu,Medical,top-paid,6020,40,2026-12-03,2026-12-05,2026-12-06,
+6839183960,Sifted.,"Affiliated Resource Group, Inc.",Food & Drink,top-grossing,6023,58,2026-12-04,2026-12-05,2026-12-06,
 6833669070,Chai — Night Letters,Augusto Peixoto,Book,top-free,6018,5,2026-12-03,2026-12-04,2026-12-05,
 6823732925,Wada Sanzo Color Palettes,Kurt Higa,Graphics & Design,top-paid,6027,15,2026-12-03,2026-12-04,2026-12-05,
 6757948021,Popia - AI Stories & Creators,METASTONE PTE. LTD.,Entertainment,top-grossing,6016,16,2026-12-03,2026-12-04,2026-12-05,
@@ -68,9 +68,9 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6502456017,Cleaner: Photo Cleanup,Codespace Dijital Hizmetler Anonim Şirketi,Utilities,top-grossing,6002,100,2026-11-15,2026-11-25,2026-11-26,
 6799726353,Embroidery Grove Companion,Cassie Edgar,Graphics & Design,top-paid,6027,21,2026-11-22,2026-11-24,2026-11-25,2026-11-26
 6833670326,PolyBuzz • Fate Cards,Erlangga Putrawan,Book,top-free,6018,22,2026-11-22,2026-11-24,2026-11-25,
-474236235,Race Horses Champions for iPhone,Lucas Ferreira Franca,Games,top-paid,7013,35,2026-11-13,2026-11-24,2026-11-25,
+474236235,Race Horses Champions for iPhone,Lucas Ferreira Franca,Games,top-paid,7013,35,2026-11-13,2026-11-24,2026-11-25,2026-12-06
 6752672146,Lovio: Dating & Friends,OTHMANE MDIDET,Social Networking,top-paid,6005,38,2026-11-20,2026-11-24,2026-11-25,
-1138034723,Jumping Horses Champions 2,Lucas Ferreira Franca,Games,top-paid,7013,46,2026-11-22,2026-11-24,2026-11-25,
+1138034723,Jumping Horses Champions 2,Lucas Ferreira Franca,Games,top-paid,7013,46,2026-11-22,2026-11-24,2026-11-25,2026-12-06
 6747580451,Draw & Color 3D,Onur Sahin,Graphics & Design,top-paid,6027,49,2026-11-21,2026-11-24,2026-11-25,
 6779758855,Mahjong with Nana,Cassie Edgar,Games,top-paid,7005,55,2026-11-20,2026-11-24,2026-11-25,2026-11-26
 6636543626,Authenticator App－2FA・MFA・OTP,FLOOMIX LTD,Utilities,top-grossing,6002,61,2026-11-22,2026-11-24,2026-11-25,
@@ -178,7 +178,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6749524394,Movia AI: Photo to Video Maker,DEEP LINK META LIMITED,Photo & Video,top-grossing,6008,44,2026-11-12,2026-11-13,2026-11-14,
 1568546440,culur: Custom Color by Number,CULUR INC.,Graphics & Design,top-paid,6027,50,2026-11-12,2026-11-13,2026-11-14,
 6756714377,TDZ Pro - Bus Truck Simulator,LEKE YAZILIM VE OYUN ANONIM SIRKETI,Games,top-free,7014,82,2026-11-10,2026-11-13,2026-11-14,
-6738055495,Piercing AR,nelson rebolo,Lifestyle,top-paid,6012,84,2026-11-10,2026-11-13,2026-11-14,
+6738055495,Piercing AR,nelson rebolo,Lifestyle,top-paid,6012,84,2026-11-10,2026-11-13,2026-11-14,2026-12-06
 6827454886,两面 · 封面与文字,汝衡 冯,Lifestyle,top-paid,6012,87,2026-11-05,2026-11-13,2026-11-14,
 6808517688,Haick - Move & Share The Rush,SAMAVSARAN TRADE PRIVATE LIMITED,Sports,top-grossing,6004,98,2026-11-12,2026-11-13,2026-11-14,
 1591826245,Miter Angle Calculator,Ronnie Hurst,Productivity,top-paid,6007,58,2026-11-07,2026-11-12,2026-11-13,2026-11-14
