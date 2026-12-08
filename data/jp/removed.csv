@@ -1,4 +1,14 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
+6839187212,Dishif,CUSA TECHNOLOGIES LLC,Food & Drink,top-grossing,6023,16,2026-12-06,2026-12-08,,
+6810281811,悟空游戏厅-悟饭经典版模拟器,思容 姚,Entertainment,top-paid,6016,25,2026-12-06,2026-12-08,,
+6753331684,Locator: My Family & Friend,Mazahr Kaleem,Navigation,top-free,6010,30,2026-12-05,2026-12-08,,
+6799851301,MapScope: GPS Map Camera,Janki Panchani,Travel,top-grossing,6003,40,2026-12-06,2026-12-08,,
+6755670543,JamKey: Key & BPM Finder,"Imperfect Tense Publishing, LLC",Music,top-paid,6011,52,2026-12-03,2026-12-08,,
+6746718084,テキスト翻訳チャット翻訳,Mazahr Kaleem,Productivity,top-free,6007,71,2026-11-24,2026-12-08,,
+6837371460,Ome TV: FrameLab,Gabriela Siqueira,Photo & Video,top-free,6008,72,2026-12-06,2026-12-08,,
+6840923634,"Fleavo,",MARTEN KUUSK,Productivity,top-grossing,6007,80,2026-12-06,2026-12-08,,
+6839599749,Foldra.,Patti SIA,Education,top-grossing,6017,95,2026-12-04,2026-12-08,,
+6789843054,Zoom Camera: DSLR Focus & Blur,Janki Panchani,Photo & Video,top-free,6008,100,2026-12-06,2026-12-08,,
 6839183960,Sifted.,"Affiliated Resource Group, Inc.",Food & Drink,top-grossing,6023,14,2026-12-04,2026-12-05,2026-12-06,
 6841408618,ツナゴゴゴ!!!,Takumi Hikawa,Games,top-paid,7012,18,2026-12-04,2026-12-05,2026-12-06,
 6738026699,RSS-Filter – News Feed Reader,Volker Koch,News,top-paid,6009,69,2026-12-04,2026-12-05,2026-12-06,
@@ -51,7 +61,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 299081353,AllSubway,carmat,Travel,top-paid,6003,36,2026-11-26,2026-11-27,2026-11-28,
 6736971742,Health Partner: Daily Wellness,"Shanghai Kenige Trade Co., Ltd.",Health & Fitness,top-grossing,6013,52,2026-11-22,2026-11-27,2026-11-28,
 862773459,Noisli,Noisli Labs UG (haftungsbeschraenkt),Health & Fitness,top-paid,6013,59,2026-11-26,2026-11-27,2026-11-28,
-6757209828,Money Tracker: Budget Manager,Pham Thi Hong Nhung,Finance,top-grossing,6015,83,2026-11-24,2026-11-27,2026-11-28,
+6757209828,Money Tracker: Budget Manager,Pham Thi Hong Nhung,Finance,top-grossing,6015,83,2026-11-24,2026-11-27,2026-11-28,2026-12-08
 883994808,Fine° Rise,Yoshihiko Eto,Weather,top-paid,6001,21,2026-11-25,2026-11-26,2026-11-27,
 6763365337,Find My,Georgy Natsvlishvili,Developer Tools,top-grossing,6026,40,2026-11-25,2026-11-26,2026-11-27,
 295106691,State Quiz,Piet Jonas,Games,top-paid,7018,41,2026-11-25,2026-11-26,2026-11-27,

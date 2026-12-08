@@ -1,4 +1,11 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
+6837371460,Ome TV: FrameLab,Gabriela Siqueira,Photo & Video,top-free,6008,14,2026-12-06,2026-12-08,,
+6753331684,Locator: My Family & Friend,Mazahr Kaleem,Navigation,top-free,6010,36,2026-12-06,2026-12-08,,
+6799851301,MapScope: GPS Map Camera,Janki Panchani,Travel,top-grossing,6003,40,2026-12-06,2026-12-08,,
+6746718084,Text Translate Chat Translator,Mazahr Kaleem,Productivity,top-free,6007,51,2026-12-06,2026-12-08,,
+6839187212,Dishif,CUSA TECHNOLOGIES LLC,Food & Drink,top-grossing,6023,62,2026-12-04,2026-12-08,,
+6739729146,Japji Sahib: Text & Audio,Gobind Kumar,Book,top-free,6018,80,2026-12-06,2026-12-08,,
+6826134536,Evolution Era: King,ACTIVE STAR LIMITED,Games,top-grossing,7005,91,2026-12-05,2026-12-08,,
 6839183960,Sifted.,"Affiliated Resource Group, Inc.",Food & Drink,top-grossing,6023,73,2026-12-04,2026-12-05,2026-12-06,
 6828782668,Veylumi,Tripta Dixit,Graphics & Design,top-free,6027,99,2026-12-04,2026-12-05,2026-12-06,
 6833669070,Chai — Night Letters,Augusto Peixoto,Book,top-free,6018,4,2026-12-03,2026-12-04,2026-12-05,
@@ -18,7 +25,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6762963051,Moody: Party & Share,BOSSVIET CONSTRUCTION ARCHITECTURE COMPANY LIMITED,Social Networking,top-grossing,6005,25,2026-12-02,2026-12-03,2026-12-04,
 6789139909,Tube: Social & Video Connect,EFECAN SAGLIK HIZMETLERI SANAYI TICARET LIMITED SIRKETI,Social Networking,top-grossing,6005,28,2026-11-29,2026-12-03,2026-12-04,
 6791370313,SkyTrace Horizon,Cogitap Software,Utilities,top-paid,6002,33,2026-11-29,2026-12-03,2026-12-04,
-472208016,酷狗音乐 - 就是歌多,"Guangzhou KuGou Technology CO. , LTD",Music,top-grossing,6011,34,2026-12-02,2026-12-03,2026-12-04,
+472208016,酷狗音乐 - 就是歌多,"Guangzhou KuGou Technology CO. , LTD",Music,top-grossing,6011,34,2026-12-02,2026-12-03,2026-12-04,2026-12-08
 6478134595,ARBloodPressure:Health record,NUMBER THREE TECH LIMITED,Health & Fitness,top-free,6013,39,2026-12-02,2026-12-03,2026-12-04,
 6833381573,MyFlow: Endless Music,Stephen Wright,Music,top-free,6011,39,2026-12-02,2026-12-03,2026-12-04,
 6745186352,SafeNet - Porn Blocker,Bracket Infosys,Utilities,top-paid,6002,53,2026-11-27,2026-12-03,2026-12-04,

@@ -40,7 +40,7 @@ publisher_id,publisher,apps,total_ratings,checked_at
 1382536367,BILIBILI HK LIMITED,6,13997,2026-11-04
 1387318660,Cloudbit d.o.o.,11,3674,2026-11-08
 1432455619,北京如电科技有限公司,6,16,2026-11-20
-1438863851,Sebastien Menozzi,10,9720,2026-11-03
+1438863851,Sebastien Menozzi,10,10145,2026-12-08
 1441899762,"Phoenix Lab Technology Co., Ltd.",8,656,2026-11-22
 1442620677,Surge Networks Inc.,5,1183,2026-12-03
 1445513991,"CHANGDU TECHNOLOGY (USA) CO.,LTD.",10,7057,2026-12-03
@@ -70,7 +70,7 @@ publisher_id,publisher,apps,total_ratings,checked_at
 1537890434,Tipsy Flamingo LLC,1,1593,2026-12-03
 1541886746,Piotr Knapczyk,11,23847,2026-11-26
 1542930582,"Shenzhen Force Mars Technology Co., Ltd.",13,607,2026-12-05
-1543894228,Powerful Medical,2,335,2026-11-07
+1543894228,Powerful Medical,2,338,2026-12-08
 1546167644,WEBTOON ENTERTAINMENT INC.,1,268,2026-11-24
 1546242623,Readmio,4,2837,2026-12-03
 1546331068,Pinecone Labs LLC,3,3211,2026-12-03
@@ -98,7 +98,7 @@ publisher_id,publisher,apps,total_ratings,checked_at
 1603058334,Fenrir Digital,3,42,2026-12-06
 1605575568,9z Games(HK),4,53565,2026-12-04
 1608373134,STORYMATRIX PTE. LTD.,2,900367,2026-11-03
-1608943134,Hello Stocker,1,4102,2026-11-04
+1608943134,Hello Stocker,1,4128,2026-12-08
 1610106153,Hernas OÜ,5,6930,2026-11-19
 1612499977,SafeAgain Technologies LLC,0,0,2026-12-06
 1615344449,SPOTON LIMITED,3,18570,2026-12-06
@@ -197,6 +197,7 @@ publisher_id,publisher,apps,total_ratings,checked_at
 1794499466,NickKaz Fit LLC,1,43,2026-12-03
 1794907438,"Duyou Technology Co., Limited",5,592,2026-12-03
 1796160577,Music AI Studio,12,1599,2026-11-26
+1796324866,Clove Kitchen Inc,1,1486,2026-12-08
 1803191769,Jaume Ros,3,87,2026-12-05
 1807416236,Crouton LLC,1,3016,2026-12-03
 1809573597,"Young Ventures, Inc.",2,56,2026-12-06
@@ -299,6 +300,7 @@ publisher_id,publisher,apps,total_ratings,checked_at
 325502382,Silvio Rizzi,5,2678,2026-11-26
 326055452,TomTom,2,5789,2026-11-07
 329198084,Surfline/Wavetrak,4,53325,2026-12-03
+331891508,Touch Foo,3,8625,2026-12-08
 340368406,Cookpad Inc.,2,4386,2026-12-03
 340425658,Guardian News and Media Limited,3,114901,2026-12-04
 342026653,"Hearst Communications, Inc.",27,43395,2026-12-03
@@ -324,7 +326,7 @@ publisher_id,publisher,apps,total_ratings,checked_at
 523546006,NEXON Company,8,53813,2026-11-05
 535273089,Chin and Cheeks LLC,3,27506,2026-11-16
 539389569,Neptune Company,41,303631,2026-12-03
-539875795,TINAC Inc.,19,9106,2026-11-05
+539875795,TINAC Inc.,19,9133,2026-12-08
 558496197,Moon Technolabs Pvt Ltd,27,2224,2026-12-05
 561598806,"Cygames, Inc.",6,8005,2026-11-06
 579393934,Strange Quark LLC,1,488,2026-12-04
@@ -337,6 +339,7 @@ publisher_id,publisher,apps,total_ratings,checked_at
 6772433114,Streamline Merch LLC,1,1713,2026-12-03
 6775024016,Mohammad Abdul Malik,4,6,2026-11-06
 6775402222,Retry Apps Yazılım Limited Şirketi,5,30578,2026-11-03
+6776944266,Charles Maki,1,16,2026-12-08
 6777230235,Tempo Labs Creative Ltd,1,71,2026-12-04
 6777375113,Yigit Ozkan,3,9,2026-12-02
 6779451651,Mahesh Shinde,5,0,2026-12-04
@@ -358,7 +361,7 @@ publisher_id,publisher,apps,total_ratings,checked_at
 6807859092,Andrew Barron,1,31,2026-12-02
 6808657556,Fintan Keenan,2,266,2026-12-05
 6809563174,FRANCISCO JOSE GAMEZ RODRIGUEZ,1,11,2026-12-04
-6811219603,DENNIS MARSHALL JINKS III,1,6,2026-11-04
+6811219603,DENNIS MARSHALL JINKS III,1,11,2026-12-08
 6812849184,澄娜 余,4,18,2026-11-11
 6813086866,Merrick Larsen,1,36,2026-11-06
 6814040192,SevenCat Interactive Technology Limited,1,1596,2026-12-03

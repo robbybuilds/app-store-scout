@@ -1,4 +1,7 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
+6837371460,Ome TV: FrameLab,Gabriela Siqueira,Photo & Video,top-free,6008,22,2026-12-06,2026-12-08,,
+6839187212,Dishif,CUSA TECHNOLOGIES LLC,Food & Drink,top-grossing,6023,29,2026-12-06,2026-12-08,,
+6753331684,Locator: My Family & Friend,Mazahr Kaleem,Navigation,top-free,6010,77,2026-12-05,2026-12-08,,
 6839183960,Sifted.,"Affiliated Resource Group, Inc.",Food & Drink,top-grossing,6023,44,2026-12-04,2026-12-05,2026-12-06,
 6824348645,Miki Sings,Autodidasker Pty Ltd,Education,top-paid,6017,6,2026-11-22,2026-12-04,2026-12-05,
 6833669070,Chai — Night Letters,Augusto Peixoto,Book,top-free,6018,7,2026-12-03,2026-12-04,2026-12-05,
@@ -19,7 +22,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6739520841,信長之野望 真戰（港澳版）,Qookka Entertainment Limited,Games,top-grossing,7015,80,2026-11-29,2026-12-04,2026-12-05,
 6764814185,Neoslot Casino,ENTSOFT,Games,top-free,7006,4,2026-12-02,2026-12-03,2026-12-04,
 6478134595,ARBloodPressure:Health record,NUMBER THREE TECH LIMITED,Health & Fitness,top-free,6013,14,2026-12-02,2026-12-03,2026-12-04,
-472208016,酷狗音乐 - 就是歌多,"Guangzhou KuGou Technology CO. , LTD",Music,top-grossing,6011,18,2026-12-02,2026-12-03,2026-12-04,
+472208016,酷狗音乐 - 就是歌多,"Guangzhou KuGou Technology CO. , LTD",Music,top-grossing,6011,18,2026-12-02,2026-12-03,2026-12-04,2026-12-08
 1330849497,Peter Rabbit Maze Mischief,Rooplay Media Ltd.,Games,top-paid,7009,36,2026-11-24,2026-12-03,2026-12-04,
 6809269714,Weta - Video & Chat & Social,F TECH EXACT MECHANICAL COMPANY LIMITED,Lifestyle,top-grossing,6012,75,2026-12-01,2026-12-03,2026-12-04,
 6762963051,"Moody: Live Call, Meet, Party",BOSSVIET CONSTRUCTION ARCHITECTURE COMPANY LIMITED,Social Networking,top-grossing,6005,76,2026-12-02,2026-12-03,2026-12-04,
@@ -60,7 +63,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6754604358,Bill Organizer : Reminder,Save Apps LLC,Finance,top-grossing,6015,47,2026-11-22,2026-11-27,2026-11-28,
 299081353,AllSubway,carmat,Travel,top-paid,6003,51,2026-11-26,2026-11-27,2026-11-28,
 6737745254,Richify AI Financial Wellbeing,Richify AI Inc.,Finance,top-grossing,6015,52,2026-11-14,2026-11-27,2026-11-28,
-6757209828,Money Tracker: Budget Manager,Pham Thi Hong Nhung,Finance,top-grossing,6015,61,2026-11-21,2026-11-27,2026-11-28,
+6757209828,Money Tracker: Budget Manager,Pham Thi Hong Nhung,Finance,top-grossing,6015,61,2026-11-21,2026-11-27,2026-11-28,2026-12-08
 6739747450,BeFreed: Get Smarter Daily!,"beFreed, Inc",Book,top-grossing,6018,97,2026-11-24,2026-11-27,2026-11-28,
 6834665549,Krillion.io,MARIA SHEININ,Games,top-free,7018,4,2026-11-25,2026-11-26,2026-11-27,
 923633032,NKJV Bible (Audio & Book),莹 李,Book,top-paid,6018,4,2026-11-25,2026-11-26,2026-11-27,
