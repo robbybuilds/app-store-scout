@@ -1,5 +1,5 @@
 app_id,stars_5,stars_4,stars_3,stars_2,stars_1,editors_choice,age_rating,size_mb,privacy,tracking,checked_at
-1049254261,2223,187,40,31,109,false,4+,27.3,none,,2026-12-02
+1049254261,2226,187,40,31,109,false,4+,27.3,none,,2026-12-11
 1050023752,2989,294,48,29,211,false,4+,95.8,linked,,2026-12-08
 1057030968,2114,384,116,66,142,false,4+,313.3,not-linked,,2026-11-19
 1059177218,2127,135,63,52,145,false,18+,92.5,not-linked,,2026-12-08
@@ -63,7 +63,7 @@ app_id,stars_5,stars_4,stars_3,stars_2,stars_1,editors_choice,age_rating,size_mb
 1551292695,746,30,16,4,24,false,4+,79.9,not-linked,,2026-11-29
 1556961805,1304,245,69,18,153,false,16+,156.5,tracking,identifiers;usage_data;diagnostics,2026-12-08
 1559261145,735,70,42,35,430,false,18+,31.5,tracking,purchases;identifiers;usage_data,2026-11-13
-1563168194,845,75,19,6,35,false,18+,66.9,tracking,identifiers,2026-12-02
+1563168194,854,76,19,6,35,false,18+,66.9,tracking,identifiers,2026-12-11
 1565131075,604,61,23,12,43,false,16+,1126.4,tracking,identifiers;usage_data,2026-11-21
 1565527320,3845,102,19,19,143,false,16+,270.4,linked,,2026-12-08
 1572826611,269,14,1,5,14,false,9+,126.7,linked,,2026-11-22
@@ -86,7 +86,7 @@ app_id,stars_5,stars_4,stars_3,stars_2,stars_1,editors_choice,age_rating,size_mb
 1633046907,1057,170,86,67,207,false,18+,177.1,tracking,identifiers;usage_data,2026-12-06
 1640037895,281,11,5,4,32,false,16+,141.6,linked,,2026-12-05
 1643541348,22,0,0,1,0,false,4+,88.6,none,,2026-11-10
-1644911162,2080,350,86,22,43,false,4+,91.6,tracking,identifiers,2026-12-04
+1644911162,2092,353,86,22,44,false,4+,91.6,tracking,identifiers,2026-12-11
 1661045349,105,9,4,2,8,false,4+,45.3,not-linked,,2026-11-11
 1661207294,2717,367,154,54,108,false,4+,30.2,tracking,usage_data,2026-12-08
 1661796837,216,15,10,9,14,false,4+,83.7,none,,2026-11-25
@@ -101,7 +101,7 @@ app_id,stars_5,stars_4,stars_3,stars_2,stars_1,editors_choice,age_rating,size_mb
 340368403,3868,402,67,17,27,false,4+,176.6,linked,,2026-12-08
 409157308,134,13,4,5,6,false,9+,158.6,tracking,usage_data,2026-12-06
 418032026,1009,61,8,3,9,false,4+,152.4,linked,,2026-12-08
-474679690,14,1,4,14,259,false,4+,108.7,tracking,contact_info,2026-11-24
+474679690,17,1,5,14,265,false,4+,108.7,tracking,contact_info,2026-12-11
 486438834,183,12,7,0,15,false,4+,39.1,linked,,2026-12-08
 497714887,2224,215,51,24,75,false,16+,325.2,none,,2026-12-01
 504677517,862,347,198,153,484,false,4+,102.2,linked,,2026-12-08
@@ -197,7 +197,7 @@ app_id,stars_5,stars_4,stars_3,stars_2,stars_1,editors_choice,age_rating,size_mb
 6743685377,108,7,6,1,3,false,4+,115.6,none,,2026-12-05
 6744311637,125,6,2,2,20,false,16+,199.5,tracking,identifiers,2026-12-08
 6744556427,28,3,3,1,6,false,4+,112.9,tracking,identifiers;usage_data;diagnostics,2026-11-14
-6744812012,30594,4375,877,484,3337,false,13+,861.8,tracking,identifiers,2026-12-04
+6744812012,30659,4379,879,483,3339,false,13+,861.8,tracking,identifiers,2026-12-11
 6744909694,767,18,10,4,57,false,4+,86,linked,,2026-12-08
 6745089763,611,35,8,4,67,false,18+,119.6,tracking,identifiers,2026-11-21
 6745097949,844,35,7,6,20,false,16+,52.4,linked,,2026-12-03
@@ -229,7 +229,7 @@ app_id,stars_5,stars_4,stars_3,stars_2,stars_1,editors_choice,age_rating,size_mb
 6749604640,839,93,45,15,21,false,16+,80.3,tracking,identifiers,2026-12-03
 6749690403,3788,165,26,6,12,false,9+,371,tracking,purchases;location;identifiers;usage_data,2026-12-08
 6749782053,176,20,13,6,14,false,9+,137,tracking,identifiers,2026-11-25
-6749889618,2805,92,17,10,29,false,9+,287.9,tracking,purchases;identifiers,2026-12-04
+6749889618,2976,94,17,10,32,false,9+,287.9,tracking,purchases;identifiers,2026-12-11
 6749938291,12,0,0,0,0,false,16+,124.2,linked,,2026-11-27
 6751252728,1858,154,60,35,83,false,4+,207,tracking,usage_data,2026-12-08
 6751259948,2252,156,90,29,115,false,13+,33.3,linked,,2026-12-02
@@ -251,7 +251,7 @@ app_id,stars_5,stars_4,stars_3,stars_2,stars_1,editors_choice,age_rating,size_mb
 6754413004,64,0,1,0,4,false,4+,90.7,linked,,2026-12-08
 6754511325,644,52,18,5,10,false,13+,97.3,tracking,purchases;contact_info;identifiers;usage_data,2026-12-04
 6754548876,203,13,1,8,17,false,4+,380.9,tracking,identifiers,2026-12-10
-6754626612,1704,696,365,75,69,false,13+,109.2,tracking,identifiers,2026-12-04
+6754626612,1755,708,379,78,73,false,13+,109.1,tracking,identifiers,2026-12-11
 6754861642,1706,155,51,38,101,false,18+,75.9,tracking,purchases;identifiers;usage_data,2026-12-01
 6754896485,976,103,45,12,26,false,4+,138.8,linked,,2026-12-08
 6754900760,5181,507,231,94,836,false,16+,159.3,tracking,identifiers;usage_data;diagnostics,2026-11-13
@@ -283,7 +283,7 @@ app_id,stars_5,stars_4,stars_3,stars_2,stars_1,editors_choice,age_rating,size_mb
 6758667154,51806,3722,1007,452,2562,false,18+,159,tracking,identifiers,2026-11-18
 6758670572,100,11,3,1,6,false,4+,85.4,linked,,2026-11-15
 6758762494,180,15,16,7,33,false,13+,102.1,tracking,identifiers,2026-11-11
-6758783243,127,8,4,0,6,false,9+,174.1,tracking,usage_data,2026-12-04
+6758783243,138,9,5,0,7,false,9+,174.1,tracking,usage_data,2026-12-11
 6758960270,15,1,1,0,0,false,4+,32.1,linked,,2026-12-08
 6758984040,11317,1473,790,245,340,false,18+,354.5,tracking,identifiers,2026-12-10
 6759050622,0,0,0,0,0,false,9+,113.7,tracking,identifiers;usage_data,2026-12-10
@@ -380,7 +380,7 @@ app_id,stars_5,stars_4,stars_3,stars_2,stars_1,editors_choice,age_rating,size_mb
 6802947594,0,0,0,0,0,false,4+,17.9,none,,2026-12-01
 6804267808,77,3,1,2,2,false,13+,93.7,linked,,2026-11-22
 6804429760,5,0,0,0,2,false,4+,36.2,tracking,purchases,2026-12-02
-6804464432,948,20,13,14,111,false,4+,52.5,tracking,identifiers,2026-12-04
+6804464432,968,21,13,15,113,false,4+,52.5,tracking,identifiers,2026-12-11
 6804930165,506,44,6,0,16,false,9+,58.6,linked,,2026-12-06
 6805021521,0,0,0,0,0,false,13+,510.5,tracking,identifiers,2026-12-03
 6805897875,26,1,1,0,8,false,4+,158.8,tracking,usage_data,2026-12-05
@@ -400,13 +400,14 @@ app_id,stars_5,stars_4,stars_3,stars_2,stars_1,editors_choice,age_rating,size_mb
 6816667970,0,0,0,0,0,false,9+,21.8,not-linked,,2026-12-02
 6818062526,82,27,34,48,77,false,13+,120.2,tracking,identifiers;usage_data;diagnostics,2026-11-24
 6819295797,7,2,1,7,3,false,13+,10.3,linked,,2026-11-10
+6819421127,0,0,0,0,0,false,13+,177,tracking,purchases;identifiers,2026-12-11
 6821392318,879,36,12,2,19,false,13+,137.9,tracking,identifiers,2026-12-10
 6821960062,7,0,1,0,0,false,4+,135.9,linked,,2026-12-04
 6821961454,0,0,0,0,0,false,4+,24.8,linked,,2026-11-24
 6822730153,811,67,15,10,141,false,4+,147.9,tracking,identifiers,2026-12-06
 6824124102,147,8,2,1,9,false,13+,275.4,linked,,2026-11-21
 6824291797,2,0,0,1,4,false,4+,25.6,not-linked,,2026-11-26
-6824464908,415,49,14,8,11,false,18+,79,tracking,location;identifiers;usage_data,2026-12-04
+6824464908,612,66,23,11,15,false,18+,79,tracking,location;identifiers;usage_data,2026-12-11
 6827649633,20,1,1,0,9,false,4+,26.6,not-linked,,2026-12-10
 6829435739,7,0,0,0,1,false,4+,3.4,none,,2026-11-22
 6829970428,98,16,7,10,24,false,9+,440.2,tracking,identifiers,2026-12-03
@@ -420,7 +421,7 @@ app_id,stars_5,stars_4,stars_3,stars_2,stars_1,editors_choice,age_rating,size_mb
 863196620,1695,91,25,18,53,false,16+,48.4,linked,,2026-11-24
 877303791,62042,4409,1611,641,1270,false,13+,43.2,tracking,identifiers,2026-12-10
 884963367,1673,276,118,83,329,false,4+,257.3,tracking,identifiers;usage_data,2026-12-02
-896694807,3499,202,43,26,56,false,4+,100,not-linked,,2026-12-03
+896694807,3503,201,43,26,56,false,4+,91.6,not-linked,,2026-12-11
 899058990,1786,157,61,37,133,false,4+,105.2,linked,,2026-12-10
 931396143,324,21,13,5,11,false,4+,200.8,linked,,2026-12-02
 947258826,449,77,48,32,137,false,13+,2764.8,tracking,identifiers;usage_data;diagnostics,2026-11-26

@@ -1,4 +1,6 @@
 id,rating,version,date,title,body
+14892635526,1,1.21.1,2026-12-09,Log in??? Seriously???,How about QR code as a 1st option!!!
+14883966289,1,1.21.1,2026-12-07,Remote Control doesn’t work,The conversation syncing for Remote Control simply doesn’t work. The app is not picking up on portions of the conversation that happen on my laptop.
 14871777474,1,1.21.1,2026-12-04,RIP Cursor,"Cursor was an excellent tool. The agents were competent, the models were sound. Since the Grok takeover, I cannot continue using this for my work since it risks generating illicit or hateful material. States are suing the company because of this. It’s an intolerable risk exposure to its users."
 14832089476,1,1.19.0,2026-11-25,Terrible execution,"The app is terrible. If you type and then click above to read something… it will very likely delete everything you typed. If you need to look at different conversation, it will delete everything you’ve typed. Basically if you touch anything after you started typing, it will delete what you typed. This makes it almost entirely unusable for me. And you can’t paste."
 14819795943,1,1.18.0,2026-11-22,Unauthorized charges!!!,REFUND NOW! Impossible to reach customer support!!!
@@ -28,6 +30,7 @@ id,rating,version,date,title,body
 14650142067,2,1.13.0,2026-10-10,Great but Useless without approvals,"I love the app, it’s amazing but any time an approval is needed it’s on my laptop instead of letting me approve on my phone. That makes the entire experience useless whenever I hit that issue"
 14628614445,2,1.12.0,2026-10-04,Worthless for anything not simple,"Horrible spaghetti code generated, put literals into the code instead of using the user preferences, even when the fields are already there. Having to review at a detailed level requirements, architecture, design, and coding. I’m very disappointed with this."
 14544330901,2,1.8.0,2026-09-13,功能随意，半成品,功能极其随意，跟客户端功能差距甚远。
+14893464202,3,1.21.1,2026-12-09,iPhone Duo,The iPhone Duo experience is less than ideal. Conflicting operations between open and closed modes. And unable to add attachments easily.
 14764271743,3,1.16.0,2026-11-08,Better than most but very expensive,Be careful to watch your spending as the app gives very little direction on how much you are spending.
 14701445304,3,1.15.0,2026-10-23,Missing Basic Features Available in the Web Version,"I really like Cursor and use it regularly to manage AI coding agents remotely. However, the iOS app feels incomplete compared to the web version. Basic features such as copying an entire AI response, giving thumbs-up or thumbs-down feedback, and forking a conversation are readily available in the browser but appear to be missing from the iOS app. It’s frustrating that I have to switch to Safari just to access these simple functions, especially when working with agents remotely from my iPhone. The app has great potential, but it needs feature parity with the web version. Please bring these essential controls to the native iOS app. They would make a huge difference to the user experience."
 14679470921,3,1.14.0,2026-10-17,Struggles with cloud agents,"Hitting so many issues with chats failing to load, out of date info, no indication of activity, poor responsiveness and organization."
@@ -40,6 +43,7 @@ id,rating,version,date,title,body
 14623737573,4,1.12.0,2026-10-03,Cursor Remote,I use Cursor desktop heavily. I’m wondering whether Cursor mobile supports interacting with the tasks running in the desktop. Now ChatGPT Supports this function .
 14621589046,4,1.12.0,2026-10-03,A few features missing,"I’d love to be able to copy the final response from the prompt by having a copy button like in the desktop application. That way I can use that as an input for another agent chat in the mobile app. Currently I have to press and hold, select the text in pieces (when there are tables it’s such a pain), then paste in the other chat."
 14582055635,4,1.9.0,2026-09-23,Good,Would like to be able to see the usage in app
+14884772604,5,1.21.1,2026-12-07,Amazing,This app + Grok 4.7 High Fast has changed my life. If you’re not building with Cursor you’re not building.
 14858802597,5,1.21.0,2026-12-01,Built for Businesses,Seriously the best summarizer for what I’m working on
 14856742343,5,1.21.0,2026-12-01,Making Impossible,I main grok for the spacex mission and haven’t tested the other agents. It likes to be a sneaky turd sometimes but I’ve made more progress in the last month than the last year!!
 14839615568,5,1.19.0,2026-11-27,CEO,Pro Software for serious development
