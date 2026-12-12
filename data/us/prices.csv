@@ -25,16 +25,16 @@ app_id,item,price,price_text,period,checked_at
 1195541934,Premium version - Annual,19.99,$19.99,yearly,2026-12-03
 1195541934,Premium version - Annual,24.99,$24.99,yearly,2026-12-03
 1195541934,Premium version - Lifetime,79.99,$79.99,lifetime,2026-12-03
-1214765807,Special offer price 5,4.99,$4.99,other,2026-11-28
-1214765807,Special offer price 3,2.99,$2.99,other,2026-11-28
-1214765807,Add Coins 1,2.99,$2.99,other,2026-11-28
-1214765807,Small Box,3.99,$3.99,other,2026-11-28
-1214765807,Special offer price 10,9.99,$9.99,other,2026-11-28
-1214765807,Special offer price 20,19.99,$19.99,other,2026-11-28
-1214765807,Special offer price 1,0.99,$0.99,other,2026-11-28
-1214765807,Remove Ads,0.99,$0.99,other,2026-11-28
-1214765807,Add Coins 2,6.99,$6.99,other,2026-11-28
-1214765807,Special offer price 7,6.99,$6.99,other,2026-11-28
+1214765807,Special offer price 5,4.99,$4.99,other,2026-12-12
+1214765807,Special offer price 3,2.99,$2.99,other,2026-12-12
+1214765807,Add Coins 1,2.99,$2.99,other,2026-12-12
+1214765807,Small Box,3.99,$3.99,other,2026-12-12
+1214765807,Special offer price 10,9.99,$9.99,other,2026-12-12
+1214765807,Special offer price 20,19.99,$19.99,other,2026-12-12
+1214765807,Special offer price 1,0.99,$0.99,other,2026-12-12
+1214765807,Remove Ads,0.99,$0.99,other,2026-12-12
+1214765807,Add Coins 2,6.99,$6.99,other,2026-12-12
+1214765807,Special offer price 7,6.99,$6.99,other,2026-12-12
 1232603544,HTTPBot Weekly Subscription,4.99,$4.99,weekly,2026-12-08
 1232603544,HTTPBot Yearly Subscription,19.99,$19.99,yearly,2026-12-08
 1232603544,Lifetime Unlock,39.99,$39.99,lifetime,2026-12-08
@@ -78,12 +78,12 @@ app_id,item,price,price_text,period,checked_at
 1280464759,Tiki Pack,1.99,$1.99,other,2026-12-04
 1280464759,Vodka Pack,0.99,$0.99,other,2026-12-04
 1280464759,Tequila & Mezcal Pack,0.99,$0.99,other,2026-12-04
-1297896111,Diamond Membership,9.99,$9.99,other,2026-12-05
-1297896111,Monthly Diamond Membership,19.99,$19.99,monthly,2026-12-05
-1297896111,500 gold coins,0.99,$0.99,other,2026-12-05
-1297896111,Yearly Diamond Membership,99.99,$99.99,yearly,2026-12-05
-1297896111,1000 gold coins,1.99,$1.99,other,2026-12-05
-1297896111,100 gold coins,0.99,$0.99,other,2026-12-05
+1297896111,Diamond Membership,9.99,$9.99,other,2026-12-12
+1297896111,Monthly Diamond Membership,19.99,$19.99,monthly,2026-12-12
+1297896111,500 gold coins,0.99,$0.99,other,2026-12-12
+1297896111,Yearly Diamond Membership,99.99,$99.99,yearly,2026-12-12
+1297896111,1000 gold coins,1.99,$1.99,other,2026-12-12
+1297896111,100 gold coins,0.99,$0.99,other,2026-12-12
 1312014438,JSBox Pro,7.99,$7.99,other,2026-11-29
 1312014438,JSBox Pro - Discount,7.99,$7.99,other,2026-11-29
 1314325164,FBM Monthly Subscription,4.99,$4.99,monthly,2026-11-20
@@ -146,20 +146,20 @@ app_id,item,price,price_text,period,checked_at
 1437263404,Unlock All Special promo,0.99,$0.99,other,2026-12-08
 1437263404,Demented,0.99,$0.99,other,2026-12-08
 1437263404,Hard Choices,0.99,$0.99,other,2026-12-08
-1439881811,RadarOmega - Alpha Monthly,11.99,$11.99,monthly,2026-12-05
-1439881811,Data Level Gamma,4.99,$4.99,other,2026-12-05
-1439881811,Data Level Beta,8.99,$8.99,other,2026-12-05
-1439881811,RapidSweep,7.99,$7.99,other,2026-12-05
-1439881811,Data Level Alpha,119.99,$119.99,other,2026-12-05
-1439881811,Data Level Gamma,49.99,$49.99,other,2026-12-05
-1439881811,Data Level Beta,89.99,$89.99,other,2026-12-05
-1439881811,Add-on RapidSweep,84.99,$84.99,other,2026-12-05
+1439881811,RadarOmega - Alpha Monthly,11.99,$11.99,monthly,2026-12-12
+1439881811,Data Level Gamma,4.99,$4.99,other,2026-12-12
+1439881811,Data Level Beta,8.99,$8.99,other,2026-12-12
+1439881811,RapidSweep,7.99,$7.99,other,2026-12-12
+1439881811,Data Level Alpha,119.99,$119.99,other,2026-12-12
+1439881811,Data Level Gamma,49.99,$49.99,other,2026-12-12
+1439881811,Data Level Beta,89.99,$89.99,other,2026-12-12
+1439881811,Add-on RapidSweep,84.99,$84.99,other,2026-12-12
 1442620678,Feature Subscription,14.99,$14.99,other,2026-12-08
 1442620678,Surge Pro,49.99,$49.99,other,2026-12-08
-1451060960,VIP Subscription - Weekly,6.99,$6.99,weekly,2026-12-05
-1451060960,VIP Subscription - Monthly,9.99,$9.99,monthly,2026-12-05
-1451060960,VIP Subscription - Yearly,29.99,$29.99,yearly,2026-12-05
-1451060960,Family Blast,7.99,$7.99,other,2026-12-05
+1451060960,VIP Subscription - Weekly,6.99,$6.99,weekly,2026-12-12
+1451060960,VIP Subscription - Monthly,9.99,$9.99,monthly,2026-12-12
+1451060960,VIP Subscription - Yearly,29.99,$29.99,yearly,2026-12-12
+1451060960,Family Blast,7.99,$7.99,other,2026-12-12
 1451491030,Gold Pass,9.99,$9.99,other,2026-11-21
 1451491030,Medium Gold Pack 1,4.99,$4.99,other,2026-11-21
 1451491030,Medium Gold Pack 5,4.99,$4.99,other,2026-11-21
@@ -231,14 +231,14 @@ app_id,item,price,price_text,period,checked_at
 1471259009,PAQUETE MONEDAS 30,29.99,$29.99,other,2026-11-18
 1471259009,Mensual (cheap),4.99,$4.99,other,2026-11-18
 1471259009,1 Mes SVIP,17.99,$17.99,other,2026-11-18
-1471394318,PRO Yearly,20,$20.00,yearly,2026-12-03
-1471394318,PRO Yearly,19.99,$19.99,yearly,2026-12-03
-1471394318,PRO Monthly,4.99,$4.99,monthly,2026-12-03
-1471394318,PRO Family Yearly,35,$35.00,yearly,2026-12-03
-1471394318,PRO Lifetime,84.99,$84.99,lifetime,2026-12-03
-1471394318,PRO Family Monthly,8.99,$8.99,monthly,2026-12-03
-1471394318,PRO Family Lifetime,149.99,$149.99,lifetime,2026-12-03
-1471394318,PRO Family Lifetime Upgrade,64.99,$64.99,lifetime,2026-12-03
+1471394318,PRO Yearly,20,$20.00,yearly,2026-12-12
+1471394318,PRO Yearly,19.99,$19.99,yearly,2026-12-12
+1471394318,PRO Monthly,4.99,$4.99,monthly,2026-12-12
+1471394318,PRO Family Yearly,35,$35.00,yearly,2026-12-12
+1471394318,PRO Lifetime,84.99,$84.99,lifetime,2026-12-12
+1471394318,PRO Family Monthly,8.99,$8.99,monthly,2026-12-12
+1471394318,PRO Family Lifetime,149.99,$149.99,lifetime,2026-12-12
+1471394318,PRO Family Lifetime Upgrade,64.99,$64.99,lifetime,2026-12-12
 1473021827,Yearly Subscription,39.99,$39.99,yearly,2026-12-10
 1473021827,Monthly Subscription,5.99,$5.99,monthly,2026-12-10
 1473021827,Yearly Subscription,49.99,$49.99,yearly,2026-12-10
@@ -539,12 +539,12 @@ app_id,item,price,price_text,period,checked_at
 1633046907,5000 coins,49.99,$49.99,other,2026-12-06
 1633046907,840 coins,11.99,$11.99,other,2026-12-06
 1633046907,210 coins,2.99,$2.99,other,2026-12-06
-1640037895,PMcardio Pro Plan Monthly,30,$30.00,monthly,2026-12-05
-1640037895,PMcardio Pro Plan Annual,300,$300.00,yearly,2026-12-05
-1640037895,PMcardio Plus (OMI) Monthly,30,$30.00,monthly,2026-12-05
-1640037895,PMcardio Starter,15,$15.00,other,2026-12-05
-1640037895,PMcardio Plus (OMI) Annually,300,$300.00,yearly,2026-12-05
-1640037895,PMcardio Starter Annually,150,$150.00,yearly,2026-12-05
+1640037895,PMcardio Pro Plan Monthly,30,$30.00,monthly,2026-12-12
+1640037895,PMcardio Pro Plan Annual,300,$300.00,yearly,2026-12-12
+1640037895,PMcardio Plus (OMI) Monthly,30,$30.00,monthly,2026-12-12
+1640037895,PMcardio Starter,15,$15.00,other,2026-12-12
+1640037895,PMcardio Plus (OMI) Annually,300,$300.00,yearly,2026-12-12
+1640037895,PMcardio Starter Annually,150,$150.00,yearly,2026-12-12
 1643541348,Premium,6.99,$6.99,other,2026-11-10
 1643541348,Python IDE Yearly,29.99,$29.99,yearly,2026-11-10
 1643541348,Python IDE Weekly,2.99,$2.99,weekly,2026-11-10
@@ -571,14 +571,14 @@ app_id,item,price,price_text,period,checked_at
 1663675754,GDevelop Pro - 1 year,399.99,$399.99,yearly,2026-12-10
 1663675754,From Zero to Creator,24.99,$24.99,other,2026-12-10
 1663675754,GDevelop Silver - 1 year,49.99,$49.99,yearly,2026-12-10
-1666079454,Unlock all features,14.95,$14.95,other,2026-12-02
-1666079454,Unlock all features,5.99,$5.99,other,2026-12-02
-1666079454,Unlock all features,9.99,$9.99,other,2026-12-02
-1666079570,Unlock all features,10.95,$10.95,other,2026-12-05
-1666079570,Unlock all features,9.99,$9.99,other,2026-12-05
-1666079570,Unlock all features,14.95,$14.95,other,2026-12-05
-1666079570,Unlock all features,7.95,$7.95,other,2026-12-05
-1666079570,Unlock all features,9.95,$9.95,other,2026-12-05
+1666079454,Unlock all features,14.95,$14.95,other,2026-12-12
+1666079454,Unlock all features,5.99,$5.99,other,2026-12-12
+1666079454,Unlock all features,9.99,$9.99,other,2026-12-12
+1666079570,Unlock all features,10.95,$10.95,other,2026-12-12
+1666079570,Unlock all features,9.99,$9.99,other,2026-12-12
+1666079570,Unlock all features,14.95,$14.95,other,2026-12-12
+1666079570,Unlock all features,7.95,$7.95,other,2026-12-12
+1666079570,Unlock all features,9.95,$9.95,other,2026-12-12
 1666079904,Unlock all features,10.95,$10.95,other,2026-12-08
 1666079904,Unlock all features,9.99,$9.99,other,2026-12-08
 1666079904,Unlock all features,14.95,$14.95,other,2026-12-08
@@ -826,6 +826,11 @@ app_id,item,price,price_text,period,checked_at
 6469298113,Code AI Premium,4.99,$4.99,other,2026-11-29
 6469298113,Code AI Premium Pro,14.99,$14.99,other,2026-11-29
 6469298113,Premium,4.99,$4.99,other,2026-11-29
+6469385251,Xogot Annual,39.99,$39.99,yearly,2026-12-12
+6469385251,Month-to-Month,5.99,$5.99,monthly,2026-12-12
+6469385251,Pay-As-You-Go,2.99,$2.99,other,2026-12-12
+6469385251,Xogot Editor Unlock,149.99,$149.99,other,2026-12-12
+6469385251,Lifetime,149.99,$149.99,lifetime,2026-12-12
 6471097370,Premium version,9.99,$9.99,other,2026-12-08
 6471097370,Premium version,6.99,$6.99,other,2026-12-08
 6471097370,Premium version,49.99,$49.99,other,2026-12-08
@@ -833,16 +838,16 @@ app_id,item,price,price_text,period,checked_at
 6471097370,Premium access,19.99,$19.99,other,2026-12-08
 6471097370,Premium version,59.99,$59.99,other,2026-12-08
 6471097370,Premium version,5.99,$5.99,other,2026-12-08
-6471419531,Decade Collection,8.99,$8.99,other,2026-12-05
-6471419531,2010s Greatest Hits,2.99,$2.99,other,2026-12-05
-6471419531,Decade Collection,9.99,$9.99,other,2026-12-05
-6471419531,2000s Top Tracks,1.99,$1.99,other,2026-12-05
-6471419531,Emo & Pop Punk,1.99,$1.99,other,2026-12-05
-6471419531,Rap & Hip-Hop,1.99,$1.99,other,2026-12-05
-6471419531,Movie Soundtracks,1.99,$1.99,other,2026-12-05
-6471419531,80s Smash Hits,1.99,$1.99,other,2026-12-05
-6471419531,TV Show Themes,1.99,$1.99,other,2026-12-05
-6471419531,Metal Anthems,1.99,$1.99,other,2026-12-05
+6471419531,Decade Collection,8.99,$8.99,other,2026-12-12
+6471419531,2010s Greatest Hits,2.99,$2.99,other,2026-12-12
+6471419531,Decade Collection,9.99,$9.99,other,2026-12-12
+6471419531,2000s Top Tracks,1.99,$1.99,other,2026-12-12
+6471419531,Emo & Pop Punk,1.99,$1.99,other,2026-12-12
+6471419531,Rap & Hip-Hop,1.99,$1.99,other,2026-12-12
+6471419531,Movie Soundtracks,1.99,$1.99,other,2026-12-12
+6471419531,TV Show Themes,1.99,$1.99,other,2026-12-12
+6471419531,80s Smash Hits,1.99,$1.99,other,2026-12-12
+6471419531,Metal Anthems,1.99,$1.99,other,2026-12-12
 6471489809,Weekly Premium Pass,7.99,$7.99,weekly,2026-11-04
 6471489809,Insight Gold,5.99,$5.99,other,2026-11-04
 6471489809,Insight Premium Weekly,7.99,$7.99,weekly,2026-11-04
@@ -1030,28 +1035,28 @@ app_id,item,price,price_text,period,checked_at
 6736381898,Weekly Plan,4.99,$4.99,weekly,2026-11-16
 6736381898,Yearly Plan Discount,39.99,$39.99,yearly,2026-11-16
 6736381898,Weekly Plan,6.99,$6.99,weekly,2026-11-16
-6736395270,Sparkle Gem Set,1.99,$1.99,other,2026-12-02
-6736395270,Weekly Pass,3.99,$3.99,weekly,2026-12-02
-6736395270,Energy Station,3.99,$3.99,other,2026-12-02
-6736395270,Glitter Gem Pack,4.99,$4.99,other,2026-12-02
-6736395270,Bundle 1,1.99,$1.99,other,2026-12-02
-6736395270,Out of Energy,10.99,$10.99,other,2026-12-02
-6736395270,Super Premium Pass,9.99,$9.99,other,2026-12-02
-6736395270,Premium Pass,4.99,$4.99,other,2026-12-02
-6736395270,Career Dash Boost,4.99,$4.99,other,2026-12-02
-6736395270,1+1 Decoration Island Offer,4.99,$4.99,other,2026-12-02
+6736395270,Sparkle Gem Set,1.99,$1.99,other,2026-12-12
+6736395270,Weekly Pass,3.99,$3.99,weekly,2026-12-12
+6736395270,Energy Station,3.99,$3.99,other,2026-12-12
+6736395270,Glitter Gem Pack,4.99,$4.99,other,2026-12-12
+6736395270,Bundle 1,1.99,$1.99,other,2026-12-12
+6736395270,Out of Energy,10.99,$10.99,other,2026-12-12
+6736395270,Super Premium Pass,9.99,$9.99,other,2026-12-12
+6736395270,Premium Pass,4.99,$4.99,other,2026-12-12
+6736395270,1+1 Decoration Island Offer,4.99,$4.99,other,2026-12-12
+6736395270,Career Dash Boost,4.99,$4.99,other,2026-12-12
 6736407724,Plus Monthly,6.99,$6.99,monthly,2026-12-06
 6736407724,Pro Weekly,3.99,$3.99,weekly,2026-12-06
 6736407724,Pro Monthly,15.99,$15.99,monthly,2026-12-06
 6736407724,Plus Weekly,1.99,$1.99,weekly,2026-12-06
 6736407724,Plus Yearly,69.99,$69.99,yearly,2026-12-06
 6736407724,Pro Yearly,159.99,$159.99,yearly,2026-12-06
-6736602732,Premium (Monthly),9.99,$9.99,monthly,2026-12-03
-6736602732,Premium (Yearly),59.99,$59.99,yearly,2026-12-03
-6736602732,Pro (Monthly),16.99,$16.99,monthly,2026-12-03
-6736602732,ZoneWatch Max,17.99,$17.99,other,2026-12-03
-6736602732,Pro (Yearly),99.99,$99.99,yearly,2026-12-03
-6736602732,ZoneWatch Max,159.99,$159.99,other,2026-12-03
+6736602732,Premium (Monthly),9.99,$9.99,monthly,2026-12-12
+6736602732,Pro (Monthly),16.99,$16.99,monthly,2026-12-12
+6736602732,Premium (Yearly),59.99,$59.99,yearly,2026-12-12
+6736602732,Pro (Yearly),99.99,$99.99,yearly,2026-12-12
+6736602732,ZoneWatch Max,17.99,$17.99,other,2026-12-12
+6736602732,ZoneWatch Max,159.99,$159.99,other,2026-12-12
 6736774022,Baseball Hits 26,14.99,$14.99,other,2026-11-03
 6736774022,Baseball Club Boost Bundle 2,19.99,$19.99,other,2026-11-03
 6736774022,Baseball Club Boost Bundle 1,19.99,$19.99,other,2026-11-03
@@ -1122,8 +1127,8 @@ app_id,item,price,price_text,period,checked_at
 6738940313,$49.99 Coin Pack,49.99,$49.99,other,2026-12-01
 6738940313,$0.99 Coin Pack,0.99,$0.99,other,2026-12-01
 6738940313,$1.99 Coin Pack,1.99,$1.99,other,2026-12-01
-6739154126,Advanced,9.99,$9.99,other,2026-12-05
-6739154126,Advanced-Annual,99.99,$99.99,yearly,2026-12-05
+6739154126,Advanced,9.99,$9.99,other,2026-12-12
+6739154126,Advanced-Annual,99.99,$99.99,yearly,2026-12-12
 6739386670,Termix Pro,9.99,$9.99,other,2026-11-26
 6739616715,MI PKG 7,10.9,$10.90,other,2026-11-05
 6739616715,MI PKG 10,21.9,$21.90,other,2026-11-05
@@ -1144,9 +1149,9 @@ app_id,item,price,price_text,period,checked_at
 6739734548,Weekly Subscription,9.99,$9.99,weekly,2026-11-18
 6739734548,One-time Purechase $14.99,14.99,$14.99,lifetime,2026-11-18
 6739734548,Weekly Subscription,4.99,$4.99,weekly,2026-11-18
-6739738501,Yearly,39.99,$39.99,yearly,2026-12-04
-6739738501,Monthly,6.99,$6.99,monthly,2026-12-04
-6739738501,Lifetime,99.99,$99.99,lifetime,2026-12-04
+6739738501,Yearly,39.99,$39.99,yearly,2026-12-12
+6739738501,Monthly,6.99,$6.99,monthly,2026-12-12
+6739738501,Lifetime,99.99,$99.99,lifetime,2026-12-12
 6740013449,Get Full Access,9.99,$9.99,other,2026-11-17
 6740013449,Get Full Access,6.99,$6.99,other,2026-11-17
 6740013449,etranslater vip annual,29.99,$29.99,yearly,2026-11-17
@@ -1287,9 +1292,9 @@ app_id,item,price,price_text,period,checked_at
 6745120053,Premium Access,9.99,$9.99,other,2026-12-06
 6745120053,Premium Access,3.99,$3.99,other,2026-12-06
 6745120053,Premium Access,12.99,$12.99,other,2026-12-06
-6745152251,Free Trial,11.99,$11.99,other,2026-12-05
-6745152251,Monthly,12.99,$12.99,monthly,2026-12-05
-6745152251,Yearly,34.99,$34.99,yearly,2026-12-05
+6745152251,Free Trial,11.99,$11.99,other,2026-12-12
+6745152251,Monthly,12.99,$12.99,monthly,2026-12-12
+6745152251,Yearly,34.99,$34.99,yearly,2026-12-12
 6745254229,Some Coins,1.99,$1.99,other,2026-11-21
 6745254229,Heap of Coins,14.99,$14.99,other,2026-11-21
 6745254229,Student Pack,9.99,$9.99,other,2026-11-21
@@ -1329,10 +1334,10 @@ app_id,item,price,price_text,period,checked_at
 6746151928,Heartfelt Deals Pack,0.99,$0.99,other,2026-11-21
 6746174019,Feeding Littles Premium (Annual),59.99,$59.99,yearly,2026-11-24
 6746174019,Feeding Littles Premium (Monthly),9.99,$9.99,monthly,2026-11-24
-6746620779,Weekly Subscription,9.99,$9.99,weekly,2026-12-05
-6746620779,Yearly Subscription,39.99,$39.99,yearly,2026-12-05
-6746620779,Month Subscription,19.99,$19.99,monthly,2026-12-05
-6746620779,Weekly Subscription,7.99,$7.99,weekly,2026-12-05
+6746620779,Weekly Subscription,9.99,$9.99,weekly,2026-12-12
+6746620779,Yearly Subscription,39.99,$39.99,yearly,2026-12-12
+6746620779,Weekly Subscription,7.99,$7.99,weekly,2026-12-12
+6746620779,Month Subscription,19.99,$19.99,monthly,2026-12-12
 6746670168,Full Access,9.99,$9.99,other,2026-11-20
 6746768148,Track N Trail Subscription,49.99,$49.99,other,2026-11-15
 6746768148,Tracking Subscription,39.99,$39.99,other,2026-11-15
@@ -1357,25 +1362,25 @@ app_id,item,price,price_text,period,checked_at
 6747109317,SpeedMeter Weekly Basic,0.99,$0.99,weekly,2026-11-24
 6747109317,SpeedMeter Yearly,49.99,$49.99,yearly,2026-11-24
 6747109317,Speedometer Weekly Plus,8.99,$8.99,weekly,2026-11-24
-6747322602,Standard Monthly,14.49,$14.49,monthly,2026-12-05
-6747322602,Standard Yearly,129,$129.00,yearly,2026-12-05
-6747322602,Standard Monthly - Squad,8.95,$8.95,monthly,2026-12-05
+6747322602,Standard Monthly,14.49,$14.49,monthly,2026-12-12
+6747322602,Standard Yearly,129,$129.00,yearly,2026-12-12
+6747322602,Standard Monthly - Squad,8.95,$8.95,monthly,2026-12-12
 6747734505,Citron Pro Annual,39.99,$39.99,yearly,2026-11-19
 6747734505,Citron Pro Annually,39.99,$39.99,yearly,2026-11-19
 6747734505,Citron Pro One Year,39.99,$39.99,yearly,2026-11-19
 6747734505,Citron Pro Monthly,9.99,$9.99,monthly,2026-11-19
 6747781542,Delish Digital Monthly,4.99,$4.99,monthly,2026-12-08
 6747781542,Delish Digital Annual,34.99,$34.99,yearly,2026-12-08
-6748003406,Recipe Saver - 1 Week,7.99,$7.99,weekly,2026-11-27
-6748003406,Meal Mastery - 1 Year,39.99,$39.99,yearly,2026-11-27
-6748003406,Recipe Keeper - 1 Week,5.99,$5.99,weekly,2026-11-27
-6748003406,Recipe Manager - 1 Year,49.99,$49.99,yearly,2026-11-27
-6748003406,Recipe Saver - 1 Year,49.99,$49.99,yearly,2026-11-27
-6748003406,Recipe Importer — 1 Year,39.99,$39.99,yearly,2026-11-27
-6748003406,Recipe Importer — 1 Month,6.99,$6.99,monthly,2026-11-27
-6748003406,Recipe Organizer: Yearly Access,29.99,$29.99,yearly,2026-11-27
-6748003406,Smart Recipe Keeper - 1 Week,4.99,$4.99,weekly,2026-11-27
-6748003406,Recipe Manager - 1 Month,9.99,$9.99,monthly,2026-11-27
+6748003406,Recipe Saver - 1 Week,7.99,$7.99,weekly,2026-12-12
+6748003406,Meal Mastery - 1 Year,39.99,$39.99,yearly,2026-12-12
+6748003406,Recipe Keeper - 1 Week,5.99,$5.99,weekly,2026-12-12
+6748003406,Recipe Saver - 1 Year,49.99,$49.99,yearly,2026-12-12
+6748003406,Recipe Manager - 1 Year,49.99,$49.99,yearly,2026-12-12
+6748003406,Recipe Organizer: Yearly Access,29.99,$29.99,yearly,2026-12-12
+6748003406,Recipe Importer — 1 Year,39.99,$39.99,yearly,2026-12-12
+6748003406,Meal Mastery - 1 Year,19.99,$19.99,yearly,2026-12-12
+6748003406,Smart Recipe Keeper - 1 Week,4.99,$4.99,weekly,2026-12-12
+6748003406,Recipe Manager - 1 Week,6.99,$6.99,weekly,2026-12-12
 6748126215,Monthly Subscription,9.99,$9.99,monthly,2026-12-08
 6748126215,Yearly Subscription,79.99,$79.99,yearly,2026-12-08
 6748342498,3150 coins,0.99,$0.99,other,2026-12-08
@@ -1513,14 +1518,14 @@ app_id,item,price,price_text,period,checked_at
 6752933257,Aurora Weekly,4.99,$4.99,weekly,2026-11-13
 6752933257,Aurora Forecast Yearly,49.99,$49.99,yearly,2026-11-13
 6752933257,Northern Lights Tracker,19.99,$19.99,other,2026-11-13
-6752951225,Premium Weekly,1.99,$1.99,weekly,2026-12-05
-6752951225,Premium Monthly,3.99,$3.99,monthly,2026-12-05
-6752951225,Premium Yearly,19.99,$19.99,yearly,2026-12-05
-6752951225,500 Diamonds,4.99,$4.99,other,2026-12-05
-6752951225,Custom Avatar,0.99,$0.99,other,2026-12-05
-6752951225,100 Diamonds,0.99,$0.99,other,2026-12-05
-6752951225,1000 Diamonds,9.99,$9.99,other,2026-12-05
-6752951225,2500 Diamonds,19.99,$19.99,other,2026-12-05
+6752951225,Premium Weekly,1.99,$1.99,weekly,2026-12-12
+6752951225,Premium Monthly,3.99,$3.99,monthly,2026-12-12
+6752951225,Premium Yearly,19.99,$19.99,yearly,2026-12-12
+6752951225,Custom Avatar,0.99,$0.99,other,2026-12-12
+6752951225,500 Diamonds,4.99,$4.99,other,2026-12-12
+6752951225,100 Diamonds,0.99,$0.99,other,2026-12-12
+6752951225,1000 Diamonds,9.99,$9.99,other,2026-12-12
+6752951225,2500 Diamonds,19.99,$19.99,other,2026-12-12
 6753110925,Special Offer (1.99),1.99,$1.99,other,2026-12-08
 6753110925,Special Offer (2.99),2.99,$2.99,other,2026-12-08
 6753110925,Special Offer (4.99),4.99,$4.99,other,2026-12-08
@@ -1568,6 +1573,16 @@ app_id,item,price,price_text,period,checked_at
 6753987304,PythonIDE Pro Yearly,12.99,$12.99,yearly,2026-11-06
 6753987304,200次调用包,2.99,$2.99,other,2026-11-06
 6753987304,500 AI Calls Pack,7.99,$7.99,other,2026-11-06
+6754022871,Yumtopia Starter Pack 2,1.99,$1.99,other,2026-12-12
+6754022871,Merge Intermediate Pack 1,9.99,$9.99,other,2026-12-12
+6754022871,Merge Starter Pack 4,3.99,$3.99,other,2026-12-12
+6754022871,Merge Starter Pack 2,4.99,$4.99,other,2026-12-12
+6754022871,Merge Starter Pack 7,7.99,$7.99,other,2026-12-12
+6754022871,Yumtopia Battle Pass SVIP,7.99,$7.99,other,2026-12-12
+6754022871,Merge Intermediate Pack 7,19.99,$19.99,other,2026-12-12
+6754022871,Merge Starter Pack 6,5.99,$5.99,other,2026-12-12
+6754022871,Merge Starter Pack 3,2.99,$2.99,other,2026-12-12
+6754022871,Yumtopia Battle Pass VIP,4.99,$4.99,other,2026-12-12
 6754067458,Transcription All Summary Templates,29.99,$29.99,other,2026-11-07
 6754067458,Ultimat billed annually,239.99,$239.99,yearly,2026-11-07
 6754067458,Pro (billed annually),99.99,$99.99,yearly,2026-11-07
@@ -1576,16 +1591,16 @@ app_id,item,price,price_text,period,checked_at
 6754067458,120 minutes Transcription,2.9,$2.90,other,2026-11-07
 6754067458,600 minutes Transcription,9.9,$9.90,other,2026-11-07
 6754067458,6000 minutes Transcription,88.9,$88.90,other,2026-11-07
-6754201652,2000s Sound Pack,1.99,$1.99,other,2026-12-05
-6754201652,2010 Deep Cuts,1.99,$1.99,other,2026-12-05
-6754201652,Movie Musicals,1.99,$1.99,other,2026-12-05
-6754201652,2020s Sound Pack,1.99,$1.99,other,2026-12-05
-6754201652,Trackly Pro 1 Week,2.99,$2.99,weekly,2026-12-05
-6754201652,TikTok Era Classics,1.99,$1.99,other,2026-12-05
-6754201652,80s Anthems,1.99,$1.99,other,2026-12-05
-6754201652,Trackly Pro 1 Month,4.99,$4.99,monthly,2026-12-05
-6754201652,70s Hidden Gems,1.99,$1.99,other,2026-12-05
-6754201652,Pop Punk Sound Pack,1.99,$1.99,other,2026-12-05
+6754201652,2000s Sound Pack,1.99,$1.99,other,2026-12-12
+6754201652,2010 Deep Cuts,1.99,$1.99,other,2026-12-12
+6754201652,Christmas Classics,0.99,$0.99,other,2026-12-12
+6754201652,Trackly Pro 1 Week,2.99,$2.99,weekly,2026-12-12
+6754201652,2020s Sound Pack,1.99,$1.99,other,2026-12-12
+6754201652,80s Anthems,1.99,$1.99,other,2026-12-12
+6754201652,Movie Musicals,1.99,$1.99,other,2026-12-12
+6754201652,TikTok Era Classics,1.99,$1.99,other,2026-12-12
+6754201652,Trackly Pro 1 Month,4.99,$4.99,monthly,2026-12-12
+6754201652,70s Hidden Gems,1.99,$1.99,other,2026-12-12
 6754365181,"1,000 Coins",9.99,$9.99,other,2026-12-10
 6754365181,600 Coins,5.99,$5.99,other,2026-12-10
 6754365181,2000 Coins,19.99,$19.99,other,2026-12-10
@@ -1598,12 +1613,12 @@ app_id,item,price,price_text,period,checked_at
 6754365181,4000 Coins,39.99,$39.99,other,2026-12-10
 6754413004,Premium,49.99,$49.99,other,2026-12-08
 6754413004,Monthly,7.99,$7.99,monthly,2026-12-08
-6754511325,Tapzz Weekly Subscription,5.99,$5.99,weekly,2026-12-04
-6754511325,Tapzz Monthly Subscription,9.99,$9.99,monthly,2026-12-04
-6754511325,Tapzz Yearly Subscription,34.99,$34.99,yearly,2026-12-04
-6754511325,1 Week pass,9.99,$9.99,weekly,2026-12-04
-6754511325,1 Year pass,29.99,$29.99,yearly,2026-12-04
-6754511325,1 Month pass,14.99,$14.99,monthly,2026-12-04
+6754511325,Tapzz Weekly Subscription,5.99,$5.99,weekly,2026-12-12
+6754511325,Tapzz Monthly Subscription,9.99,$9.99,monthly,2026-12-12
+6754511325,Tapzz Yearly Subscription,34.99,$34.99,yearly,2026-12-12
+6754511325,1 Week pass,9.99,$9.99,weekly,2026-12-12
+6754511325,1 Year pass,29.99,$29.99,yearly,2026-12-12
+6754511325,1 Month pass,14.99,$14.99,monthly,2026-12-12
 6754548876,Weatherly Premium 1 week,6.99,$6.99,weekly,2026-12-10
 6754548876,Weatherly Premium 1 week,9.99,$9.99,weekly,2026-12-10
 6754548876,Weatherly Premium 1 Year,19.99,$19.99,yearly,2026-12-10
@@ -1715,19 +1730,19 @@ app_id,item,price,price_text,period,checked_at
 6756415022,Yearly VIP,199.99,$199.99,yearly,2026-11-12
 6756415022,Monthly VIP,29.99,$29.99,monthly,2026-11-12
 6756415022,Weekly Coins Pack,6.99,$6.99,weekly,2026-11-12
-6756426522,1 week access,12.99,$12.99,weekly,2026-12-05
-6756426522,3 months access,39.99,$39.99,other,2026-12-05
-6756426522,1 year access,69.99,$69.99,yearly,2026-12-05
-6756426522,1 month access,29.99,$29.99,monthly,2026-12-05
-6756426522,Monthly access,24.99,$24.99,monthly,2026-12-05
-6756440767,Membership,29.99,$29.99,other,2026-12-01
-6756440767,Membership,34.99,$34.99,other,2026-12-01
-6756440767,Annual Membership,19.99,$19.99,yearly,2026-12-01
-6756440767,Free Lifetime Access,29.99,$29.99,lifetime,2026-12-01
-6756440767,Yearly,39.99,$39.99,yearly,2026-12-01
-6756440767,Weekly,7.99,$7.99,weekly,2026-12-01
-6756440767,Membership,49.99,$49.99,other,2026-12-01
-6756440767,Membership,44.99,$44.99,other,2026-12-01
+6756426522,1 week access,12.99,$12.99,weekly,2026-12-12
+6756426522,3 months access,39.99,$39.99,other,2026-12-12
+6756426522,1 year access,69.99,$69.99,yearly,2026-12-12
+6756426522,1 month access,29.99,$29.99,monthly,2026-12-12
+6756426522,Monthly access,24.99,$24.99,monthly,2026-12-12
+6756440767,Membership,29.99,$29.99,other,2026-12-12
+6756440767,Membership,34.99,$34.99,other,2026-12-12
+6756440767,Free Lifetime Access,29.99,$29.99,lifetime,2026-12-12
+6756440767,Annual Membership,19.99,$19.99,yearly,2026-12-12
+6756440767,Yearly,39.99,$39.99,yearly,2026-12-12
+6756440767,Weekly,7.99,$7.99,weekly,2026-12-12
+6756440767,Membership,49.99,$49.99,other,2026-12-12
+6756440767,Membership,44.99,$44.99,other,2026-12-12
 6756460808,3000 Coins Pack,19.99,$19.99,other,2026-12-08
 6756460808,1000 Coins,9.99,$9.99,other,2026-12-08
 6756460808,1500 Coins Pack,9.99,$9.99,other,2026-12-08
@@ -1769,11 +1784,13 @@ app_id,item,price,price_text,period,checked_at
 6757261926,Mega amazing offer 42,4.99,$4.99,other,2026-12-08
 6757261926,Mega amazing offer 1011,5.99,$5.99,other,2026-12-08
 6757261926,Mega amazing offer 1017,7.99,$7.99,other,2026-12-08
-6757691579,Unlock all Access,12.99,$12.99,other,2026-12-02
-6757691579,Unlock all Access,9.99,$9.99,other,2026-12-02
-6757691579,Unlock all Access,6.99,$6.99,other,2026-12-02
-6757691579,Unlock all Access,49.99,$49.99,other,2026-12-02
-6757691579,Unlock all Access,29.99,$29.99,other,2026-12-02
+6757691579,Unlock all Access,12.99,$12.99,other,2026-12-12
+6757691579,Unlock all Access,9.99,$9.99,other,2026-12-12
+6757691579,Unlock all Access,6.99,$6.99,other,2026-12-12
+6757691579,Unlock all Access,49.99,$49.99,other,2026-12-12
+6757691579,Unlock all Access,69.99,$69.99,other,2026-12-12
+6757691579,Unlock all Access,14.99,$14.99,other,2026-12-12
+6757691579,Unlock all Access,29.99,$29.99,other,2026-12-12
 6757695187,Limited Premium Login Pack,2.99,$2.99,other,2026-12-10
 6757695187,Starx8450,59.99,$59.99,other,2026-12-10
 6757695187,Event Premium Mission Pass,2.49,$2.49,other,2026-12-10
@@ -1879,15 +1896,15 @@ app_id,item,price,price_text,period,checked_at
 6759251875,"Pro Lifetime, monthly upgrade",36.99,$36.99,lifetime,2026-11-27
 6759251875,"Pro Lifetime, yearly upgrade",19.99,$19.99,lifetime,2026-11-27
 6759251875,VeriSky Pro Lifetime,39.99,$39.99,lifetime,2026-11-27
-6759298323,Sacred Premium Weekly,4.99,$4.99,weekly,2026-12-02
-6759298323,Sacred Premium Annual,34.99,$34.99,yearly,2026-12-02
-6759298323,Sacred Premium Annual,39.99,$39.99,yearly,2026-12-02
-6759298323,Sacred Premium — Annual,17.99,$17.99,yearly,2026-12-02
-6759298323,Sacred Premium Annual,24.99,$24.99,yearly,2026-12-02
-6759298323,Sacred Premium — Monthly,12.99,$12.99,monthly,2026-12-02
-6759298323,Sacred Premium Weekly,6.99,$6.99,weekly,2026-12-02
-6759298323,Sacred Premium — Monthly,14.99,$14.99,monthly,2026-12-02
-6759298323,Sacred Premium Annual,19.99,$19.99,yearly,2026-12-02
+6759298323,Sacred Premium Annual,39.99,$39.99,yearly,2026-12-12
+6759298323,Sacred Premium Weekly,4.99,$4.99,weekly,2026-12-12
+6759298323,Sacred Premium Annual,34.99,$34.99,yearly,2026-12-12
+6759298323,Sacred Premium Annual,24.99,$24.99,yearly,2026-12-12
+6759298323,Sacred Premium — Annual,17.99,$17.99,yearly,2026-12-12
+6759298323,Sacred Premium — Monthly,12.99,$12.99,monthly,2026-12-12
+6759298323,Sacred Premium Weekly,6.99,$6.99,weekly,2026-12-12
+6759298323,Sacred Premium — Monthly,14.99,$14.99,monthly,2026-12-12
+6759298323,Sacred Premium Annual,19.99,$19.99,yearly,2026-12-12
 6759341434,Premium,19.99,$19.99,other,2026-11-19
 6759341434,Premium,129.99,$129.99,other,2026-11-19
 6759341434,Premium,12.99,$12.99,other,2026-11-19
@@ -1912,8 +1929,8 @@ app_id,item,price,price_text,period,checked_at
 6759494054,Serious Collector,5.99,$5.99,other,2026-11-14
 6759494054,Vendor Basic,24.99,$24.99,other,2026-11-14
 6759494054,Vendor Basic,199.99,$199.99,other,2026-11-14
-6759533634,Soundle Pro Weekly,4.99,$4.99,weekly,2026-12-05
-6759533634,Soundle Pro Annual,19.99,$19.99,yearly,2026-12-05
+6759533634,Soundle Pro Weekly,4.99,$4.99,weekly,2026-12-12
+6759533634,Soundle Pro Annual,19.99,$19.99,yearly,2026-12-12
 6759628645,FlightDeck Pro,69.99,$69.99,other,2026-12-08
 6759628645,FlightDeck Pro,12.99,$12.99,other,2026-12-08
 6759628645,FlightDeck Pro,49.99,$49.99,other,2026-12-08
@@ -1940,10 +1957,10 @@ app_id,item,price,price_text,period,checked_at
 6760426161,Plus Yearly,119.99,$119.99,yearly,2026-12-06
 6760459330,Weekly,6.99,$6.99,weekly,2026-11-29
 6760459330,Annual,29.99,$29.99,yearly,2026-11-29
-6760676817,Holy Bible Weekly Pro,4.99,$4.99,weekly,2026-12-02
-6760676817,Holy Bible Yearly - Trial,29.99,$29.99,yearly,2026-12-02
-6760676817,Holy Bible Yearly,29.99,$29.99,yearly,2026-12-02
-6760676817,Holy Bible Monthly Pro,9.99,$9.99,monthly,2026-12-02
+6760676817,Holy Bible Weekly Pro,4.99,$4.99,weekly,2026-12-12
+6760676817,Holy Bible Yearly,29.99,$29.99,yearly,2026-12-12
+6760676817,Holy Bible Yearly - Trial,29.99,$29.99,yearly,2026-12-12
+6760676817,Holy Bible Monthly Pro,9.99,$9.99,monthly,2026-12-12
 6760681118,Claude Drops Pro Monthly,1.99,$1.99,monthly,2026-12-04
 6760681118,Claude Drops Pro Annual,12.99,$12.99,yearly,2026-12-04
 6760681118,Claude Drops Pro,4.99,$4.99,other,2026-12-04
@@ -2180,9 +2197,9 @@ app_id,item,price,price_text,period,checked_at
 6779701143,Daily Bite Pro Annual,59.99,$59.99,yearly,2026-12-08
 6781347945,SeatMap Pro (Yearly),99.99,$99.99,yearly,2026-12-05
 6781347945,SeatMap Pro (Monthly),19.99,$19.99,monthly,2026-12-05
-6781655348,Weekly subscription,11.99,$11.99,weekly,2026-12-05
-6781655348,Weekly Subscription,9.99,$9.99,weekly,2026-12-05
-6781655348,Weather Live Radar - NOAA,69.99,$69.99,other,2026-12-05
+6781655348,Weekly subscription,11.99,$11.99,weekly,2026-12-12
+6781655348,Weekly Subscription,9.99,$9.99,weekly,2026-12-12
+6781655348,Weather Live Radar - NOAA,69.99,$69.99,other,2026-12-12
 6783742855,NeatEat Premium Yearly,39.99,$39.99,yearly,2026-12-08
 6783742855,NeatEat Premium Monthly,12.99,$12.99,monthly,2026-12-08
 6783742855,NeatEat Premium Yearly,29.99,$29.99,yearly,2026-12-08
@@ -2240,12 +2257,22 @@ app_id,item,price,price_text,period,checked_at
 6791473170,Meal Premium Yearly,29.99,$29.99,yearly,2026-12-02
 6791473170,Meal Premium Annual,39.99,$39.99,yearly,2026-12-02
 6791473170,Meal Premium Monthly,9.99,$9.99,monthly,2026-12-02
-6792154160,Unlimited Yearly,29.99,$29.99,yearly,2026-12-05
-6792154160,Unlimited Yearly,19.99,$19.99,yearly,2026-12-05
-6792154160,Unlimited,19.99,$19.99,other,2026-12-05
-6792154160,Unlimited,12.99,$12.99,other,2026-12-05
-6792154160,Unlimited Yearly,69.99,$69.99,yearly,2026-12-05
-6792154160,Unlimited Yearly,44.99,$44.99,yearly,2026-12-05
+6792154160,Unlimited Yearly,19.99,$19.99,yearly,2026-12-12
+6792154160,Unlimited Yearly,29.99,$29.99,yearly,2026-12-12
+6792154160,Unlimited,19.99,$19.99,other,2026-12-12
+6792154160,Unlimited,12.99,$12.99,other,2026-12-12
+6792154160,Unlimited Yearly,69.99,$69.99,yearly,2026-12-12
+6792154160,Unlimited Yearly,44.99,$44.99,yearly,2026-12-12
+6792559460,MealPot Pro Weekly,2.99,$2.99,weekly,2026-12-12
+6792559460,MealPot Pro Weekly,0.99,$0.99,weekly,2026-12-12
+6792559460,MealPot Pro Annual,19.99,$19.99,yearly,2026-12-12
+6792559460,MealPot Pro,4.99,$4.99,other,2026-12-12
+6792559460,MealPot Pro,19.99,$19.99,other,2026-12-12
+6792559460,MealPot Pro Weekly,1.99,$1.99,weekly,2026-12-12
+6792559460,MealPot Pro Yearly,29.99,$29.99,yearly,2026-12-12
+6792559460,MealPot Pro Weekly,6.99,$6.99,weekly,2026-12-12
+6792559460,MealPot Pro Monthly,5.99,$5.99,monthly,2026-12-12
+6792559460,MealPot Pro,12.99,$12.99,other,2026-12-12
 6793136442,No Ads,9.99,$9.99,other,2026-12-03
 6793136442,Welcome Pack,2.99,$2.99,other,2026-12-03
 6793136442,Pile of Gems,1.99,$1.99,other,2026-12-03
@@ -2256,18 +2283,18 @@ app_id,item,price,price_text,period,checked_at
 6793136442,Gear Pack Offer 01-1,0.99,$0.99,other,2026-12-03
 6793136442,Sport Pass,2.99,$2.99,other,2026-12-03
 6793136442,Pile of Tour Gems,1.99,$1.99,other,2026-12-03
-6793438980,Access to all features,39.99,$39.99,other,2026-11-25
-6793438980,Access to all features,14.99,$14.99,other,2026-11-25
+6793438980,Access to all features,39.99,$39.99,other,2026-12-12
+6793438980,Access to all features,14.99,$14.99,other,2026-12-12
 6793443320,Raylie Elite Annual,59.99,$59.99,yearly,2026-11-19
 6793443320,Raylie Elite Weekly,5.99,$5.99,weekly,2026-11-19
 6793443320,Lifetime Raylie Elite,300,$300.00,lifetime,2026-11-19
 6794131613,Pro Yearly,39.99,$39.99,yearly,2026-11-07
 6794131613,Pro Yearly,19.99,$19.99,yearly,2026-11-07
 6794131613,Pro Weekly,5.99,$5.99,weekly,2026-11-07
-6794259330,Vessel Weekly Premium,14.99,$14.99,weekly,2026-12-02
-6794259330,Vessel Yearly Premium,69.99,$69.99,yearly,2026-12-02
-6794259330,Vessel Premium,9.99,$9.99,other,2026-12-02
-6794259330,Vessel Yearly Premium,59.99,$59.99,yearly,2026-12-02
+6794259330,Vessel Weekly Premium,14.99,$14.99,weekly,2026-12-12
+6794259330,Vessel Premium,9.99,$9.99,other,2026-12-12
+6794259330,Vessel Yearly Premium,69.99,$69.99,yearly,2026-12-12
+6794259330,Vessel Yearly Premium,59.99,$59.99,yearly,2026-12-12
 6794501026,Pro,25.99,$25.99,other,2026-12-06
 6794501026,Pro+,77.99,$77.99,other,2026-12-06
 6794501026,Grok Bot $5 Usage Credits,6.49,$6.49,other,2026-12-06
@@ -2278,15 +2305,14 @@ app_id,item,price,price_text,period,checked_at
 6795233186,DraftParty Premium Weekly,2.99,$2.99,weekly,2026-12-08
 6795233186,DraftParty Premium Annually,29.99,$29.99,yearly,2026-12-08
 6795233186,DraftParty Premium Monthly,8.99,$8.99,monthly,2026-12-08
-6795921981,Bible Pro,9.99,$9.99,other,2026-12-02
-6795921981,Bible Pro,6.99,$6.99,other,2026-12-02
-6795921981,Bible Shorts Pro Week,9.99,$9.99,weekly,2026-12-02
-6795921981,Bible Pro,14.99,$14.99,other,2026-12-02
-6795921981,Bible Shorts Pro Week,14.99,$14.99,weekly,2026-12-02
-6795921981,Bible Pro,5.99,$5.99,other,2026-12-02
-6795921981,Bible Pro,39.99,$39.99,other,2026-12-02
-6795921981,Bible Shorts Pro Year,79.99,$79.99,yearly,2026-12-02
-6795921981,Bible Pro,34.99,$34.99,other,2026-12-02
+6795921981,Bible Pro,9.99,$9.99,other,2026-12-12
+6795921981,Bible Pro,6.99,$6.99,other,2026-12-12
+6795921981,Bible Shorts Pro Week,9.99,$9.99,weekly,2026-12-12
+6795921981,Bible Pro,14.99,$14.99,other,2026-12-12
+6795921981,Bible Shorts Pro Week,14.99,$14.99,weekly,2026-12-12
+6795921981,Bible Pro,5.99,$5.99,other,2026-12-12
+6795921981,Bible Pro,39.99,$39.99,other,2026-12-12
+6795921981,Bible Pro,34.99,$34.99,other,2026-12-12
 6796768752,Large Skill Point Pack,9.99,$9.99,other,2026-12-03
 6796768752,Music Star Pro,14.99,$14.99,other,2026-12-03
 6796768752,Medium Skill Point Pack,4.99,$4.99,other,2026-12-03
@@ -2298,6 +2324,14 @@ app_id,item,price,price_text,period,checked_at
 6797242077,All Access,7.99,$7.99,other,2026-12-06
 6798603074,Arc Translate Pro,9.99,$9.99,other,2026-11-17
 6798603074,Arc Translate Pro,6.99,$6.99,other,2026-11-17
+6799206176,Scrolls Full Access,29.99,$29.99,other,2026-12-12
+6799206176,Scrolls Full Access,19.99,$19.99,other,2026-12-12
+6799206176,Scrolls Full Access,24.99,$24.99,other,2026-12-12
+6799206176,Scrolls Full Access Monthly,9.99,$9.99,monthly,2026-12-12
+6799206176,Scrolls Full Access Weekly,4.99,$4.99,weekly,2026-12-12
+6799206176,Scrolls Full Access Weekly,9.99,$9.99,weekly,2026-12-12
+6799206176,Scrolls Full Access Weekly,7.99,$7.99,weekly,2026-12-12
+6799206176,Scrolls Full Access,39.99,$39.99,other,2026-12-12
 6799906854,Ad-Free Forever,9.99,$9.99,lifetime,2026-11-21
 6799906854,Starter Bundle,1.99,$1.99,other,2026-11-21
 6799906854,30 Days Ad-Free,4.99,$4.99,other,2026-11-21
@@ -2317,6 +2351,14 @@ app_id,item,price,price_text,period,checked_at
 6800858599,Bunlo Pro Annual (Offer),29.99,$29.99,yearly,2026-12-08
 6800858599,Bunlo Pro Annual (Special),29.99,$29.99,yearly,2026-12-08
 6800858599,Meal Planner Pro Weekly,6.99,$6.99,weekly,2026-12-08
+6801329083,RouteAll Pro,29.99,$29.99,other,2026-12-12
+6801329083,3 Trips,19.99,$19.99,other,2026-12-12
+6801329083,RouteAll Pro (Annual),299.99,$299.99,yearly,2026-12-12
+6801329083,Pilot Pro,24.99,$24.99,other,2026-12-12
+6801329083,Fleet - up to 5 seats,149,$149.00,other,2026-12-12
+6801329083,Pilot Pro (Annual),249.99,$249.99,yearly,2026-12-12
+6801329083,Fleet - up to 50 seats,799,$799.00,other,2026-12-12
+6801329083,Fleet - up to 20 seats,399,$399.00,other,2026-12-12
 6801582860,Vego PRO S,34.99,$34.99,other,2026-11-10
 6801582860,Yearly,19.99,$19.99,yearly,2026-11-10
 6801582860,Weekly,7.99,$7.99,weekly,2026-11-10
@@ -2365,11 +2407,11 @@ app_id,item,price,price_text,period,checked_at
 6805021521,Diamond Bundle 1,0.99,$0.99,other,2026-12-03
 6805021521,Supply Pack 6,2.99,$2.99,other,2026-12-03
 6805021521,Supply Pack 20,19.99,$19.99,other,2026-12-03
-6805897875,Pro Yearly,39.99,$39.99,yearly,2026-12-05
-6805897875,Pro Weekly,5.99,$5.99,weekly,2026-12-05
-6805897875,Pro Yearly,19.99,$19.99,yearly,2026-12-05
-6805897875,Pro Yearly,29.99,$29.99,yearly,2026-12-05
-6805897875,Pro Yearly,24.99,$24.99,yearly,2026-12-05
+6805897875,Pro Weekly,5.99,$5.99,weekly,2026-12-12
+6805897875,Pro Yearly,19.99,$19.99,yearly,2026-12-12
+6805897875,Pro Yearly,39.99,$39.99,yearly,2026-12-12
+6805897875,Pro Yearly,24.99,$24.99,yearly,2026-12-12
+6805897875,Pro Yearly,29.99,$29.99,yearly,2026-12-12
 6806824902,Edsger Pro,9.99,$9.99,other,2026-11-06
 6806824902,Edsger Pro Plus,24.99,$24.99,other,2026-11-06
 6807456482,Weekly Premium,12.99,$12.99,weekly,2026-12-08
@@ -2388,10 +2430,10 @@ app_id,item,price,price_text,period,checked_at
 6807729703,ruli_coins_3600,99.99,$99.99,other,2026-11-25
 6807859090,Bravo Weather Nerd,29,$29.00,other,2026-12-10
 6807859090,BravoWeather Pro,2.99,$2.99,other,2026-12-10
-6808657554,Premium yearly,29.99,$29.99,yearly,2026-12-05
-6808657554,Premium monthly,6.99,$6.99,monthly,2026-12-05
-6808657554,Premium,49.99,$49.99,other,2026-12-05
-6808657554,Premium yearly (gift),19.99,$19.99,yearly,2026-12-05
+6808657554,Premium yearly,29.99,$29.99,yearly,2026-12-12
+6808657554,Premium monthly,6.99,$6.99,monthly,2026-12-12
+6808657554,Premium,49.99,$49.99,other,2026-12-12
+6808657554,Premium yearly (gift),19.99,$19.99,yearly,2026-12-12
 6809173786,FlyBud Pro Weekly,5.99,$5.99,weekly,2026-12-10
 6809173786,FlyBud Pro - Annual,59.99,$59.99,yearly,2026-12-10
 6809173786,Flybud - Lifetime,299.99,$299.99,lifetime,2026-12-10
@@ -2442,6 +2484,9 @@ app_id,item,price,price_text,period,checked_at
 6819421127,FlyNest Premium,69.99,$69.99,other,2026-12-11
 6819421127,Yearly,69.99,$69.99,yearly,2026-12-11
 6819421127,Yearly,39.99,$39.99,yearly,2026-12-11
+6821114339,Dreadcast Pro Lifetime,99.99,$99.99,lifetime,2026-12-12
+6821114339,Dreadcast Pro - Monthly,3.99,$3.99,monthly,2026-12-12
+6821114339,Dreadcast Pro - Yearly,29.99,$29.99,yearly,2026-12-12
 6821392318,PlayerMap Yearly,39.99,$39.99,yearly,2026-12-10
 6821392318,PlayerMap Weekly,4.99,$4.99,weekly,2026-12-10
 6821392318,PlayerMap Lifetime,49.99,$49.99,lifetime,2026-12-10
@@ -2458,9 +2503,9 @@ app_id,item,price,price_text,period,checked_at
 6822730153,GeoShare Premium Weekly,8.99,$8.99,weekly,2026-12-06
 6822730153,GeoShare Premium Yearly,99.99,$99.99,yearly,2026-12-06
 6824124102,Full Game,3.99,$3.99,other,2026-11-21
-6824291797,Lifetime Access,29.99,$29.99,lifetime,2026-11-26
-6824291797,1 Week Access,4.99,$4.99,weekly,2026-11-26
-6824291797,1 Year Access,29.99,$29.99,yearly,2026-11-26
+6824291797,1 Week Access,4.99,$4.99,weekly,2026-12-12
+6824291797,Lifetime Access,29.99,$29.99,lifetime,2026-12-12
+6824291797,1 Year Access,29.99,$29.99,yearly,2026-12-12
 6824464908,Hushee Sparks,2.99,$2.99,other,2026-12-11
 6824464908,Hushee Sparks,9.99,$9.99,other,2026-12-11
 6824464908,Hushee Sparks,19.99,$19.99,other,2026-12-11
@@ -2480,6 +2525,13 @@ app_id,item,price,price_text,period,checked_at
 6827649633,Powday Pro Yearly,29.99,$29.99,yearly,2026-12-10
 6827649633,Powday Pro Monthly,9,$9.00,monthly,2026-12-10
 6827649633,Powday Pro Monthly,12.99,$12.99,monthly,2026-12-10
+6828380364,Pro Yearly,29.99,$29.99,yearly,2026-12-12
+6828380364,Pro Monthly,9.99,$9.99,monthly,2026-12-12
+6828380364,Pro Yearly,26.99,$26.99,yearly,2026-12-12
+6828380364,Pro Yearly,19.99,$19.99,yearly,2026-12-12
+6828380364,Pro Monthly,6.99,$6.99,monthly,2026-12-12
+6828380364,Pro Yearly,39.99,$39.99,yearly,2026-12-12
+6828380364,Pro Yearly,49.99,$49.99,yearly,2026-12-12
 6829435739,Pro Lifetime,14.99,$14.99,lifetime,2026-11-22
 6829435739,Pro Weekly,4.99,$4.99,weekly,2026-11-22
 6829970428,Starter Pack,2.99,$2.99,other,2026-12-03
@@ -2492,6 +2544,14 @@ app_id,item,price,price_text,period,checked_at
 6829970428,Value Pack,4.99,$4.99,other,2026-12-03
 6829970428,Silver League Pack,4.99,$4.99,other,2026-12-03
 6829970428,250 Gems,4.99,$4.99,other,2026-12-03
+6830205266,Premium anual,14.99,$14.99,other,2026-12-12
+6830205266,Premium · pago único,5.99,$5.99,other,2026-12-12
+6830205266,Premium · pago único,24.99,$24.99,other,2026-12-12
+6830205266,550 estrellas,3.99,$3.99,other,2026-12-12
+6830205266,1600 estrellas,8.99,$8.99,other,2026-12-12
+6830205266,100 estrellas,0.99,$0.99,other,2026-12-12
+6830205266,Premium semanal,1.99,$1.99,other,2026-12-12
+6830205266,Premium mensual,3.99,$3.99,other,2026-12-12
 6831714607,Songless Plus Weekly,7.99,$7.99,weekly,2026-11-27
 6831714607,Songless Plus Yearly,29.99,$29.99,yearly,2026-11-27
 6838046513,Tablux Pro,79.99,$79.99,other,2026-12-02
@@ -2539,9 +2599,9 @@ app_id,item,price,price_text,period,checked_at
 795495986,KptnCook Premium,39.99,$39.99,other,2026-11-22
 795495986,KptnCook Meal Planner,59.99,$59.99,other,2026-11-22
 795495986,KptnCook Premium,3.99,$3.99,other,2026-11-22
-863196620,Sanford Guide,39.99,$39.99,other,2026-11-24
-863196620,U.S. Vaccine Guidelines,4.99,$4.99,other,2026-11-24
-863196620,Sanford Guide All Access,79.99,$79.99,other,2026-11-24
+863196620,Sanford Guide,39.99,$39.99,other,2026-12-12
+863196620,U.S. Vaccine Guidelines,4.99,$4.99,other,2026-12-12
+863196620,Sanford Guide All Access,79.99,$79.99,other,2026-12-12
 877303791,Contraction Timer Plus,2.99,$2.99,other,2026-12-10
 877303791,Contraction Timer Full Version,2.99,$2.99,other,2026-12-10
 877303791,Contraction Timer Plus,5.99,$5.99,other,2026-12-10
@@ -2574,13 +2634,13 @@ app_id,item,price,price_text,period,checked_at
 899058990,AutoImmune Wellness Recipes,0.99,$0.99,other,2026-12-10
 899058990,Whole30 Annual Subscription,99.99,$99.99,yearly,2026-12-10
 899058990,Well Fed Recipes,0.99,$0.99,other,2026-12-10
-931396143,Gospel Partner Unlimited,39.99,$39.99,other,2026-12-02
-931396143,1 Credit,6.99,$6.99,other,2026-12-02
-931396143,Gospel Partner Basic,19.99,$19.99,other,2026-12-02
-931396143,3 Credits,19.99,$19.99,other,2026-12-02
-931396143,10 Credits,54.99,$54.99,other,2026-12-02
-931396143,Gospel Partner Essential,29.99,$29.99,other,2026-12-02
-931396143,5 Credits,30.99,$30.99,other,2026-12-02
+931396143,Gospel Partner Unlimited,39.99,$39.99,other,2026-12-12
+931396143,1 Credit,6.99,$6.99,other,2026-12-12
+931396143,Gospel Partner Basic,19.99,$19.99,other,2026-12-12
+931396143,3 Credits,19.99,$19.99,other,2026-12-12
+931396143,10 Credits,54.99,$54.99,other,2026-12-12
+931396143,Gospel Partner Essential,29.99,$29.99,other,2026-12-12
+931396143,5 Credits,30.99,$30.99,other,2026-12-12
 947258826,Luna420,5.49,$5.49,other,2026-11-26
 947258826,Luna142,2.09,$2.09,other,2026-11-26
 947258826,Luna4242,47.99,$47.99,other,2026-11-26
