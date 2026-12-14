@@ -1,7 +1,11 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-1437488741,파킹프렌즈,MDS Mobility Inc.,Navigation,top-free,6010,22,2026-12-12,2026-12-13,,
-582844203,Flight Unlimited Las Vegas - Flight Simulator,Flight Systems LLC,Games,top-paid,7013,61,2026-12-12,2026-12-13,,
-1065289089,Flight Unlimited X,Flight Systems LLC,Games,top-paid,7013,81,2026-12-12,2026-12-13,,
+6839638075,Pajoo,Oma tervis OU,Lifestyle,top-grossing,6012,40,2026-12-13,2026-12-14,,
+1233326914,ParKing P - 내 차는 어딨어? 내 차 찾기,Tal Porat,Navigation,top-paid,6010,74,2026-12-13,2026-12-14,,
+921276355,CycloGuess,Reinholds Berzins,Games,top-paid,7018,81,2026-12-13,2026-12-14,,
+6596824313,키워,키워,Shopping,top-free,6024,84,2026-12-13,2026-12-14,,
+1435731551,미세멍 - 실시간 미세먼지 날씨 비숑,Fine Pocket,Weather,top-free,6001,99,2026-12-12,2026-12-14,,
+582844203,Flight Unlimited Las Vegas - Flight Simulator,Flight Systems LLC,Games,top-paid,7013,61,2026-12-12,2026-12-13,2026-12-14,
+1065289089,Flight Unlimited X,Flight Systems LLC,Games,top-paid,7013,81,2026-12-12,2026-12-13,2026-12-14,
 6803819743,Emoji Battery Charging,Hypernova Limited,Graphics & Design,top-free,6027,5,2026-12-11,2026-12-12,2026-12-13,
 6759098797,애니모,PAWPRINT INTERACTIVE ENTERTAINMENT PTE. LTD,Games,top-grossing,7002,11,2026-12-11,2026-12-12,2026-12-13,
 6839501321,Glidea,OU Triigi Hooldekodu,Sports,top-grossing,6004,20,2026-12-11,2026-12-12,2026-12-13,
@@ -14,7 +18,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6794566504,문장사이 - 세계 문학 고전 소설 단어 유추하기,young min jeon,Games,top-free,7019,60,2026-12-10,2026-12-12,2026-12-13,
 6840277290,DraftRelay,Kate Watt,Productivity,top-free,6007,60,2026-12-11,2026-12-12,2026-12-13,
 6475600785,Toca Life Aesthetic Mod Boca,Naji Drissi El Bouzaidi,Games,top-free,7018,64,2026-12-08,2026-12-12,2026-12-13,
-1480205582,酷狗概念版-酷狗音乐畅听过亿歌曲,"Guangzhou KuGou Technology CO. , LTD",Music,top-grossing,6011,66,2026-11-09,2026-12-12,2026-12-13,
+1480205582,酷狗概念版-酷狗音乐畅听过亿歌曲,"Guangzhou KuGou Technology CO. , LTD",Music,top-grossing,6011,66,2026-11-09,2026-12-12,2026-12-13,2026-12-14
 1609584814,PicWish: AI Photo Editor,"Wangxu Technology Co., Ltd",Graphics & Design,top-grossing,6027,81,2026-11-29,2026-12-12,2026-12-13,
 6836760577,Zeta Story Play,Rafael Figueiredo,Graphics & Design,top-free,6027,1,2026-12-10,2026-12-11,2026-12-12,
 6741623453,Live Translator: Translate +,"Yuenhe Innovations Co., Ltd.",Reference,top-free,6006,7,2026-12-10,2026-12-11,2026-12-12,
