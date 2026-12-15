@@ -1,9 +1,14 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-734328438,Daughters of the King Daily De,Kesha Trippett,Business,top-paid,6000,12,2026-12-13,2026-12-14,,
-6839507900,Relaymark,Truett Reed Ziegler,Developer Tools,top-free,6026,31,2026-12-13,2026-12-14,,
-6760353881,StoryPort: Romance & Fantasy,Leapvalley Technology Limited,Book,top-grossing,6018,38,2026-12-13,2026-12-14,,
-6760843901,Sequvo: Music Puzzle Game,Wallace Interactive LLC,Games,top-paid,7011,94,2026-12-06,2026-12-14,,
-6737849969,Music Character Player,Tai Mac,Games,top-free,7011,95,2026-12-12,2026-12-14,,
+6811053079,Same Day Cash Advance - Borrow,C S JOHNSON CONSULTING LTD,Business,top-paid,6000,3,2026-12-08,2026-12-15,,
+6812700351,Quiet Lab: DJ Beat Maker,SYNAPPS AI LTD,Games,top-grossing,7011,47,2026-12-14,2026-12-15,,
+316133247,LDOCE,"Enfour, Inc.",Reference,top-paid,6006,65,2026-11-14,2026-12-15,,
+6835472224,Ome TV: Teman Nonton,Kirani Wulandari,Entertainment,top-free,6016,89,2026-12-14,2026-12-15,,
+1174039276,MultiCraft — Build and Mine!,MultiCraft Studio,Games,top-free,7002,97,2026-11-28,2026-12-15,,
+734328438,Daughters of the King Daily De,Kesha Trippett,Business,top-paid,6000,12,2026-12-13,2026-12-14,2026-12-15,
+6839507900,Relaymark,Truett Reed Ziegler,Developer Tools,top-free,6026,31,2026-12-13,2026-12-14,2026-12-15,
+6760353881,StoryPort: Romance & Fantasy,Leapvalley Technology Limited,Book,top-grossing,6018,38,2026-12-13,2026-12-14,2026-12-15,
+6760843901,Sequvo: Music Puzzle Game,Wallace Interactive LLC,Games,top-paid,7011,94,2026-12-06,2026-12-14,2026-12-15,
+6737849969,Music Character Player,Tai Mac,Games,top-free,7011,95,2026-12-12,2026-12-14,2026-12-15,
 6738534883,Console Remote,莼乾 沈,Entertainment,top-paid,6016,15,2026-12-08,2026-12-13,2026-12-14,
 6737959724,Protego for Reddit,Edgar Sanchez,Utilities,top-paid,6002,75,2026-12-02,2026-12-13,2026-12-14,
 582844203,Flight Unlimited Las Vegas - Flight Simulator,Flight Systems LLC,Games,top-paid,7013,86,2026-11-26,2026-12-13,2026-12-14,
@@ -44,7 +49,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 1511315050,GoodDeed,Roman Kuryanov,Lifestyle,top-paid,6012,94,2026-12-02,2026-12-11,2026-12-12,
 635252156,Speak to Santa™ - Pro Edition,North Pole Command Centre Limited,Entertainment,top-paid,6016,100,2026-12-01,2026-12-11,2026-12-12,
 6755608044,LocalDevVPN,Coxson Engineering LLC,Developer Tools,top-free,6026,2,2026-12-08,2026-12-10,2026-12-11,
-1636235979,ReelShort - Stream Drama & TV,NewLeaf Publishing,Entertainment,top-grossing,6016,10,2026-12-08,2026-12-10,2026-12-11,
+1636235979,ReelShort - Stream Drama & TV,NewLeaf Publishing,Entertainment,top-grossing,6016,10,2026-12-08,2026-12-10,2026-12-11,2026-12-15
 673277275,My Cards Pro - Wallet,Raffaele Di Marzo,Shopping,top-paid,6024,15,2026-12-08,2026-12-10,2026-12-11,
 6757914159,Cash Advance by Money Lend,Money Lend Express LLC,Finance,top-free,6015,18,2026-12-08,2026-12-10,2026-12-11,
 6451044832,X-Vein,YEHONATAN YAACOV MARZIANO,Medical,top-paid,6020,20,2026-12-05,2026-12-10,2026-12-11,
@@ -145,7 +150,6 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6747580451,Draw & Color 3D,Onur Sahin,Graphics & Design,top-paid,6027,49,2026-11-21,2026-11-24,2026-11-25,
 6779758855,Mahjong with Nana,Cassie Edgar,Games,top-paid,7005,55,2026-11-20,2026-11-24,2026-11-25,2026-11-26
 6636543626,Authenticator App－2FA・MFA・OTP,FLOOMIX LTD,Utilities,top-grossing,6002,61,2026-11-22,2026-11-24,2026-11-25,
-316133247,LDOCE,"Enfour, Inc.",Reference,top-paid,6006,65,2026-11-14,2026-11-24,2026-11-25,2026-11-28
 6804561823,Beluni,Jonathan David Evans,Graphics & Design,top-free,6027,65,2026-11-22,2026-11-24,2026-11-25,
 6820876045,"Trekly,",Max Parker,Travel,top-grossing,6003,70,2026-11-21,2026-11-24,2026-11-25,
 618212722,OutdoorBase,Matt Longmire,Sports,top-paid,6004,73,2026-11-22,2026-11-24,2026-11-25,

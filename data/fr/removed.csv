@@ -1,8 +1,20 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-791155256,Downhill Supreme 2,Reinholds Berzins,Games,top-paid,7016,47,2026-12-13,2026-12-14,,
-921276355,CycloGuess,Reinholds Berzins,Games,top-paid,7018,62,2026-12-13,2026-12-14,,
-6838279135,IxВеt:FormulaireFlux,Sandra Howard,Health & Fitness,top-free,6013,69,2026-12-13,2026-12-14,,
-6760843901,Sequvo: Puzzle musical,Wallace Interactive LLC,Games,top-paid,7011,74,2026-12-13,2026-12-14,,
+905579454,"Coran Tajwid : Français, Arabe",ISLAMOBILE,Book,top-paid,6018,4,2026-12-14,2026-12-15,,
+909928141,Coran Audio mp3 Français Arabe,ISLAMOBILE,Book,top-paid,6018,21,2026-12-14,2026-12-15,,
+6812700351,Quiet Lab: DJ Beat Maker,SYNAPPS AI LTD,Games,top-grossing,7011,32,2026-12-14,2026-12-15,,
+6835472224,Ome TV: Teman Nonton,Kirani Wulandari,Entertainment,top-free,6016,37,2026-12-14,2026-12-15,,
+1447698956,Yper Shopper,YPER,Social Networking,top-free,6005,39,2026-12-10,2026-12-15,,
+1174039276,MultiCraft — Build and Mine!,MultiCraft Studio,Games,top-free,7002,43,2026-12-14,2026-12-15,,
+1439422081,Météo : Météo Prévisions Pro,Hong Nguyen,Weather,top-paid,6001,46,2026-12-14,2026-12-15,,
+6822359980,7Nox Casino en Ligne,Salt Stone Studios,Games,top-free,7006,48,2026-12-11,2026-12-15,,
+6748637703,Emoji Battery: BunnyWatch,Kien Phan tat,Graphics & Design,top-free,6027,69,2026-12-14,2026-12-15,,
+1123481457,Rock The Ride,Reinholds Berzins,Games,top-paid,7016,77,2026-12-14,2026-12-15,,
+6795359146,Candy: Live Stream & Share,TALK N TECH STEVENAGE LTD,Social Networking,top-grossing,6005,81,2026-12-11,2026-12-15,,
+982763890,Ramadan 2027 Audio en Français,ISLAMOBILE,Book,top-paid,6018,89,2026-12-14,2026-12-15,,
+791155256,Downhill Supreme 2,Reinholds Berzins,Games,top-paid,7016,47,2026-12-13,2026-12-14,2026-12-15,
+921276355,CycloGuess,Reinholds Berzins,Games,top-paid,7018,62,2026-12-13,2026-12-14,2026-12-15,
+6838279135,IxВеt:FormulaireFlux,Sandra Howard,Health & Fitness,top-free,6013,69,2026-12-13,2026-12-14,2026-12-15,
+6760843901,Sequvo: Puzzle musical,Wallace Interactive LLC,Games,top-paid,7011,74,2026-12-13,2026-12-14,2026-12-15,
 6738534883,Console Remote,莼乾 沈,Entertainment,top-paid,6016,14,2026-12-08,2026-12-13,2026-12-14,
 6741095440,No Time For Game,OnTheBeach.dev,Games,top-paid,7009,25,2026-11-27,2026-12-13,2026-12-14,
 582844203,Flight Unlimited Las Vegas - Flight Simulator,Flight Systems LLC,Games,top-paid,7013,74,2026-12-12,2026-12-13,2026-12-14,
@@ -47,7 +59,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6755608044,LocalDevVPN,Coxson Engineering LLC,Developer Tools,top-free,6026,4,2026-12-08,2026-12-10,2026-12-11,
 6758074394,Numéro virtuel WhatsApp - vSMS,EMNIUM LTD,Developer Tools,top-grossing,6026,7,2026-12-08,2026-12-10,2026-12-11,
 673277275,My Cards Pro - Portefeuille,Raffaele Di Marzo,Shopping,top-paid,6024,8,2026-12-08,2026-12-10,2026-12-11,
-1636235979,ReelShort - Stream Drama & TV,NewLeaf Publishing,Entertainment,top-grossing,6016,10,2026-12-08,2026-12-10,2026-12-11,
+1636235979,ReelShort - Stream Drama & TV,NewLeaf Publishing,Entertainment,top-grossing,6016,10,2026-12-08,2026-12-10,2026-12-11,2026-12-15
 438677395,Impôts 2026,VisioPage,Finance,top-paid,6015,11,2026-12-08,2026-12-10,2026-12-11,2026-12-14
 6804803993,Red Roulette Casino,FRO MS CHILE SPA,Games,top-free,7006,13,2026-12-08,2026-12-10,2026-12-11,
 6757406313,OpenCode Mobile App,Rodrigo Mendoza,Developer Tools,top-free,6026,18,2026-12-08,2026-12-10,2026-12-11,
@@ -55,7 +67,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6811016242,Poly ai characters,Erica Johnson,Entertainment,top-free,6016,42,2026-12-08,2026-12-10,2026-12-11,
 1054374981,Pilly! 2 - Rappel pilule,Orcun Yoruk,Medical,top-paid,6020,50,2026-12-08,2026-12-10,2026-12-11,
 6758563145,HotDrama - Courts & Reels,SKYWORK AI PTE LTD,Entertainment,top-grossing,6016,50,2026-12-08,2026-12-10,2026-12-11,
-1530908942,Numéro virtuel pour WhatsApp,CODEPAD YAZILIM VE DIJITAL HIZMETLER LIMITED SIRKETI,Business,top-grossing,6000,52,2026-12-05,2026-12-10,2026-12-11,
+1530908942,Numéro virtuel pour WhatsApp,CODEPAD YAZILIM VE DIJITAL HIZMETLER LIMITED SIRKETI,Business,top-grossing,6000,52,2026-12-05,2026-12-10,2026-12-11,2026-12-15
 6502583531,Sticksy – Créateur,"Hong Kong Fanxin Interactive Technology Co., Limited",Social Networking,top-free,6005,56,2026-12-08,2026-12-10,2026-12-11,2026-12-12
 6817042999,Movie Box Drama Show,Jemish Malaviya,Entertainment,top-free,6016,72,2026-12-02,2026-12-10,2026-12-11,
 6754830171,Soccer Super Hero,Ionics Studio,Games,top-free,7016,94,2026-12-03,2026-12-10,2026-12-11,
@@ -94,7 +106,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6823379697,The Bowlers: Gay Social Club,Lesia Roshko,Social Networking,top-free,6005,52,2026-12-02,2026-12-03,2026-12-04,
 1238779351,Pocket Shop – Shopping List,Roman Magerko,Shopping,top-grossing,6024,60,2026-12-02,2026-12-03,2026-12-04,
 6744644604,Éditeur de texte - QuickEdit,talha rehman,Developer Tools,top-free,6026,84,2026-11-28,2026-12-03,2026-12-04,
-6778099993,Manager for Scooters,Radoslaw Marciniak,Travel,top-grossing,6003,85,2026-12-02,2026-12-03,2026-12-04,
+6778099993,Manager for Scooters,Radoslaw Marciniak,Travel,top-grossing,6003,85,2026-12-02,2026-12-03,2026-12-04,2026-12-15
 1488674076,Summer Catchers,Noodlecake,Games,top-paid,7013,91,2026-12-02,2026-12-03,2026-12-04,
 1328952941,3D Fish Feeding and Grow,M Usman Rasheed,Games,top-paid,7001,99,2026-12-01,2026-12-03,2026-12-04,
 455573706,Permis bateau côtier ENF,ECOLE DE NAVIGATION FRANCAISE,Education,top-paid,6017,5,2026-12-01,2026-12-02,2026-12-03,
