@@ -1,15 +1,20 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-6812700351,Quiet Lab: DJ Beat Maker,SYNAPPS AI LTD,Games,top-grossing,7011,30,2026-12-14,2026-12-15,,
-6795359146,Candy: Live Stream & Videos,TALK N TECH STEVENAGE LTD,Social Networking,top-grossing,6005,36,2026-12-14,2026-12-15,,
-6467890596,ADFW,Abu Dhabi Global Market,Social Networking,top-free,6005,39,2026-12-08,2026-12-15,,
-1174039276,MultiCraft — Build and Mine!,MultiCraft Studio,Games,top-free,7002,54,2026-12-14,2026-12-15,,
-1439422081,Weather : Weather forecast Pro,Hong Nguyen,Weather,top-paid,6001,67,2026-12-14,2026-12-15,,
-6767908716,Simply Will,DRGNFLY Studios Ltd,Finance,top-grossing,6015,79,2026-12-05,2026-12-15,,
-6835472224,Ome TV: Teman Nonton,Kirani Wulandari,Entertainment,top-free,6016,80,2026-12-14,2026-12-15,,
-1525365221,Lockdown Quiz Maker,Jason Woodruff,Social Networking,top-paid,6005,82,2026-12-14,2026-12-15,,
-6748637703,Emoji Battery: BunnyWatch,Kien Phan tat,Graphics & Design,top-free,6027,82,2026-12-04,2026-12-15,,
-1123481457,Rock The Ride,Reinholds Berzins,Games,top-paid,7016,96,2026-11-29,2026-12-15,,
-6838225814,Aftercue Cue,Michael Hunter,Music,top-free,6011,96,2026-12-14,2026-12-15,,
+6816912772,Geode Mods,NATHAN BAILEY,News,top-free,6009,63,2026-12-15,2026-12-16,,
+6743198562,Mystical Graffiti Forest,DAYLEN DIAZ,Games,top-free,7002,78,2026-12-14,2026-12-16,,
+6822193497,Sunfa,Nicole Bourquin,Education,top-free,6017,81,2026-12-14,2026-12-16,,
+6832022710,Skyclimb: Daily trivia & quiz,Fintan Keenan,Games,top-grossing,7018,84,2026-12-12,2026-12-16,,
+6833410555,Bass Win Carp Fishing Cup,Dana Diaz,Sports,top-free,6004,91,2026-12-10,2026-12-16,,
+6812700351,Quiet Lab: DJ Beat Maker,SYNAPPS AI LTD,Games,top-grossing,7011,30,2026-12-14,2026-12-15,2026-12-16,
+6795359146,Candy: Live Stream & Videos,TALK N TECH STEVENAGE LTD,Social Networking,top-grossing,6005,36,2026-12-14,2026-12-15,2026-12-16,
+6467890596,ADFW,Abu Dhabi Global Market,Social Networking,top-free,6005,39,2026-12-08,2026-12-15,2026-12-16,
+1174039276,MultiCraft — Build and Mine!,MultiCraft Studio,Games,top-free,7002,54,2026-12-14,2026-12-15,2026-12-16,
+1439422081,Weather : Weather forecast Pro,Hong Nguyen,Weather,top-paid,6001,67,2026-12-14,2026-12-15,2026-12-16,
+6767908716,Simply Will,DRGNFLY Studios Ltd,Finance,top-grossing,6015,79,2026-12-05,2026-12-15,2026-12-16,
+6835472224,Ome TV: Teman Nonton,Kirani Wulandari,Entertainment,top-free,6016,80,2026-12-14,2026-12-15,2026-12-16,
+1525365221,Lockdown Quiz Maker,Jason Woodruff,Social Networking,top-paid,6005,82,2026-12-14,2026-12-15,2026-12-16,
+6748637703,Emoji Battery: BunnyWatch,Kien Phan tat,Graphics & Design,top-free,6027,82,2026-12-04,2026-12-15,2026-12-16,
+1123481457,Rock The Ride,Reinholds Berzins,Games,top-paid,7016,96,2026-11-29,2026-12-15,2026-12-16,
+6838225814,Aftercue Cue,Michael Hunter,Music,top-free,6011,96,2026-12-14,2026-12-15,2026-12-16,
 6846115491,The Christmas Machine,Nicola Leamy,Games,top-paid,7009,23,2026-12-13,2026-12-14,2026-12-15,
 6760353881,StoryPort: Romance & Fantasy,Leapvalley Technology Limited,Book,top-grossing,6018,34,2026-12-13,2026-12-14,2026-12-15,
 791155256,Downhill Supreme 2,Reinholds Berzins,Games,top-paid,7016,68,2026-12-13,2026-12-14,2026-12-15,
@@ -61,7 +66,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 1636235979,ReelShort - Stream Drama & TV,NewLeaf Publishing,Entertainment,top-grossing,6016,10,2026-12-08,2026-12-10,2026-12-11,2026-12-15
 673277275,My Cards Pro - Wallet,Raffaele Di Marzo,Shopping,top-paid,6024,11,2026-12-08,2026-12-10,2026-12-11,
 6811016242,Poly ai characters,Erica Johnson,Entertainment,top-free,6016,19,2026-12-08,2026-12-10,2026-12-11,
-6450056211,Sheru Bhai Aura : Royal City,Shazia Iram,Games,top-free,7014,20,2026-11-29,2026-12-10,2026-12-11,
+6450056211,Sheru Bhai Aura : Royal City,Shazia Iram,Games,top-free,7014,20,2026-11-29,2026-12-10,2026-12-11,2026-12-16
 6757406313,OpenCode Mobile App,Rodrigo Mendoza,Developer Tools,top-free,6026,27,2026-12-04,2026-12-10,2026-12-11,
 6772679678,Royal City: Sheru Bhai Vibe,APPS TREE (SMC PRIVATE) LIMITED,Games,top-free,7014,28,2026-12-08,2026-12-10,2026-12-11,
 6786329673,Sheru Bhai: Drifting Wheels,Muhammad Waqas Anwar,Games,top-free,7014,32,2026-12-08,2026-12-10,2026-12-11,
@@ -269,7 +274,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 1114170869,Day of the Tentacle Remastered,"Double Fine Productions, Inc.",Games,top-paid,7009,20,2026-11-14,2026-11-15,2026-11-16,2026-11-20
 1498357712,Heating History Pro,Jason Wragg,Utilities,top-paid,6002,32,2026-11-14,2026-11-15,2026-11-16,2026-12-01
 978524071,Grim Fandango Remastered,"Double Fine Productions, Inc.",Games,top-paid,7002,53,2026-11-12,2026-11-15,2026-11-16,2026-11-20
-6756239674,Praxiom Life 2.0,Costin Marinescu,Health & Fitness,top-paid,6013,83,2026-11-03,2026-11-15,2026-11-16,
+6756239674,Praxiom Life 2.0,Costin Marinescu,Health & Fitness,top-paid,6013,83,2026-11-03,2026-11-15,2026-11-16,2026-12-16
 6754900760,Authenticator App - 2FA MFA,BEGAMOB GLOBAL LIMITED,Utilities,top-grossing,6002,5,2026-11-13,2026-11-14,2026-11-15,
 1581765635,Universal Remote TV Control ·,BEGAMOB GLOBAL LIMITED,Utilities,top-grossing,6002,11,2026-11-13,2026-11-14,2026-11-15,
 6769329967,SubSeek: Subscription Manager,BEGAMOB GLOBAL LIMITED,Finance,top-grossing,6015,34,2026-11-13,2026-11-14,2026-11-15,

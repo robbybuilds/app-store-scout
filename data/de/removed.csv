@@ -1,16 +1,21 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-6812700351,Quiet Lab: DJ Beat Maker,SYNAPPS AI LTD,Games,top-grossing,7011,16,2026-12-14,2026-12-15,,
-6835472224,Ome TV: Teman Nonton,Kirani Wulandari,Entertainment,top-free,6016,19,2026-12-14,2026-12-15,,
-6826873438,Pins & Places: Reisekarte,Vladimir Rodzaevskiy,Travel,top-paid,6003,23,2026-12-14,2026-12-15,,
-1174039276,MultiCraft — Build and Mine!,MultiCraft Studio,Games,top-free,7002,34,2026-12-14,2026-12-15,,
-1281379203,IP Subnet Calc Pro,Goncalo Silva,Utilities,top-paid,6002,35,2026-12-03,2026-12-15,,
-6825960785,Mіni Chat: Lens Notes,Gabriel Marcelo,Productivity,top-free,6007,47,2026-12-14,2026-12-15,,
-6795359146,Candy: Live Stream & Share,TALK N TECH STEVENAGE LTD,Social Networking,top-grossing,6005,55,2026-12-14,2026-12-15,,
-6756353576,Await - Countdown Timer,Vladimir Rodzaevskiy,Lifestyle,top-paid,6012,67,2026-11-28,2026-12-15,,
-1439422081,The Weather forecast Pro,Hong Nguyen,Weather,top-paid,6001,71,2026-12-14,2026-12-15,,
-6824932554,Elovue - Glasses & Look,Elovue - Glasses & Look,Lifestyle,top-grossing,6012,83,2026-12-14,2026-12-15,,
-1449389566,Volcanoes & Earthquakes,Tom Pfeiffer,Weather,top-grossing,6001,88,2026-12-05,2026-12-15,,
-1123481457,Rock The Ride,Reinholds Berzins,Games,top-paid,7016,93,2026-12-14,2026-12-15,,
+369626098,Remoter: Remote Desktop (VNC),Remoter Labs LLC,Productivity,top-paid,6007,34,2026-12-13,2026-12-16,,
+6799528361,MODE - Wähle deine Routine,Lennert Rohrig,Health & Fitness,top-free,6013,49,2026-12-15,2026-12-16,,
+1538349642,Hundelieb,Josef Pucher,Social Networking,top-grossing,6005,57,2026-12-15,2026-12-16,,
+6448212727,Insekten Wech! mit Ethiktech,EthikTech GmbH,Food & Drink,top-paid,6023,59,2026-12-15,2026-12-16,,
+6743198562,Mystical Graffiti Forest,DAYLEN DIAZ,Games,top-free,7002,94,2026-12-02,2026-12-16,,
+6832022710,Skyclimb: Daily trivia & quiz,Fintan Keenan,Games,top-free,7019,97,2026-12-03,2026-12-16,,
+6812700351,Quiet Lab: DJ Beat Maker,SYNAPPS AI LTD,Games,top-grossing,7011,16,2026-12-14,2026-12-15,2026-12-16,
+6835472224,Ome TV: Teman Nonton,Kirani Wulandari,Entertainment,top-free,6016,19,2026-12-14,2026-12-15,2026-12-16,
+6826873438,Pins & Places: Reisekarte,Vladimir Rodzaevskiy,Travel,top-paid,6003,23,2026-12-14,2026-12-15,2026-12-16,
+1174039276,MultiCraft — Build and Mine!,MultiCraft Studio,Games,top-free,7002,34,2026-12-14,2026-12-15,2026-12-16,
+1281379203,IP Subnet Calc Pro,Goncalo Silva,Utilities,top-paid,6002,35,2026-12-03,2026-12-15,2026-12-16,
+6825960785,Mіni Chat: Lens Notes,Gabriel Marcelo,Productivity,top-free,6007,47,2026-12-14,2026-12-15,2026-12-16,
+6795359146,Candy: Live Stream & Share,TALK N TECH STEVENAGE LTD,Social Networking,top-grossing,6005,55,2026-12-14,2026-12-15,2026-12-16,
+1439422081,The Weather forecast Pro,Hong Nguyen,Weather,top-paid,6001,71,2026-12-14,2026-12-15,2026-12-16,
+6824932554,Elovue - Glasses & Look,Elovue - Glasses & Look,Lifestyle,top-grossing,6012,83,2026-12-14,2026-12-15,2026-12-16,
+1449389566,Volcanoes & Earthquakes,Tom Pfeiffer,Weather,top-grossing,6001,88,2026-12-05,2026-12-15,2026-12-16,
+1123481457,Rock The Ride,Reinholds Berzins,Games,top-paid,7016,93,2026-12-14,2026-12-15,2026-12-16,
 1233326914,ParKing P - Wo ist mein Auto?,Tal Porat,Navigation,top-paid,6010,20,2026-12-12,2026-12-14,2026-12-15,
 6831491333,ChikForgeRND 2,KHARVIS TOV,Developer Tools,top-free,6026,39,2026-12-13,2026-12-14,2026-12-15,
 1495801392,DUKAN DuKannstEs,Dagmar Wilhelm,Food & Drink,top-paid,6023,54,2026-12-13,2026-12-14,2026-12-15,
@@ -298,7 +303,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6756706325,CoinLens: KI-Münzscanner,Moruk LLC,Reference,top-paid,6006,15,2026-11-10,2026-11-15,2026-11-16,2026-11-18
 6747261524,Rizzman KI-Datinghilfe,Moruk LLC,Lifestyle,top-paid,6012,16,2026-11-06,2026-11-15,2026-11-16,2026-11-18
 1346501102,FSNotes,Oleksandr Hlushchenko,Productivity,top-paid,6007,18,2026-11-14,2026-11-15,2026-11-16,2026-12-01
-6756239674,Praxiom Life 2.0,Costin Marinescu,Health & Fitness,top-paid,6013,24,2026-11-06,2026-11-15,2026-11-16,
+6756239674,Praxiom Life 2.0,Costin Marinescu,Health & Fitness,top-paid,6013,24,2026-11-06,2026-11-15,2026-11-16,2026-12-16
 960976819,Motorrad - Führerschein 2026,Contronus Limited,Education,top-paid,6017,56,2026-11-13,2026-11-15,2026-11-16,
 452257395,Radio Köln,Hörfunk Service GmbH & Co. KG,Music,top-free,6011,63,2026-11-11,2026-11-15,2026-11-16,2026-11-18
 978524071,Grim Fandango Remastered,"Double Fine Productions, Inc.",Games,top-paid,7002,68,2026-11-11,2026-11-15,2026-11-16,2026-11-19

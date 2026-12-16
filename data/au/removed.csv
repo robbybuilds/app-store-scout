@@ -1,9 +1,12 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-6822359980,7Nox Pokies Casino,Salt Stone Studios,Games,top-free,7006,52,2026-12-14,2026-12-15,,
-6795359146,Candy: Live Stream & Share,TALK N TECH STEVENAGE LTD,Social Networking,top-grossing,6005,54,2026-12-14,2026-12-15,,
-6812700351,Quiet Lab: DJ Beat Maker,SYNAPPS AI LTD,Games,top-grossing,7011,59,2026-12-02,2026-12-15,,
-1174039276,MultiCraft — Build and Mine!,MultiCraft Studio,Games,top-free,7002,85,2026-12-13,2026-12-15,,
-645197187,Rotax Jet Tune,Lachlan Taylor,Sports,top-paid,6004,99,2026-12-01,2026-12-15,,
+390851563,Japanese Tracing : Katakana,STX Games,Education,top-paid,6017,15,2026-12-15,2026-12-16,,
+6816912772,Geode Mods,NATHAN BAILEY,News,top-free,6009,86,2026-12-05,2026-12-16,,
+6743198562,Mystical Graffiti Forest,DAYLEN DIAZ,Games,top-free,7002,87,2026-12-15,2026-12-16,,
+6822359980,7Nox Pokies Casino,Salt Stone Studios,Games,top-free,7006,52,2026-12-14,2026-12-15,2026-12-16,
+6795359146,Candy: Live Stream & Share,TALK N TECH STEVENAGE LTD,Social Networking,top-grossing,6005,54,2026-12-14,2026-12-15,2026-12-16,
+6812700351,Quiet Lab: DJ Beat Maker,SYNAPPS AI LTD,Games,top-grossing,7011,59,2026-12-02,2026-12-15,2026-12-16,
+1174039276,MultiCraft — Build and Mine!,MultiCraft Studio,Games,top-free,7002,85,2026-12-13,2026-12-15,2026-12-16,
+645197187,Rotax Jet Tune,Lachlan Taylor,Sports,top-paid,6004,99,2026-12-01,2026-12-15,2026-12-16,
 6760353881,StoryPort: Romance & Fantasy,Leapvalley Technology Limited,Book,top-grossing,6018,19,2026-12-13,2026-12-14,2026-12-15,
 791155256,Downhill Supreme 2,Reinholds Berzins,Games,top-paid,7016,58,2026-12-13,2026-12-14,2026-12-15,
 921276355,CycloGuess,Reinholds Berzins,Games,top-paid,7018,64,2026-12-13,2026-12-14,2026-12-15,
@@ -57,7 +60,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6755745032,Casino Pokies & Roolette,N.D. EASY-COOL LTD,Games,top-free,7006,2,2026-12-08,2026-12-10,2026-12-11,
 6755608044,LocalDevVPN,Coxson Engineering LLC,Developer Tools,top-free,6026,3,2026-12-08,2026-12-10,2026-12-11,
 1636235979,ReelShort - Stream Drama & TV,NewLeaf Publishing,Entertainment,top-grossing,6016,6,2026-12-08,2026-12-10,2026-12-11,2026-12-15
-6450056211,Sheru Bhai Aura : Royal City,Shazia Iram,Games,top-free,7014,7,2026-11-29,2026-12-10,2026-12-11,
+6450056211,Sheru Bhai Aura : Royal City,Shazia Iram,Games,top-free,7014,7,2026-11-29,2026-12-10,2026-12-11,2026-12-16
 673277275,My Cards Pro - Wallet,Raffaele Di Marzo,Shopping,top-paid,6024,10,2026-12-08,2026-12-10,2026-12-11,
 6826869233,VIP Spins - Online Casino,VIP Gaming,Games,top-free,7006,15,2026-12-08,2026-12-10,2026-12-11,
 472208016,酷狗音乐 - 就是歌多,"Guangzhou KuGou Technology CO. , LTD",Music,top-grossing,6011,18,2026-12-02,2026-12-10,2026-12-11,
@@ -157,7 +160,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6443812780,我的水世界求生,MiYi Game,Games,top-paid,7014,54,2026-11-21,2026-11-26,2026-11-27,
 1075732307,FNAF Trivia Asylum -  quiz for five nights at freddys fans Pro,Akeem Fyine,Games,top-paid,7018,55,2026-11-25,2026-11-26,2026-11-27,
 6451399190,Nile Valley Hieroglyphs Prem,Ethan Hartzell,Education,top-paid,6017,60,2026-11-24,2026-11-26,2026-11-27,
-733307300,Draw and Colour:The Jungle PRO,eralapps,Games,top-paid,7009,60,2026-11-11,2026-11-26,2026-11-27,
+733307300,Draw and Colour:The Jungle PRO,eralapps,Games,top-paid,7009,60,2026-11-11,2026-11-26,2026-11-27,2026-12-16
 395631593,Pokernut Tournament Timer,Manic Pixel,Games,top-paid,7006,61,2026-11-25,2026-11-26,2026-11-27,
 295106691,State Quiz,Piet Jonas,Games,top-paid,7018,65,2026-11-25,2026-11-26,2026-11-27,
 377724446,SendLocation,Jouni Erola,Navigation,top-paid,6010,73,2026-11-25,2026-11-26,2026-11-27,
