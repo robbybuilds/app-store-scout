@@ -1,13 +1,22 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
+335029050,Catan Classic,USM,Games,top-paid,7004,3,2026-12-15,2026-12-16,,
 369626098,Remoter: Remote Desktop (VNC),Remoter Labs LLC,Productivity,top-paid,6007,34,2026-12-13,2026-12-16,,
+919935237,Selbstauslöser - Multi-Shot,astrovicApps,Photo & Video,top-paid,6008,46,2026-12-08,2026-12-16,,
+648668184,Happy Wheels,Jim Bonacci,Games,top-free,7013,47,2026-12-15,2026-12-16,,
 6799528361,MODE - Wähle deine Routine,Lennert Rohrig,Health & Fitness,top-free,6013,49,2026-12-15,2026-12-16,,
-1538349642,Hundelieb,Josef Pucher,Social Networking,top-grossing,6005,57,2026-12-15,2026-12-16,,
 6448212727,Insekten Wech! mit Ethiktech,EthikTech GmbH,Food & Drink,top-paid,6023,59,2026-12-15,2026-12-16,,
+363095388,Perfect OCR,Piksoft Inc.,Productivity,top-paid,6007,73,2026-11-29,2026-12-16,,
+6474233312,Kimi,Moonshot AI,Productivity,top-grossing,6007,77,2026-12-10,2026-12-16,,
+6809753935,Tivimate - IPTV & M3U Player,Anna Mathew,Reference,top-grossing,6006,83,2026-12-14,2026-12-16,,
+785530605,ZEIT AUDIO,ZEIT ONLINE,News,top-free,6009,86,2026-12-14,2026-12-16,,
+1561928670,ZVW News,Zeitungsverlag GmbH & Co Waiblingen KG,News,top-grossing,6009,88,2026-12-14,2026-12-16,,
+6829630615,Platln,Olgerts Klavina,Games,top-free,7017,89,2026-12-14,2026-12-16,,
 6743198562,Mystical Graffiti Forest,DAYLEN DIAZ,Games,top-free,7002,94,2026-12-02,2026-12-16,,
+6795851016,Waha - Masks & Chat,Vanya Myret,Social Networking,top-grossing,6005,94,2026-12-02,2026-12-16,,
 6832022710,Skyclimb: Daily trivia & quiz,Fintan Keenan,Games,top-free,7019,97,2026-12-03,2026-12-16,,
 6812700351,Quiet Lab: DJ Beat Maker,SYNAPPS AI LTD,Games,top-grossing,7011,16,2026-12-14,2026-12-15,2026-12-16,
 6835472224,Ome TV: Teman Nonton,Kirani Wulandari,Entertainment,top-free,6016,19,2026-12-14,2026-12-15,2026-12-16,
-6826873438,Pins & Places: Reisekarte,Vladimir Rodzaevskiy,Travel,top-paid,6003,23,2026-12-14,2026-12-15,2026-12-16,
+6826873438,Pins & Places: Reisekarte,Vladimir Rodzaevskiy,Travel,top-paid,6003,23,2026-12-14,2026-12-15,2026-12-16,2026-12-16
 1174039276,MultiCraft — Build and Mine!,MultiCraft Studio,Games,top-free,7002,34,2026-12-14,2026-12-15,2026-12-16,
 1281379203,IP Subnet Calc Pro,Goncalo Silva,Utilities,top-paid,6002,35,2026-12-03,2026-12-15,2026-12-16,
 6825960785,Mіni Chat: Lens Notes,Gabriel Marcelo,Productivity,top-free,6007,47,2026-12-14,2026-12-15,2026-12-16,
@@ -71,7 +80,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 1054374981,Pilly! 2 - Pillen Erinnerung,Orcun Yoruk,Medical,top-paid,6020,47,2026-12-08,2026-12-10,2026-12-11,
 6810549484,I Am Crazy Train Passenger,Abdul Ghafoor,Games,top-free,7014,57,2026-11-22,2026-12-10,2026-12-11,
 1530908942,Virtuelle Nummer für WhatsApp!,CODEPAD YAZILIM VE DIJITAL HIZMETLER LIMITED SIRKETI,Business,top-grossing,6000,58,2026-12-08,2026-12-10,2026-12-11,2026-12-15
-571863178,AudioStretch,Cognosonic Pte Ltd,Music,top-paid,6011,62,2026-12-04,2026-12-10,2026-12-11,
+571863178,AudioStretch,Cognosonic Pte Ltd,Music,top-paid,6011,62,2026-12-04,2026-12-10,2026-12-11,2026-12-16
 643855522,Pilly! - Dein Pillenwecker,Orcun Yoruk,Lifestyle,top-paid,6012,70,2026-12-08,2026-12-10,2026-12-11,
 6754830171,Soccer Super Hero,Ionics Studio,Games,top-free,7016,87,2026-12-04,2026-12-10,2026-12-11,
 502626661,Memo-Spiel • Klassisch,Clement Marty,Games,top-free,7005,92,2026-11-29,2026-12-10,2026-12-11,2026-12-12

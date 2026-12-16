@@ -1,11 +1,21 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
+808277737,aBill - Gestion de reçus,astrovicApps,Finance,top-paid,6015,3,2026-12-15,2026-12-16,,
+335029050,Catan Classic,USM,Games,top-paid,7004,5,2026-12-15,2026-12-16,,
+6744272615,Alpine Quest Pro: Tactical GPS,Ivan Blajic,Navigation,top-grossing,6010,20,2026-12-15,2026-12-16,,
 6760764479,Alpin Quest PRO – Outdoor GPS,mustafa pistofoglu,Navigation,top-grossing,6010,21,2026-12-15,2026-12-16,,
+6474233312,Kimi,Moonshot AI,Productivity,top-grossing,6007,60,2026-12-15,2026-12-16,,
+648668184,Happy Wheels,Jim Bonacci,Games,top-free,7013,63,2026-12-15,2026-12-16,,
+818616139,myMoney - Gestion des dépenses,astrovicApps,Finance,top-paid,6015,63,2026-12-15,2026-12-16,,
+363095388,Perfect OCR,Piksoft Inc.,Productivity,top-paid,6007,74,2026-12-15,2026-12-16,,
 6741078963,CraftNote - IA Prise de Notes,Joyolabs Dijital Hizmetler Anonim Sirketi,Productivity,top-grossing,6007,74,2026-12-01,2026-12-16,,
+6822704718,Chimebarrage,Ben Scholtz,Games,top-free,7012,74,2026-12-15,2026-12-16,,
 6752322863,Marco - Beauty,俊文 甘,Social Networking,top-grossing,6005,78,2026-12-08,2026-12-16,,
+6739125289,Syft : Agent IA d’actualités,Orion Arm Pte. Ltd,News,top-free,6009,79,2026-12-12,2026-12-16,,
+6444178329,ProfilCulture,ProfilCulture,News,top-free,6009,88,2026-12-02,2026-12-16,,
 369626098,Remoter VNC - Remote Desktop,Remoter Labs LLC,Productivity,top-paid,6007,96,2026-12-15,2026-12-16,,
 958904868,MOOMIN Welcome to Moominvalley,"Poppin Games, Inc.",Games,top-grossing,7009,99,2026-12-02,2026-12-16,,
-905579454,"Coran Tajwid : Français, Arabe",ISLAMOBILE,Book,top-paid,6018,4,2026-12-14,2026-12-15,2026-12-16,
-909928141,Coran Audio mp3 Français Arabe,ISLAMOBILE,Book,top-paid,6018,21,2026-12-14,2026-12-15,2026-12-16,
+905579454,"Coran Tajwid : Français, Arabe",ISLAMOBILE,Book,top-paid,6018,4,2026-12-14,2026-12-15,2026-12-16,2026-12-16
+909928141,Coran Audio mp3 Français Arabe,ISLAMOBILE,Book,top-paid,6018,21,2026-12-14,2026-12-15,2026-12-16,2026-12-16
 6812700351,Quiet Lab: DJ Beat Maker,SYNAPPS AI LTD,Games,top-grossing,7011,32,2026-12-14,2026-12-15,2026-12-16,
 6835472224,Ome TV: Teman Nonton,Kirani Wulandari,Entertainment,top-free,6016,37,2026-12-14,2026-12-15,2026-12-16,
 1447698956,Yper Shopper,YPER,Social Networking,top-free,6005,39,2026-12-10,2026-12-15,2026-12-16,
@@ -15,7 +25,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6748637703,Emoji Battery: BunnyWatch,Kien Phan tat,Graphics & Design,top-free,6027,69,2026-12-14,2026-12-15,2026-12-16,
 1123481457,Rock The Ride,Reinholds Berzins,Games,top-paid,7016,77,2026-12-14,2026-12-15,2026-12-16,
 6795359146,Candy: Live Stream & Share,TALK N TECH STEVENAGE LTD,Social Networking,top-grossing,6005,81,2026-12-11,2026-12-15,2026-12-16,
-982763890,Ramadan 2027 Audio en Français,ISLAMOBILE,Book,top-paid,6018,89,2026-12-14,2026-12-15,2026-12-16,
+982763890,Ramadan 2027 Audio en Français,ISLAMOBILE,Book,top-paid,6018,89,2026-12-14,2026-12-15,2026-12-16,2026-12-16
 791155256,Downhill Supreme 2,Reinholds Berzins,Games,top-paid,7016,47,2026-12-13,2026-12-14,2026-12-15,
 921276355,CycloGuess,Reinholds Berzins,Games,top-paid,7018,62,2026-12-13,2026-12-14,2026-12-15,
 6838279135,IxВеt:FormulaireFlux,Sandra Howard,Health & Fitness,top-free,6013,69,2026-12-13,2026-12-14,2026-12-15,
@@ -68,7 +78,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 438677395,Impôts 2026,VisioPage,Finance,top-paid,6015,11,2026-12-08,2026-12-10,2026-12-11,2026-12-14
 6804803993,Red Roulette Casino,FRO MS CHILE SPA,Games,top-free,7006,13,2026-12-08,2026-12-10,2026-12-11,
 6757406313,OpenCode Mobile App,Rodrigo Mendoza,Developer Tools,top-free,6026,18,2026-12-08,2026-12-10,2026-12-11,
-571863178,AudioStretch,Cognosonic Pte Ltd,Music,top-paid,6011,31,2026-11-22,2026-12-10,2026-12-11,
+571863178,AudioStretch,Cognosonic Pte Ltd,Music,top-paid,6011,31,2026-11-22,2026-12-10,2026-12-11,2026-12-16
 6811016242,Poly ai characters,Erica Johnson,Entertainment,top-free,6016,42,2026-12-08,2026-12-10,2026-12-11,
 1054374981,Pilly! 2 - Rappel pilule,Orcun Yoruk,Medical,top-paid,6020,50,2026-12-08,2026-12-10,2026-12-11,
 6758563145,HotDrama - Courts & Reels,SKYWORK AI PTE LTD,Entertainment,top-grossing,6016,50,2026-12-08,2026-12-10,2026-12-11,

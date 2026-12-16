@@ -1,7 +1,12 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
+335029050,Catan Classic,USM,Games,top-paid,7004,4,2026-12-15,2026-12-16,,
 390851563,Japanese Tracing : Katakana,STX Games,Education,top-paid,6017,15,2026-12-15,2026-12-16,,
+363095388,Perfect OCR,Piksoft Inc.,Productivity,top-paid,6007,31,2026-12-12,2026-12-16,,
+648668184,Happy Wheels,Jim Bonacci,Games,top-free,7013,43,2026-12-15,2026-12-16,,
 6816912772,Geode Mods,NATHAN BAILEY,News,top-free,6009,86,2026-12-05,2026-12-16,,
 6743198562,Mystical Graffiti Forest,DAYLEN DIAZ,Games,top-free,7002,87,2026-12-15,2026-12-16,,
+6474233312,Kimi - Your Personal AI Agent,Moonshot AI,Productivity,top-grossing,6007,88,2026-12-10,2026-12-16,,
+336168290,London Tube Map and Guide,Brainflash,Travel,top-paid,6003,93,2026-12-15,2026-12-16,,
 6822359980,7Nox Pokies Casino,Salt Stone Studios,Games,top-free,7006,52,2026-12-14,2026-12-15,2026-12-16,
 6795359146,Candy: Live Stream & Share,TALK N TECH STEVENAGE LTD,Social Networking,top-grossing,6005,54,2026-12-14,2026-12-15,2026-12-16,
 6812700351,Quiet Lab: DJ Beat Maker,SYNAPPS AI LTD,Games,top-grossing,7011,59,2026-12-02,2026-12-15,2026-12-16,
@@ -19,7 +24,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6769700956,ThemeArt: Widgets & App icons,Hypernova Limited,Graphics & Design,top-free,6027,36,2026-12-11,2026-12-12,2026-12-13,
 6766936818,SlotsRepublic,BetRepublic Development LTD,Games,top-free,7006,42,2026-12-11,2026-12-12,2026-12-13,
 6781115699,VoltDrama,METRONOM BASKI HIZMETLERI ANONIM SIRKETI,Entertainment,top-grossing,6016,50,2026-12-11,2026-12-12,2026-12-13,
-1636630984,Solar Calibrator,Fawzi Fakhro,Utilities,top-paid,6002,55,2026-11-27,2026-12-12,2026-12-13,
+1636630984,Solar Calibrator,Fawzi Fakhro,Utilities,top-paid,6002,55,2026-11-27,2026-12-12,2026-12-13,2026-12-16
 6475600785,Toca Life Aesthetic Mod Boca,Naji Drissi El Bouzaidi,Games,top-free,7018,56,2026-12-11,2026-12-12,2026-12-13,
 6761348824,Walliz – DIY Wallpaper Collage,Hypernova Limited,Graphics & Design,top-free,6027,59,2026-12-11,2026-12-12,2026-12-13,
 1609584814,PicWish: AI Photo Editor,"Wangxu Technology Co., Ltd",Graphics & Design,top-grossing,6027,64,2026-12-05,2026-12-12,2026-12-13,
@@ -70,7 +75,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 1019081776,Cheats for GTA SA,Krystian Rosinski,Reference,top-paid,6006,26,2026-12-04,2026-12-10,2026-12-11,
 985378916,Mileage Logbook by Everlance,Everlance Inc.,Finance,top-grossing,6015,29,2026-12-08,2026-12-10,2026-12-11,
 6838735626,Sheru Bhai Life Simulator Game,umair sultan,Games,top-free,7009,30,2026-12-08,2026-12-10,2026-12-11,
-571863178,AudioStretch,Cognosonic Pte Ltd,Music,top-paid,6011,32,2026-11-22,2026-12-10,2026-12-11,
+571863178,AudioStretch,Cognosonic Pte Ltd,Music,top-paid,6011,32,2026-11-22,2026-12-10,2026-12-11,2026-12-16
 6772679678,Royal City: Sheru Bhai Vibe,APPS TREE (SMC PRIVATE) LIMITED,Games,top-free,7014,32,2026-12-08,2026-12-10,2026-12-11,
 6811016242,Poly ai characters,Erica Johnson,Entertainment,top-free,6016,35,2026-12-08,2026-12-10,2026-12-11,
 6822054618,Tool Toss: Spinning Target,Zaira Jane Ceballos,Games,top-free,7002,49,2026-11-29,2026-12-10,2026-12-11,

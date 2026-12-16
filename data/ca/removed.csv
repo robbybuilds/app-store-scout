@@ -1,5 +1,9 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
+335029050,Catan Classic,USM,Games,top-paid,7004,2,2026-12-15,2026-12-16,,
+648668184,Happy Wheels,Jim Bonacci,Games,top-free,7013,19,2026-12-15,2026-12-16,,
 6743198562,Mystical Graffiti Forest,DAYLEN DIAZ,Games,top-free,7002,53,2026-12-15,2026-12-16,,
+6474233312,Kimi - Your Personal AI Agent,Moonshot AI,Productivity,top-grossing,6007,58,2026-12-15,2026-12-16,,
+6809753935,Tivimate - IPTV & M3U Player,Anna Mathew,Reference,top-grossing,6006,60,2026-12-15,2026-12-16,,
 6816912772,Geode Mods,NATHAN BAILEY,News,top-free,6009,63,2026-12-15,2026-12-16,,
 6832022710,Skyclimb: Daily trivia & quiz,Fintan Keenan,Games,top-free,7018,88,2026-12-10,2026-12-16,,
 6812665207,Street View - For Google Maps,Kateryna Dmytryshyna,Travel,top-grossing,6003,89,2026-12-08,2026-12-16,,
@@ -45,7 +49,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6615071347,AgeMe – AI Face & Photo,"Chengdu Yishunliu Trading Co.,Ltd.",Photo & Video,top-free,6008,24,2026-12-03,2026-12-11,2026-12-12,
 6746189288,The NOexistenceN of you AND me,上海霓诺网络科技有限公司,Games,top-paid,7014,24,2026-11-27,2026-12-11,2026-12-12,
 6737012593,Tarbo PDF Creator,"MINER (HK) CO., LIMITED",Reference,top-free,6006,26,2026-12-10,2026-12-11,2026-12-12,
-1438405874,TELUS Health MyCare,TELUS Communications Inc.,Medical,top-free,6020,28,2026-12-10,2026-12-11,2026-12-12,
+1438405874,TELUS Health MyCare,TELUS Communications Inc.,Medical,top-free,6020,28,2026-12-10,2026-12-11,2026-12-12,2026-12-16
 6751405019,Tidy PDF Creator,"Chengdu Yishunliu Trading Co.,Ltd.",Productivity,top-free,6007,28,2026-12-10,2026-12-11,2026-12-12,
 6757386468,Smart Cleaner : Free Storage,"Yuenhe Innovations Co., Ltd.",Productivity,top-free,6007,35,2026-12-10,2026-12-11,2026-12-12,
 6798086147,SpeiVive – AI Photo Restore,"TINY BOLT (HK) CO., LIMITED",Graphics & Design,top-free,6027,37,2026-12-10,2026-12-11,2026-12-12,
@@ -71,7 +75,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6811016242,Poly ai characters,Erica Johnson,Entertainment,top-free,6016,30,2026-12-08,2026-12-10,2026-12-11,
 472208016,酷狗音乐 - 就是歌多,"Guangzhou KuGou Technology CO. , LTD",Music,top-grossing,6011,34,2026-12-02,2026-12-10,2026-12-11,
 6450056211,Sheru Bhai Aura : Royal City,Shazia Iram,Games,top-free,7014,40,2026-11-29,2026-12-10,2026-12-11,2026-12-16
-571863178,AudioStretch,Cognosonic Pte Ltd,Music,top-paid,6011,47,2026-12-05,2026-12-10,2026-12-11,
+571863178,AudioStretch,Cognosonic Pte Ltd,Music,top-paid,6011,47,2026-12-05,2026-12-10,2026-12-11,2026-12-16
 6758563145,HotDrama - Dramas & Reels,SKYWORK AI PTE LTD,Entertainment,top-grossing,6016,57,2026-12-08,2026-12-10,2026-12-11,
 333281684,Tarot of Marseille,TELEMAQUE,Lifestyle,top-paid,6012,58,2026-12-08,2026-12-10,2026-12-11,
 6786329673,Sheru Bhai: Drifting Wheels,Muhammad Waqas Anwar,Games,top-free,7014,58,2026-12-06,2026-12-10,2026-12-11,

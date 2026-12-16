@@ -1,7 +1,15 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
+6744272615,Alpine Quest: Tactical GPS Pro,Ivan Blajic,Navigation,top-grossing,6010,2,2026-12-15,2026-12-16,,
+335029050,Catan Classic,USM,Games,top-paid,7004,12,2026-12-15,2026-12-16,,
 369626098,Remoter VNC - Remote Desktop,Remoter Labs LLC,Productivity,top-paid,6007,23,2026-12-14,2026-12-16,,
+1439557158,빼기 : 국내 최대 대형 폐기물 간편 처리 플랫폼,(주) 같다,Lifestyle,top-free,6012,38,2026-12-15,2026-12-16,,
+6755321394,매일 지식 - 실시간 트리비아 대결,Yusuf Seyrek,Games,top-grossing,7018,38,2026-12-13,2026-12-16,,
+6755456312,AI러버 - AI 캐릭터 채팅,AI Lover Inc.,Lifestyle,top-grossing,6012,44,2026-12-15,2026-12-16,,
+6474233312,Kimi,Moonshot AI,Productivity,top-grossing,6007,47,2026-12-15,2026-12-16,,
+6476502171,Chatbot AI - 스마트 검색 봇,Codespace Dijital Hizmetler Anonim Şirketi,Productivity,top-grossing,6007,65,2026-12-13,2026-12-16,,
 6816912772,Geode Mods,NATHAN BAILEY,News,top-free,6009,71,2026-12-15,2026-12-16,,
 6746432948,Locator360 - 전화 위치,CODEPILOT YAZILIM TICARET LIMITED SIRKETI,Utilities,top-grossing,6002,72,2026-12-03,2026-12-16,,
+6795851016,Waha - Masks & Chat,Vanya Myret,Social Networking,top-grossing,6005,99,2026-12-13,2026-12-16,,
 6838001838,ServiceQuill,Silvia Manfrin,Utilities,top-free,6002,6,2026-11-29,2026-12-15,2026-12-16,
 1439422081,날씨 : 일기 예보 Pro,Hong Nguyen,Weather,top-paid,6001,17,2026-12-14,2026-12-15,2026-12-16,
 1449389566,Volcanoes & Earthquakes,Tom Pfeiffer,Weather,top-grossing,6001,30,2026-12-14,2026-12-15,2026-12-16,
@@ -51,7 +59,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6755608044,LocalDevVPN,Coxson Engineering LLC,Developer Tools,top-free,6026,5,2026-12-08,2026-12-10,2026-12-11,
 6670231909,SMS 인증 - 가상 SMS 번호,Appsterra,Developer Tools,top-grossing,6026,6,2026-12-08,2026-12-10,2026-12-11,
 952156811,천일문 기본 베이직 1001 SENTENCES 3.0,CEDU Inc.,Education,top-paid,6017,6,2026-12-08,2026-12-10,2026-12-11,
-571863178,AudioStretch,Cognosonic Pte Ltd,Music,top-paid,6011,18,2026-12-08,2026-12-10,2026-12-11,
+571863178,AudioStretch,Cognosonic Pte Ltd,Music,top-paid,6011,18,2026-12-08,2026-12-10,2026-12-11,2026-12-16
 6738534883,Console Remote,莼乾 沈,Entertainment,top-paid,6016,19,2026-11-24,2026-12-10,2026-12-11,2026-12-12
 472208016,酷狗音乐 - 就是歌多,"Guangzhou KuGou Technology CO. , LTD",Music,top-grossing,6011,21,2026-12-02,2026-12-10,2026-12-11,
 673277275,My Cards Pro - Wallet,Raffaele Di Marzo,Shopping,top-paid,6024,26,2026-12-08,2026-12-10,2026-12-11,
@@ -211,7 +219,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6742131633,D-Sports,"Douzone Bizon Co.,Ltd.",Sports,top-free,6004,79,2026-11-07,2026-11-19,2026-11-20,
 6758005480,Pyroid,TERMUX LIMITED LIABILITY COMPANY,Developer Tools,top-free,6026,81,2026-11-08,2026-11-19,2026-11-20,
 6736387040,I POSTURE : AI 체형분석 & 솔루션,chulwon Kim,Health & Fitness,top-grossing,6013,92,2026-11-05,2026-11-19,2026-11-20,
-6829945332,e1000 문학,CoCO SWING,Education,top-paid,6017,8,2026-11-13,2026-11-18,2026-11-19,
+6829945332,e1000 문학,CoCO SWING,Education,top-paid,6017,8,2026-11-13,2026-11-18,2026-11-19,2026-12-16
 6736970537,iTranslator: AI Translate,Tung To Dinh,Reference,top-grossing,6006,10,2026-11-17,2026-11-18,2026-11-19,
 6827959718,e1000 화학,CoCO SWING,Education,top-paid,6017,18,2026-11-15,2026-11-18,2026-11-19,
 1575194801,"Scan Shot: 문서, 사진 및 신분증 스캐너 어플",Scanner App PDF Tool,Business,top-grossing,6000,19,2026-11-17,2026-11-18,2026-11-19,

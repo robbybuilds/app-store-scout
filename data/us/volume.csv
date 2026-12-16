@@ -31,4 +31,5 @@ rpg,rpg app,170,10.4,0.17,best mobile rpg games:3600; mobile rpg:1600; best rpg 
 ssh,ssh app,260,0,0.01,ssh client:1900; secure shell client windows:1900; ssh windows client:1900,2026-12-05
 stock,stock app,18100,10.8,0.67,app stocks:60500; stock apps:18100; stocks app:18100,2026-11-02
 translate,translate app,301000,2.48,0.6,translation app:301000; translation apps:301000; free translation app:9900,2026-11-17
+translator,translator app,301000,2.89,0.58,translate app:301000; translation app:301000; translation apps:301000,2026-12-16
 video generator,video generator app,30,3.8,0.7,ai video generator:165000; ai video maker:18100; videos ai:18100,2026-11-02

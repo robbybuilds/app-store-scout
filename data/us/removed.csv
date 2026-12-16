@@ -1,7 +1,12 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
+335029050,Catan Classic,USM,Games,top-paid,7004,3,2026-12-15,2026-12-16,,
+648668184,Happy Wheels,Jim Bonacci,Games,top-free,7013,26,2026-12-15,2026-12-16,,
 6827696059,Club Cassette,Paul Cribb,Music,top-paid,6011,38,2026-12-15,2026-12-16,,
 369626098,Remoter VNC - Remote Desktop,Remoter Labs LLC,Productivity,top-paid,6007,46,2026-12-06,2026-12-16,,
+6817681776,Brvada Weather Captain,Matthew Wheeler,Weather,top-free,6001,63,2026-12-15,2026-12-16,,
+6844247263,Monkey: Talk with Friends,GILES ASQUITH,Utilities,top-free,6002,74,2026-12-15,2026-12-16,,
 6832022710,Skyclimb: Daily trivia & quiz,Fintan Keenan,Games,top-grossing,7018,80,2026-12-02,2026-12-16,,
+6474233312,Kimi - Your Personal AI Agent,Moonshot AI,Productivity,top-grossing,6007,83,2026-12-15,2026-12-16,,
 6743198562,Mystical Graffiti Forest,DAYLEN DIAZ,Games,top-free,7002,87,2026-12-14,2026-12-16,,
 6811053079,Same Day Cash Advance - Borrow,C S JOHNSON CONSULTING LTD,Business,top-paid,6000,3,2026-12-08,2026-12-15,2026-12-16,
 6812700351,Quiet Lab: DJ Beat Maker,SYNAPPS AI LTD,Games,top-grossing,7011,47,2026-12-14,2026-12-15,2026-12-16,
@@ -58,7 +63,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6757914159,Cash Advance by Money Lend,Money Lend Express LLC,Finance,top-free,6015,18,2026-12-08,2026-12-10,2026-12-11,
 6451044832,X-Vein,YEHONATAN YAACOV MARZIANO,Medical,top-paid,6020,20,2026-12-05,2026-12-10,2026-12-11,
 6757406313,OpenCode Mobile App,Rodrigo Mendoza,Developer Tools,top-free,6026,27,2026-12-05,2026-12-10,2026-12-11,
-571863178,AudioStretch,Cognosonic Pte Ltd,Music,top-paid,6011,35,2026-12-08,2026-12-10,2026-12-11,
+571863178,AudioStretch,Cognosonic Pte Ltd,Music,top-paid,6011,35,2026-12-08,2026-12-10,2026-12-11,2026-12-16
 6828761784,Quick Cash Advance - Zarli App,VINCITA FINANCIAL LLC,Finance,top-free,6015,37,2026-12-08,2026-12-10,2026-12-11,
 6811016242,Poly ai characters,Erica Johnson,Entertainment,top-free,6016,42,2026-12-08,2026-12-10,2026-12-11,
 6758563145,HotDrama - Dramas & Reels,SKYWORK AI PTE LTD,Entertainment,top-grossing,6016,59,2026-12-08,2026-12-10,2026-12-11,
