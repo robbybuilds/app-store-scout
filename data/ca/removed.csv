@@ -1,12 +1,15 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-335029050,Catan Classic,USM,Games,top-paid,7004,2,2026-12-15,2026-12-16,,
-648668184,Happy Wheels,Jim Bonacci,Games,top-free,7013,19,2026-12-15,2026-12-16,,
-6743198562,Mystical Graffiti Forest,DAYLEN DIAZ,Games,top-free,7002,53,2026-12-15,2026-12-16,,
-6474233312,Kimi - Your Personal AI Agent,Moonshot AI,Productivity,top-grossing,6007,58,2026-12-15,2026-12-16,,
-6809753935,Tivimate - IPTV & M3U Player,Anna Mathew,Reference,top-grossing,6006,60,2026-12-15,2026-12-16,,
-6816912772,Geode Mods,NATHAN BAILEY,News,top-free,6009,63,2026-12-15,2026-12-16,,
-6832022710,Skyclimb: Daily trivia & quiz,Fintan Keenan,Games,top-free,7018,88,2026-12-10,2026-12-16,,
-6812665207,Street View - For Google Maps,Kateryna Dmytryshyna,Travel,top-grossing,6003,89,2026-12-08,2026-12-16,,
+6781126648,Peach: Video & Chat & Dance,TARHAN KAYA ORME KUMASCILIK SANAYI TICARET LIMITED SIRKETI,Entertainment,top-grossing,6016,52,2026-12-14,2026-12-17,,
+755998890,Dog Decoder,jill breitner,Education,top-paid,6017,68,2026-12-11,2026-12-17,,
+6781839283,AI Video Heegsfilm: GPX,Ana Horvat,Graphics & Design,top-grossing,6027,69,2026-12-04,2026-12-17,,
+335029050,Catan Classic,USM,Games,top-paid,7004,2,2026-12-15,2026-12-16,2026-12-17,
+648668184,Happy Wheels,Jim Bonacci,Games,top-free,7013,19,2026-12-15,2026-12-16,2026-12-17,
+6743198562,Mystical Graffiti Forest,DAYLEN DIAZ,Games,top-free,7002,53,2026-12-15,2026-12-16,2026-12-17,
+6474233312,Kimi - Your Personal AI Agent,Moonshot AI,Productivity,top-grossing,6007,58,2026-12-15,2026-12-16,2026-12-17,
+6809753935,Tivimate - IPTV & M3U Player,Anna Mathew,Reference,top-grossing,6006,60,2026-12-15,2026-12-16,2026-12-17,
+6816912772,Geode Mods,NATHAN BAILEY,News,top-free,6009,63,2026-12-15,2026-12-16,2026-12-17,
+6832022710,Skyclimb: Daily trivia & quiz,Fintan Keenan,Games,top-free,7018,88,2026-12-10,2026-12-16,2026-12-17,
+6812665207,Street View - For Google Maps,Kateryna Dmytryshyna,Travel,top-grossing,6003,89,2026-12-08,2026-12-16,2026-12-17,
 6795359146,Candy: Live Stream & Videos,TALK N TECH STEVENAGE LTD,Social Networking,top-grossing,6005,21,2026-12-14,2026-12-15,2026-12-16,
 6812700351,Quiet Lab: DJ Beat Maker,SYNAPPS AI LTD,Games,top-grossing,7011,28,2026-12-14,2026-12-15,2026-12-16,
 1174039276,MultiCraft — Build and Mine!,MultiCraft Studio,Games,top-free,7002,70,2026-12-06,2026-12-15,2026-12-16,
@@ -288,7 +291,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 363360636,Ship Finder,pinkfroot limited,Navigation,top-paid,6010,16,2026-11-09,2026-11-11,2026-11-12,
 6826566330,OmTV daily video,Aditya Permana,Lifestyle,top-free,6012,17,2026-11-09,2026-11-11,2026-11-12,
 6780737118,LiiDramaShort,"Van Arsdale Air Service, L.L.C.",Entertainment,top-free,6016,20,2026-11-03,2026-11-11,2026-11-12,
-543527679,Grade 9 Math & Science,Prachi Pimpalkhare,Education,top-paid,6017,22,2026-11-08,2026-11-11,2026-11-12,
+543527679,Grade 9 Math & Science,Prachi Pimpalkhare,Education,top-paid,6017,22,2026-11-08,2026-11-11,2026-11-12,2026-12-17
 6751758854,Basketball Sim: Dynasty GM,"NT2 Gaming, LLC",Games,top-paid,7016,24,2026-11-05,2026-11-11,2026-11-12,
 6557037934,DTR,Travis Black,Productivity,top-paid,6007,26,2026-11-08,2026-11-11,2026-11-12,2026-11-19
 6444320997,SvgTrace Classic,SvgTrace,Graphics & Design,top-paid,6027,27,2026-11-08,2026-11-11,2026-11-12,2026-11-13
