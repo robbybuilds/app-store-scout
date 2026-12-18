@@ -1,0 +1,101 @@
+date,term,position,app_id,name,publisher,rating_count,released_at
+2026-12-18,recipe,1,1593779280,ReciMe: Recipes & Meal Planner,ReciMe Pty Ltd,354771,2021-11-12
+2026-12-18,recipe,2,1217456898,"Tasty: Recipes, Cooking Videos",BuzzFeed,433067,2017-07-27
+2026-12-18,recipe,3,974683711,Recipe Keeper,Tudorspan Limited,32021,2015-04-02
+2026-12-18,recipe,4,911422904,NYT Cooking: Quick Tasty Meals,The New York Times Company,553222,2014-09-17
+2026-12-18,recipe,5,312101965,Bon Appétit: Recipes & Cooking,Advance Magazine Publishers Inc.,99368,2009-04-24
+2026-12-18,recipe,6,1433840494,RecipeBox - Save Your Recipes!,"RecipeBox, LLC",14108,2018-11-13
+2026-12-18,recipe,7,1477747816,SuperCook Recipe By Ingredient,AMR Systems LLC,21939,2019-09-25
+2026-12-18,recipe,8,1303222868,Paprika Recipe Manager 4,Hindsight Labs LLC,54957,2017-11-15
+2026-12-18,recipe,9,1610039604,Simply Recipes for iOS,Christian Stevenson,81,2022-03-08
+2026-12-18,recipe,10,771068291,Kitchen Stories Easy Recipes,AJNS New Media,22772,2014-02-11
+2026-12-18,novel,1,6446470442,Novelmates-Best Stories&Novels,HK IReader Technology Limited,4599,2023-03-30
+2026-12-18,novel,2,6801094167,NovelO - Read Books & Novels,Kynix Group Limited,194,2026-08-24
+2026-12-18,novel,3,1503128132,"GoodNovel - Booktok, Stories",SINGAPORE NEW READING TECHNOLOGY PTE. LTD.,241149,2020-04-23
+2026-12-18,novel,4,1234939196,WebNovel - Read Novels & Manga,Cloudary Holdings Limited,48969,2017-05-16
+2026-12-18,novel,5,1627205148,NovelFlow-Unlimited Books,RNOVEL PTE. LTD.,12155,2022-06-06
+2026-12-18,novel,6,1437708163,NovelReader - World of Novels,Bui Vu,4189,2018-11-15
+2026-12-18,novel,7,306310789,Wattpad - Read & Write Stories,Wattpad Corp,705876,2009-03-08
+2026-12-18,novel,8,1421091911,Dreame - Read Best Romance,STARY PTE. LTD.,170589,2018-08-13
+2026-12-18,novel,9,1380362212,Galatea: Audio Stories & Books,Inkitt,309532,2018-05-14
+2026-12-18,novel,10,1600844711,MegaNovel - fiction & webtoon,SINGAPORE NEW READING TECHNOLOGY PTE. LTD.,13233,2022-01-12
+2026-12-18,meal planner,1,6777471316,mise - meal planner,TEGS LABS LTD,7134,2026-06-10
+2026-12-18,meal planner,2,6460821436,Meal Planner & Weekly Menu,Raquel Martinez Figueirido,1761,2023-08-11
+2026-12-18,meal planner,3,6769601354,TapCook: Budget Meal Plans,TestMaxx,10297,2026-07-17
+2026-12-18,meal planner,4,1249805978,MealPrepPro Planner & Recipes,Nibble Apps Ltd,12255,2017-08-03
+2026-12-18,meal planner,5,1593779280,ReciMe: Recipes & Meal Planner,ReciMe Pty Ltd,354487,2021-11-12
+2026-12-18,meal planner,6,1612213187,Daily Meal Planner,Futasaji LLC,1885,2022-03-26
+2026-12-18,meal planner,7,6832735533,PrepUp: Meal Prep Planner,Scona Diresa,0,2026-11-11
+2026-12-18,meal planner,8,575756462,eMeals - Healthy Meal Plans,"eMeals, Inc.",52860,2013-04-16
+2026-12-18,meal planner,9,981637806,Eat This Much - Meal Planner,Eat This Much Inc.,22223,2015-06-15
+2026-12-18,meal planner,10,6815107888,nomi - meal planner & recipes,Christian Sugianto,160,2026-10-18
+2026-12-18,flight,1,382233851,Flightradar24 | Flight Tracker,Flightradar24 AB,694725,2010-07-21
+2026-12-18,flight,2,1358823008,Flighty – Live Flight Tracker,Flighty LLC,168442,2019-08-19
+2026-12-18,flight,3,316793974,FlightAware Flight Tracker,FlightAware,398751,2009-06-04
+2026-12-18,flight,4,415458524,Skyscanner Flights & Travel,Skyscanner,505882,2011-02-17
+2026-12-18,flight,5,904052407,"Hopper: Flights, Hotels & Cars",Hopper,1233436,2015-01-28
+2026-12-18,flight,6,427916203,"Expedia: Hotels, Flights, Cars","Expedia, Inc.",6064869,2011-04-07
+2026-12-18,flight,7,344542975,Southwest Airlines: Travel App,Southwest Airlines Co.,7323543,2009-12-18
+2026-12-18,flight,8,382698565,American Airlines,American Airlines,1886152,2010-07-26
+2026-12-18,flight,9,449945214,United Airlines,United Airlines,8552674,2011-07-20
+2026-12-18,flight,10,388491656,Fly Delta,"Delta Air Lines, Inc.",7002929,2010-09-01
+2026-12-18,merge,1,1643509748,Merge Cooking®,Happibits,53820,2022-09-19
+2026-12-18,merge,2,1484442152,Merge Mansion: Mystery Story,Metacore Games Oy,204895,2020-09-16
+2026-12-18,merge,3,1521236603,Travel Town - Merge Adventure,Moon Active,198175,2021-02-12
+2026-12-18,merge,4,1208952944,Merge Dragons!,Gram Games,423470,2017-06-28
+2026-12-18,merge,5,6503603603,Mystery Town: Merge Games,Cedar Games Studio,21789,2024-10-18
+2026-12-18,merge,6,6755455500,Hollywood Merge,VoyagerOne,58822,2026-02-27
+2026-12-18,merge,7,6618142292,Flambé®: Merge and Cook,Microfun Limited,16887,2025-05-08
+2026-12-18,merge,8,1623318294,Gossip Harbor®: Merge & Story,Microfun Limited,221121,2022-07-07
+2026-12-18,merge,9,6471045672,Tasty Travels: Merge Game,Century Games Pte. Ltd.,68266,2024-04-11
+2026-12-18,merge,10,6443755785,Seaside Escape®: Merge & Story,Microfun Limited,32282,2022-11-24
+2026-12-18,party,1,1484143447,Sporcle Party: Social Trivia,"Sporcle, Inc",3036,2020-04-11
+2026-12-18,party,2,1662982304,Partiful: Party Invite Maker,Partiful,309275,2023-08-21
+2026-12-18,party,3,1571242274,"Party Star -Live, Chat & Games",GUMDROP ENTERTAINMENT PTE. LTD.,1780,2021-07-18
+2026-12-18,party,4,6478331791,School Party Craft,Candy Room Games & RabbitCo Limited,9329,2024-03-28
+2026-12-18,party,5,6813545317,Mimic Party !,FoliesAPP,2862,2026-10-12
+2026-12-18,party,6,1467762267,Stickman Party: 4 Player Games,Maxim Krivokonev,42519,2019-08-01
+2026-12-18,party,7,1556928106,Posh – Create & Find Events,Posh Group Inc.,62766,2021-03-31
+2026-12-18,party,8,6760628245,Scene App: Parties & Tickets,sahid Bangura,17,2026-03-25
+2026-12-18,party,9,1433495524,Batch: Let’s Party,The Bach LLC,21928,2018-12-10
+2026-12-18,party,10,6738647276,Wooden Block - Party Game,Baoyong Ltd,47140,2024-11-27
+2026-12-18,forecast,1,6742382846,Budget Calendar | Forecast,Rainier Paige Dirawatun,25,2025-03-10
+2026-12-18,forecast,2,295646461,The Weather Channel - Radar,The Weather Channel Interactive,6201333,2008-11-09
+2026-12-18,forecast,3,1069513131,Weather,Apple,1899856,2016-05-10
+2026-12-18,forecast,4,300048137,AccuWeather: Weather Forecast,"AccuWeather International, Inc.",1496115,2008-12-22
+2026-12-18,forecast,5,322439990,MyRadar Accurate Weather Radar,"Aviation Data Systems, Inc",1088712,2009-07-17
+2026-12-18,forecast,6,749133753,Clime: NOAA Weather Radar Live,Mosaic S.r.l.,1059152,2013-11-25
+2026-12-18,forecast,7,281940292,WeatherBug: Weather Forecast,WeatherBug,2200222,2019-02-07
+2026-12-18,forecast,8,525994479,Foreca Weather & Radar,Foreca Oy,5156,2012-05-29
+2026-12-18,forecast,9,1031653653,What The Forecast?!!,"Affiliated Apps, LLC",11020,2015-11-03
+2026-12-18,forecast,10,749083919,Weather Live° - Local Forecast,Mosaic S.r.l.,401038,2013-11-26
+2026-12-18,radar,1,322439990,MyRadar Accurate Weather Radar,"Aviation Data Systems, Inc",1088712,2009-07-17
+2026-12-18,radar,2,382233851,Flightradar24 | Flight Tracker,Flightradar24 AB,694969,2010-07-21
+2026-12-18,radar,3,295646461,The Weather Channel - Radar,The Weather Channel Interactive,6201333,2008-11-09
+2026-12-18,radar,4,749133753,Clime: NOAA Weather Radar Live,Mosaic S.r.l.,1059152,2013-11-25
+2026-12-18,radar,5,1099797635,Radarbot: GPS Speed Cameras,Iteration Mobile S.L,97059,2016-09-04
+2026-12-18,radar,6,1216396545,Storm Radar: Weather Tracker,The Weather Channel Interactive,142744,2017-06-15
+2026-12-18,radar,7,288419283,RadarScope,"Base Velocity, LLC",2829,2019-02-12
+2026-12-18,radar,8,649264704,Weather Radar - NOAA Channel,Impala Studios,252775,2013-06-11
+2026-12-18,radar,9,1075599309,Police Scanner: Crime Radar,Sepia Software LLC,28542,2016-01-26
+2026-12-18,radar,10,458225159,Weather Hi-Def Radar Forecast,"Maple Media Apps, LLC",76710,2011-09-01
+2026-12-18,drama,1,6445905219,DramaBox - Stream Drama Shorts,STORYMATRIX PTE. LTD.,918396,2023-04-18
+2026-12-18,drama,2,6670430706,DramaWave - Dramas & Reels,SKYWORK AI PTE LTD,225130,2024-09-23
+2026-12-18,drama,3,1636235979,ReelShort - Stream Drama & TV,NewLeaf Publishing,547113,2022-08-24
+2026-12-18,drama,4,6504849169,NetShort - Popular Dramas & TV,NETSTORY PTE. LTD.,283633,2024-07-12
+2026-12-18,drama,5,6768240254,FreeDrama: Watch Short Stories,Kuku Technologies Limited,56996,2026-06-14
+2026-12-18,drama,6,6754134922,PineDrama - Short Dramas,TikTok Ltd.,288016,2025-12-23
+2026-12-18,drama,7,6498713494,My Drama - Stream Short Dramas,Holy Water Limited,56178,2024-05-09
+2026-12-18,drama,8,6448176203,GoodShort - Short Dramas Hub,SINGAPORE NEW READING TECHNOLOGY PTE. LTD.,548255,2023-06-12
+2026-12-18,drama,9,6776180188,MultiShorts,Mu Shahil A Rashid,6417,2026-06-03
+2026-12-18,drama,10,6464002625,ShortMax - Short Dramas & TV,SHORTTV LIMITED,183529,2023-09-11
+2026-12-18,bible,1,282935706,Bible,Life.Church,13948843,2019-02-12
+2026-12-18,bible,2,6448849666,Bible Chat: Daily Devotional,Book Vitals Inc.,382794,2023-05-11
+2026-12-18,bible,3,1357464684,Bible - Daily Bible Verse KJV,Ozion,501066,2018-04-22
+2026-12-18,bible,4,391514185,K.J.V. Holy Bible,ThoughtFul,509531,2010-09-21
+2026-12-18,bible,5,1255711035,#Bible - Verse of the Day,Godward LLC,395096,2017-10-21
+2026-12-18,bible,6,6479348235,Bible For Women.,PANDAS OF CARIBBEAN LIMITED,294864,2024-03-26
+2026-12-18,bible,7,1447879414,Bible for Women & Daily Study,Nataliia Shukalovich,118847,2019-01-01
+2026-12-18,bible,8,1472850697,Bible Offline - KJV Holy Bible,PANDAS OF CARIBBEAN LIMITED,147932,2019-07-29
+2026-12-18,bible,9,6503387382,Haven - Bible Chat,E12 Holdings,151519,2024-06-03
+2026-12-18,bible,10,365547505,Blue Letter Bible,Blue Letter Bible,369644,2010-05-17
