@@ -1,13 +1,30 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-602989060,Dark Sky Meter,DDQ,Utilities,top-paid,6002,21,2026-12-14,2026-12-20,,
-1472184189,The White Door,Second Maze,Games,top-paid,7012,6,2026-12-18,2026-12-19,2026-12-20,
+6839505419,Road Of The Dead 1,Du Nguyen Viet,Games,top-paid,7013,13,2026-12-20,2026-12-21,,
+317642402,Teletext - TextTV,oxorr,News,top-paid,6009,15,2026-12-20,2026-12-21,,
+6761294504,Deficit - Calorie Counter,Evgenii Bykov,Health & Fitness,top-paid,6013,15,2026-12-20,2026-12-21,,
+6774624118,Tales on the Tyne,Wild In Art Ltd.,Graphics & Design,top-paid,6027,20,2026-12-20,2026-12-21,,
+6838781101,Coin of Echoes,PIOTR BKIEWICZ,Games,top-free,7002,31,2026-12-20,2026-12-21,,
+344172578,WiThrottle,Beth Hoffman,Utilities,top-paid,6002,32,2026-12-17,2026-12-21,,
+6738488635,Spooky Beats Maker: Horror Mix,Getsmart LLC,Games,top-free,7011,35,2026-12-20,2026-12-21,,
+6508168951,Light Wars AR: Laser Tag Party,Sunbird Creative Labs LLC,Games,top-grossing,7009,36,2026-12-20,2026-12-21,,
+308966633,Absolute Radio,Bauer Media,Music,top-grossing,6011,51,2026-12-20,2026-12-21,,
+492488712,VideoGrade,Fidel Lainez,Photo & Video,top-paid,6008,57,2026-12-14,2026-12-21,,
+6822018943,Amazonia Rush,Catarina Barros,Games,top-free,7001,58,2026-12-20,2026-12-21,,
+6805832069,KSHL Market Predictors,VIGOL,Book,top-free,6018,68,2026-12-20,2026-12-21,,
+6745003625,Cute Monster Band,8 Sport,Games,top-free,7011,77,2026-12-18,2026-12-21,,
+1326075156,Manus - Hand reference for art,Tomi Nevalainen,Graphics & Design,top-paid,6027,80,2026-12-20,2026-12-21,,
+6464588440,Vialattea Ski,Sestrieres Spa,Sports,top-free,6004,84,2026-12-20,2026-12-21,,
+776190893,Sleep Bug Kids,Arnt-Henning Moberg,Games,top-paid,7011,85,2026-12-20,2026-12-21,,
+614957232,Driftkhana,RUMBL Media,Games,top-paid,7013,90,2026-12-20,2026-12-21,,
+602989060,Dark Sky Meter,DDQ,Utilities,top-paid,6002,21,2026-12-14,2026-12-20,2026-12-21,
+1472184189,The White Door,Second Maze,Games,top-paid,7012,6,2026-12-18,2026-12-19,2026-12-20,2026-12-21
 6740988030,Fai: Free AI Meme Generator,Khyati Khandelwal,Graphics & Design,top-paid,6027,12,2026-12-18,2026-12-19,2026-12-20,
-6740814979,Follow the meaning,Second Maze,Games,top-paid,7012,13,2026-12-18,2026-12-19,2026-12-20,
+6740814979,Follow the meaning,Second Maze,Games,top-paid,7012,13,2026-12-18,2026-12-19,2026-12-20,2026-12-21
 6751993119,Cocco - Community & Group Chat,Trixie Olivera,Social Networking,top-grossing,6005,31,2026-12-16,2026-12-19,2026-12-20,
 6777955485,Echo - Community&Share,欣欣 黄,Travel,top-grossing,6003,41,2026-12-18,2026-12-19,2026-12-20,
 6835418853,CHAY AI: AI Character Chat,Orest Kvas,Entertainment,top-free,6016,41,2026-12-18,2026-12-19,2026-12-20,
 6802106774,Chillio,Miami Logic,Productivity,top-paid,6007,42,2026-12-17,2026-12-19,2026-12-20,
-1529462789,Milo and the Magpies,Second Maze,Games,top-paid,7012,56,2026-12-18,2026-12-19,2026-12-20,
+1529462789,Milo and the Magpies,Second Maze,Games,top-paid,7012,56,2026-12-18,2026-12-19,2026-12-20,2026-12-21
 6808716650,Voice Mimic Party,Quynh Ta,Games,top-free,7011,75,2026-12-13,2026-12-19,2026-12-20,
 6828398456,Pinora.,RUNA TECH SOLUTIONS S.R.L.,Travel,top-grossing,6003,89,2026-12-13,2026-12-19,2026-12-20,
 6739144001,Card Counting App,Cleto May,Games,top-paid,7006,98,2026-12-18,2026-12-19,2026-12-20,
@@ -20,7 +37,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6795931090,Testi Driving Cancellations,James Stephens,Education,top-grossing,6017,33,2026-12-17,2026-12-18,2026-12-19,
 6842275182,Letrue,Kaden Kiser,Book,top-free,6018,36,2026-12-17,2026-12-18,2026-12-19,
 6832894997,Vistal,Clara Mercier,Education,top-free,6017,47,2026-12-15,2026-12-18,2026-12-19,
-1068808996,Pixel Car Racer,"STUDIO FURUKAWA, LLC",Games,top-free,7013,55,2026-12-17,2026-12-18,2026-12-19,
+1068808996,Pixel Car Racer,"STUDIO FURUKAWA, LLC",Games,top-free,7013,55,2026-12-17,2026-12-18,2026-12-19,2026-12-21
 6739668223,3DMockups - Clothes Designer,Endder Sabino,Graphics & Design,top-grossing,6027,63,2026-12-17,2026-12-18,2026-12-19,
 689030690,Wonder Polls: Question Everything!,Wonder Polls LLC,Games,top-paid,7018,65,2026-12-17,2026-12-18,2026-12-19,
 6841502734,Umingle : Video Chat Skits,Manan Solanki,Reference,top-free,6006,69,2026-12-17,2026-12-18,2026-12-19,
@@ -130,7 +147,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6827382761,Picora: Grid Editor & AI Photo,Edgar Bramwell Wexford,Photo & Video,top-free,6008,74,2026-12-05,2026-12-08,2026-12-10,
 6839599749,Foldra.,Patti SIA,Education,top-free,6017,85,2026-12-06,2026-12-08,2026-12-10,
 6759535975,earmarkIQ,EarmarkIQ Ltd,Finance,top-grossing,6015,70,2026-12-04,2026-12-06,2026-12-08,
-1450718618,ナイト・アンド・ドラゴン２：狂乱の時代,Chiori Nakagawa,Games,top-paid,7003,19,2026-12-04,2026-12-05,2026-12-06,
+1450718618,ナイト・アンド・ドラゴン２：狂乱の時代,Chiori Nakagawa,Games,top-paid,7003,19,2026-12-04,2026-12-05,2026-12-06,2026-12-21
 6738026699,RSS-Filter – News Feed Reader,Volker Koch,News,top-paid,6009,89,2026-12-04,2026-12-05,2026-12-06,
 6829859573,Spisom Bena,Luther Arnold,Graphics & Design,top-free,6027,91,2026-12-03,2026-12-05,2026-12-06,
 6828782668,Veylumi,Tripta Dixit,Graphics & Design,top-free,6027,94,2026-12-04,2026-12-05,2026-12-06,
@@ -177,7 +194,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6779721485,Character AI Chat & RPG: Lyra,"LyraVega Tech, Inc.",Entertainment,top-free,6016,98,2026-11-20,2026-12-01,2026-12-02,
 6754545011,Soluna-Across Time Chat&Video,Terra Forge Tech INC,Social Networking,top-free,6005,99,2026-11-19,2026-12-01,2026-12-02,
 6755925164,Chess Made Simple,Simon Lam (CA),Games,top-paid,7004,29,2026-11-17,2026-11-29,2026-12-01,
-1573352170,eMates,Unilink Technology Services,Social Networking,top-free,6005,78,2026-11-28,2026-11-29,2026-12-01,
+1573352170,eMates,Unilink Technology Services,Social Networking,top-free,6005,78,2026-11-28,2026-11-29,2026-12-01,2026-12-21
 6737745254,Richify AI Financial Wellbeing,Richify AI Inc.,Finance,top-grossing,6015,78,2026-11-25,2026-11-29,2026-12-01,
 6754247494,London Underground Planner,Ryan Muradyan,Navigation,top-free,6010,35,2026-11-27,2026-11-28,2026-11-29,2026-12-16
 1151579375,Watch Cam for Nest Cam,Marko Radakovic,Lifestyle,top-paid,6012,21,2026-11-26,2026-11-27,2026-11-28,

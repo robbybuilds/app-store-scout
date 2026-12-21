@@ -1,11 +1,32 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-6743132093,InstaScan: Instagram Profile,Malik Hamza Khalid,Social Networking,top-paid,6005,18,2026-12-06,2026-12-20,,
-602989060,Dark Sky Meter,DDQ,Utilities,top-paid,6002,74,2026-12-15,2026-12-20,,
+6756284032,Just Spices,Jessica Sturm,Food & Drink,top-paid,6023,11,2026-12-16,2026-12-21,,
+6508168951,Light Wars AR: Laser Tag Party,Sunbird Creative Labs LLC,Games,top-grossing,7009,15,2026-12-20,2026-12-21,,
+6839505419,Road Of The Dead 1,Du Nguyen Viet,Games,top-paid,7013,20,2026-12-18,2026-12-21,,
+6756393588,Spinopelvic Calc,Cristiano Menezes,Medical,top-paid,6020,23,2026-12-14,2026-12-21,,
+6786316806,Wildwood: Follow the Crows,Wild In Art Ltd.,Graphics & Design,top-paid,6027,23,2026-12-20,2026-12-21,,
+6816751917,Putty Buddy,Bad Assassin Games,Graphics & Design,top-paid,6027,25,2026-12-10,2026-12-21,,
+6738488635,Spooky Beats Maker: Horror Mix,Getsmart LLC,Games,top-free,7011,32,2026-12-20,2026-12-21,,
+1182969424,College BBALL Coach,David Zolnier,Games,top-paid,7016,45,2026-12-16,2026-12-21,,
+6760476803,HelloPass,Dustin Olsen,Business,top-paid,6000,46,2026-12-15,2026-12-21,,
+317642402,Teletext - TextTV,oxorr,News,top-paid,6009,48,2026-12-20,2026-12-21,,
+6761294504,Deficit - Calorie Counter,Evgenii Bykov,Health & Fitness,top-paid,6013,48,2026-12-11,2026-12-21,,
+6745003625,Cute Monster Band,8 Sport,Games,top-free,7011,50,2026-12-20,2026-12-21,,
+6737836078,Decibel: Sound Level dB,Possible Limited,Productivity,top-paid,6007,54,2026-12-14,2026-12-21,,
+1442509969,Eye Charts,zijian huang,Medical,top-paid,6020,58,2026-12-17,2026-12-21,,
+1582163347,Dynamic Flying Compulsories,Adam Mattacola,Games,top-paid,7016,64,2026-12-20,2026-12-21,,
+1072158444,iDStretch,Jon Harman,Photo & Video,top-paid,6008,71,2026-12-14,2026-12-21,,
+1533688509,Common App,The Common Application,Education,top-free,6017,72,2026-12-16,2026-12-21,,
+1165705517,Holy Rosary Audio Deluxe(Rosary and Divine Mercy),小芳 李,Reference,top-paid,6006,76,2026-11-10,2026-12-21,,
+6755875248,Deco My Tree: Christmas Notes,"Nexa Labs, LLC",Social Networking,top-free,6005,82,2026-12-20,2026-12-21,,
+776190893,Sleep Bug Kids,Arnt-Henning Moberg,Games,top-paid,7011,86,2026-12-20,2026-12-21,,
+6837625259,Mini Crazy Eights: Card Game,Super Duper,Games,top-paid,7005,96,2026-12-08,2026-12-21,,
+6743132093,InstaScan: Instagram Profile,Malik Hamza Khalid,Social Networking,top-paid,6005,18,2026-12-06,2026-12-20,2026-12-21,
+602989060,Dark Sky Meter,DDQ,Utilities,top-paid,6002,74,2026-12-15,2026-12-20,2026-12-21,
 6740988030,Fai: Free AI Meme Generator,Khyati Khandelwal,Graphics & Design,top-paid,6027,28,2026-12-14,2026-12-19,2026-12-20,
 6797476089,Allrecipe app ®,Prisha Boricha,Food & Drink,top-grossing,6023,44,2026-12-18,2026-12-19,2026-12-20,
-1472184189,The White Door,Second Maze,Games,top-paid,7012,46,2026-12-18,2026-12-19,2026-12-20,
+1472184189,The White Door,Second Maze,Games,top-paid,7012,46,2026-12-18,2026-12-19,2026-12-20,2026-12-21
 6838191437,SandFrame Photo Studio,Zachary Emery Eastwood,Graphics & Design,top-free,6027,51,2026-12-18,2026-12-19,2026-12-20,
-6740814979,Follow the meaning,Second Maze,Games,top-paid,7012,52,2026-12-18,2026-12-19,2026-12-20,
+6740814979,Follow the meaning,Second Maze,Games,top-paid,7012,52,2026-12-18,2026-12-19,2026-12-20,2026-12-21
 6802106774,Chillio,Miami Logic,Productivity,top-paid,6007,59,2026-12-11,2026-12-19,2026-12-20,
 928918285,Tangle Patterns Mega Pack,Maria Fernanda de Barros e Azevedo,Reference,top-paid,6006,67,2026-12-08,2026-12-19,2026-12-20,
 6828398456,Pinora.,RUNA TECH SOLUTIONS S.R.L.,Travel,top-grossing,6003,68,2026-12-15,2026-12-19,2026-12-20,
@@ -18,7 +39,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 372648912,MeetMe: Go Live & Meet People,The Meet Group Inc.,Social Networking,top-grossing,6005,46,2026-12-13,2026-12-18,2026-12-19,
 6807795826,Rush Align,Nikki Punzalan Quiambao,Entertainment,top-free,6016,56,2026-12-17,2026-12-18,2026-12-19,
 6770144186,Tenpai: Learn Riichi Mahjong,Oliver Jones,Games,top-paid,7004,59,2026-12-14,2026-12-18,2026-12-19,
-1068808996,Pixel Car Racer,"STUDIO FURUKAWA, LLC",Games,top-free,7013,64,2026-12-17,2026-12-18,2026-12-19,
+1068808996,Pixel Car Racer,"STUDIO FURUKAWA, LLC",Games,top-free,7013,64,2026-12-17,2026-12-18,2026-12-19,2026-12-21
 6845188784,Skiatlas - Grindelwald,Hippenschmitt,Travel,top-paid,6003,65,2026-12-12,2026-12-18,2026-12-19,
 6760459330,"Base44 IDE, AI Code Assistant",Merrick Larsen,Developer Tools,top-grossing,6026,66,2026-12-05,2026-12-18,2026-12-19,
 6739668223,3DMockups - Clothes Designer,Endder Sabino,Graphics & Design,top-grossing,6027,67,2026-12-17,2026-12-18,2026-12-19,
@@ -256,7 +277,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 1102613858,Thai National Lottery,Digital Vanilla,News,top-free,6009,93,2026-11-16,2026-11-18,2026-11-19,
 6759608396,Cash Advance – Quick Borrow,Liberis Sweden AB,Finance,top-free,6015,25,2026-11-16,2026-11-17,2026-11-18,
 6804464523,Pocket Publisher: For KDP,Dead Cool Apps,Business,top-paid,6000,31,2026-11-08,2026-11-17,2026-11-18,2026-11-28
-1079101633,SubMOA Pro,Haiyuan Wang,Sports,top-paid,6004,49,2026-11-04,2026-11-17,2026-11-18,
+1079101633,SubMOA Pro,Haiyuan Wang,Sports,top-paid,6004,49,2026-11-04,2026-11-17,2026-11-18,2026-12-21
 827247196,Diver's Log,HELM Coders LLC,Sports,top-paid,6004,54,2026-11-07,2026-11-17,2026-11-18,
 6766474583,Payday Cash Advance - Future,Future Cash Finance LLC,Finance,top-free,6015,80,2026-11-16,2026-11-17,2026-11-18,
 6795087671,Cash Advance - Speedy Cash,BESSERA d.o.o.,Lifestyle,top-free,6012,82,2026-11-16,2026-11-17,2026-11-18,
@@ -297,7 +318,6 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 1591826245,Miter Angle Calculator,Ronnie Hurst,Productivity,top-paid,6007,58,2026-11-07,2026-11-12,2026-11-13,2026-11-14
 6762637996,Keystone: Instant Cash Advance,Keystone Cash LLC,Finance,top-free,6015,71,2026-11-11,2026-11-12,2026-11-13,
 6806356603,Borrow Money – Tavro Advance,Tavro Advance LLC,Finance,top-free,6015,72,2026-11-11,2026-11-12,2026-11-13,
-1165705517,Holy Rosary Audio Deluxe(Rosary and Divine Mercy),小芳 李,Reference,top-paid,6006,76,2026-11-10,2026-11-12,2026-11-13,2026-11-20
 6739737107,Peptide Tracker Calculator,"Wild Monkey Labs, LLC",Health & Fitness,top-paid,6013,17,2026-11-07,2026-11-11,2026-11-12,
 363360636,Ship Finder,pinkfroot limited,Navigation,top-paid,6010,18,2026-11-09,2026-11-11,2026-11-12,
 659834227,Gay Older Men Chat,Laurand Osmeni,Social Networking,top-paid,6005,19,2026-11-10,2026-11-11,2026-11-12,

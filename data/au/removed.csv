@@ -1,8 +1,27 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
+1264769388,EoEbooks,Essentials of The Earth LLC,Health & Fitness,top-paid,6013,6,2026-12-20,2026-12-21,,
+6508168951,Light Wars AR: Laser Tag Party,Sunbird Creative Labs LLC,Games,top-grossing,7009,13,2026-12-20,2026-12-21,,
+6736947355,Slaps And Beans 2,Trinity Team srl,Games,top-paid,7009,14,2026-12-08,2026-12-21,,
+472926927,Speech Sounds on Cue (Aus Eng),Carol Bishop,Medical,top-paid,6020,25,2026-12-13,2026-12-21,,
+344172578,WiThrottle,Beth Hoffman,Utilities,top-paid,6002,29,2026-12-06,2026-12-21,,
+6754898870,Easy Sport Sub Tracking,Katie Cowling,Sports,top-paid,6004,29,2026-12-11,2026-12-21,,
+6805832069,KSHL Market Predictors,VIGOL,Book,top-free,6018,29,2026-12-20,2026-12-21,,
+317642402,Teletext - TextTV,oxorr,News,top-paid,6009,30,2026-12-20,2026-12-21,,
+6738488635,Spooky Beats Maker: Horror Mix,Getsmart LLC,Games,top-free,7011,36,2026-12-17,2026-12-21,,
+6756533719,Fizzy-Onomy,Ronald Feeney,Education,top-paid,6017,38,2026-12-18,2026-12-21,,
+948640592,Monster Phonics 2,Ingrid Connors,Education,top-paid,6017,45,2026-12-14,2026-12-21,,
+1571187848,rymdigare,Erik Sigth,Music,top-paid,6011,48,2026-12-16,2026-12-21,,
+1072158444,iDStretch,Jon Harman,Photo & Video,top-paid,6008,52,2026-12-11,2026-12-21,,
+614957232,Driftkhana,RUMBL Media,Games,top-paid,7013,58,2026-12-20,2026-12-21,,
+6759669719,LottoGo.com.au - Real Money,Annexio Australia PTY LTD,Games,top-free,7006,61,2026-12-20,2026-12-21,,
+6745003625,Cute Monster Band,8 Sport,Games,top-free,7011,69,2026-12-14,2026-12-21,,
+1326075156,Manus - Hand reference for art,Tomi Nevalainen,Graphics & Design,top-paid,6027,71,2026-12-20,2026-12-21,,
+776190893,Sleep Bug Kids,Arnt-Henning Moberg,Games,top-paid,7011,83,2026-12-20,2026-12-21,,
+6499583865,Music Tiles Ball 3D- Race Ball,Vivek Radadiya,Games,top-free,7011,96,2026-12-10,2026-12-21,,
 6759450224,Quickwin Casino Reels,Quickwin Entertainment LTD,Games,top-free,7006,18,2026-12-17,2026-12-19,2026-12-20,
 6761257785,VipLuck Casino Slots,VipLuck Entertainment LTD,Games,top-free,7006,21,2026-12-17,2026-12-19,2026-12-20,
-1472184189,The White Door,Second Maze,Games,top-paid,7012,23,2026-12-16,2026-12-19,2026-12-20,
-6740814979,Follow the meaning,Second Maze,Games,top-paid,7012,45,2026-12-14,2026-12-19,2026-12-20,
+1472184189,The White Door,Second Maze,Games,top-paid,7012,23,2026-12-16,2026-12-19,2026-12-20,2026-12-21
+6740814979,Follow the meaning,Second Maze,Games,top-paid,7012,45,2026-12-14,2026-12-19,2026-12-20,2026-12-21
 6761095183,Tipsy AI: Live Your Story,Freya AI,Lifestyle,top-grossing,6012,53,2026-12-18,2026-12-19,2026-12-20,
 6835418853,CHAY AI: AI Character Chat,Orest Kvas,Entertainment,top-free,6016,56,2026-12-18,2026-12-19,2026-12-20,
 1568920320,3D Fish Growing 2020,晓彤 蔡,Games,top-paid,7001,68,2026-12-06,2026-12-19,2026-12-20,
@@ -14,7 +33,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6807795826,Rush Align,Nikki Punzalan Quiambao,Entertainment,top-free,6016,25,2026-12-17,2026-12-18,2026-12-19,
 6841502734,Umingle : Video Chat Skits,Manan Solanki,Reference,top-free,6006,36,2026-12-17,2026-12-18,2026-12-19,
 689030690,Wonder Polls: Question Everything!,Wonder Polls LLC,Games,top-paid,7018,40,2026-12-17,2026-12-18,2026-12-19,
-1068808996,Pixel Car Racer,"STUDIO FURUKAWA, LLC",Games,top-free,7013,50,2026-12-17,2026-12-18,2026-12-19,
+1068808996,Pixel Car Racer,"STUDIO FURUKAWA, LLC",Games,top-free,7013,50,2026-12-17,2026-12-18,2026-12-19,2026-12-21
 6842275182,Letrue,Kaden Kiser,Book,top-free,6018,54,2026-12-17,2026-12-18,2026-12-19,
 6454721011,Studio Era,Madelaine Rascan,Health & Fitness,top-grossing,6013,56,2026-12-17,2026-12-18,2026-12-19,
 6747976865,Free PDF Scanner App for Doc,AMPLIFY VENTURES,Business,top-grossing,6000,61,2026-12-17,2026-12-18,2026-12-19,2026-12-20
@@ -288,7 +307,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6825445116,Chicken Record Wey,Elvira Akesson,Games,top-free,7002,75,2026-11-05,2026-11-18,2026-11-19,
 6761292387,MicLabs,NEXORA LABS PTE. LTD.,Utilities,top-grossing,6002,85,2026-11-06,2026-11-18,2026-11-19,
 6808734943,CrownICenter,ROGER PATEL,Entertainment,top-free,6016,95,2026-11-09,2026-11-18,2026-11-19,
-1079101633,SubMOA Pro,Haiyuan Wang,Sports,top-paid,6004,21,2026-11-16,2026-11-17,2026-11-18,
+1079101633,SubMOA Pro,Haiyuan Wang,Sports,top-paid,6004,21,2026-11-16,2026-11-17,2026-11-18,2026-12-21
 6754109896,SportzFy TV: Sports LiveScore,Rambhe Qahosha,Sports,top-free,6004,59,2026-11-14,2026-11-17,2026-11-18,
 852801905,マッチングアプリ タップル,"Tapple, Inc.",Social Networking,top-grossing,6005,89,2026-11-13,2026-11-17,2026-11-18,
 6831618502,Pretend Piano: Air Instruments,剑锋 梁,Music,top-paid,6011,1,2026-11-15,2026-11-16,2026-11-17,2026-11-19
