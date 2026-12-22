@@ -29,6 +29,7 @@ read,read app,12100,2.18,0.35,book app:33100; book apps:33100; books app:33100,2
 recipe,recipe app,6600,2.24,0.18,recipe apps:5400; recipes app:5400; apps for recipes:5400,2026-12-02
 recipe manager,recipe manager app,140,6.35,0.05,recipe app:6600; recipe apps:5400; recipes app:5400,2026-11-02
 rpg,rpg app,170,10.4,0.17,best mobile rpg games:3600; mobile rpg:1600; best rpg app:390,2026-12-13
+short drama,short drama app,1300,4.6,0.07,drama shorts:2900; short drama:2400; free short drama apps:260,2026-12-22
 ssh,ssh app,260,0,0.01,ssh client:1900; secure shell client windows:1900; ssh windows client:1900,2026-12-05
 stock,stock app,18100,10.8,0.67,app stocks:60500; stock apps:18100; stocks app:18100,2026-11-02
 translate,translate app,301000,2.48,0.6,translation app:301000; translation apps:301000; free translation app:9900,2026-11-17
