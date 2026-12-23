@@ -1,0 +1,101 @@
+date,term,position,app_id,name,publisher,rating_count,released_at
+2026-12-23,recipe,1,1593779280,ReciMe: Recipes & Meal Planner,ReciMe Pty Ltd,356661,2021-11-12
+2026-12-23,recipe,2,1217456898,"Tasty: Recipes, Cooking Videos",BuzzFeed,433070,2017-07-27
+2026-12-23,recipe,3,974683711,Recipe Keeper,Tudorspan Limited,32108,2015-04-02
+2026-12-23,recipe,4,911422904,NYT Cooking: Quick Tasty Meals,The New York Times Company,553596,2014-09-17
+2026-12-23,recipe,5,1433840494,RecipeBox - Save Your Recipes!,"RecipeBox, LLC",14121,2018-11-13
+2026-12-23,recipe,6,312101965,Bon Appétit: Recipes & Cooking,Advance Magazine Publishers Inc.,99371,2009-04-24
+2026-12-23,recipe,7,1303222868,Paprika Recipe Manager 4,Hindsight Labs LLC,55032,2017-11-15
+2026-12-23,recipe,8,1477747816,SuperCook Recipe By Ingredient,AMR Systems LLC,21947,2019-09-25
+2026-12-23,recipe,9,1610039604,Simply Recipes for iOS,Christian Stevenson,81,2022-03-08
+2026-12-23,recipe,10,771068291,Kitchen Stories Easy Recipes,AJNS New Media,22771,2014-02-11
+2026-12-23,meal,1,1612213187,Daily Meal Planner,Futasaji LLC,1889,2022-03-26
+2026-12-23,meal,2,575756462,eMeals - Healthy Meal Plans,"eMeals, Inc.",52863,2013-04-16
+2026-12-23,meal,3,970107419,HelloFresh: Meal Kit & Recipes,HelloFresh,219414,2015-07-27
+2026-12-23,meal,4,341232718,MyFitnessPal: Calorie Counter,"MyFitnessPal, Inc.",2407436,2009-12-08
+2026-12-23,meal,5,1249805978,MealPrepPro Planner & Recipes,Nibble Apps Ltd,12261,2017-08-03
+2026-12-23,meal,6,1217456898,"Tasty: Recipes, Cooking Videos",BuzzFeed,433070,2017-07-27
+2026-12-23,meal,7,1593779280,ReciMe: Recipes & Meal Planner,ReciMe Pty Ltd,356661,2021-11-12
+2026-12-23,meal,8,1015997735,Factor_ Prepared Meal Delivery,Factor75,237394,2020-04-28
+2026-12-23,meal,9,6798486261,Recipy: Budget Meal Plans,Oliver Lopez,15,2026-09-16
+2026-12-23,meal,10,976642810,Blue Apron: Meal Kit Delivery,"Blue Apron, Inc.",41625,2015-07-15
+2026-12-23,party,1,1484143447,Sporcle Party: Social Trivia,"Sporcle, Inc",3040,2020-04-11
+2026-12-23,party,2,1662982304,Partiful: Party Invite Maker,Partiful,310579,2023-08-21
+2026-12-23,party,3,1571242274,"Party Star -Live, Chat & Games",GUMDROP ENTERTAINMENT PTE. LTD.,1780,2021-07-18
+2026-12-23,party,4,6478331791,School Party Craft,Candy Room Games & RabbitCo Limited,9372,2024-03-28
+2026-12-23,party,5,6813545317,Mimic Party !,FoliesAPP,2945,2026-10-12
+2026-12-23,party,6,1556928106,Posh – Create & Find Events,Posh Group Inc.,63170,2021-03-31
+2026-12-23,party,7,1467762267,Stickman Party: 4 Player Games,Maxim Krivokonev,42584,2019-08-01
+2026-12-23,party,8,6842513862,Pebble Sports: TV Party Games,Sivan Gants,2,2026-12-10
+2026-12-23,party,9,6760628245,Scene App: Parties & Tickets,sahid Bangura,17,2026-03-25
+2026-12-23,party,10,1433495524,Batch: Let’s Party,The Bach LLC,21929,2018-12-10
+2026-12-23,guess,1,6478244679,GUESS Official Store,"GUESS?, Inc.",12,2026-10-20
+2026-12-23,guess,2,933135994,Akinator,Elokence,430676,2016-09-20
+2026-12-23,guess,3,1160484607,Charades & Headbands: Guess Up,Cosmicode Lda,17740,2016-12-14
+2026-12-23,guess,4,1424246763,Charades: Headbands Team Game,DKraft Studio s.r.o.,42219,2018-09-01
+2026-12-23,guess,5,1534712015,Guess Their Answer,TapNation,66117,2020-10-11
+2026-12-23,guess,6,1467771859,Logo Quiz 2026: Guess the logo,Peter Skarheim,108339,2019-06-16
+2026-12-23,guess,7,6473058122,Charades Guess Game · Guessly,smak apps,35447,2023-12-05
+2026-12-23,guess,8,341036067,"Macy's: Shop, Save, and Earn",Macys Inc,2457322,2009-12-14
+2026-12-23,guess,9,515909521,Guess The Person?,Richard Buckingham,15278,2012-06-28
+2026-12-23,guess,10,1460267530,Hangman: Guess the word,Roghan Games,2,2019-05-17
+2026-12-23,novel,1,6801094167,NovelO - Read Books & Novels,Kynix Group Limited,210,2026-08-24
+2026-12-23,novel,2,6446470442,Novelmates-Best Stories&Novels,HK IReader Technology Limited,4611,2023-03-30
+2026-12-23,novel,3,1503128132,"GoodNovel - Booktok, Stories",SINGAPORE NEW READING TECHNOLOGY PTE. LTD.,241553,2020-04-23
+2026-12-23,novel,4,1627205148,NovelFlow-Unlimited Books,RNOVEL PTE. LTD.,12190,2022-06-06
+2026-12-23,novel,5,1437708163,NovelReader - World of Novels,Bui Vu,4192,2018-11-15
+2026-12-23,novel,6,1234939196,WebNovel - Read Novels & Manga,Cloudary Holdings Limited,49000,2017-05-16
+2026-12-23,novel,7,306310789,Wattpad - Read & Write Stories,Wattpad Corp,705875,2009-03-08
+2026-12-23,novel,8,1421091911,Dreame - Read Best Romance,STARY PTE. LTD.,170593,2018-08-13
+2026-12-23,novel,9,1380362212,Galatea: Audio Stories & Books,Inkitt,310170,2018-05-14
+2026-12-23,novel,10,1600844711,MegaNovel - fiction & webtoon,SINGAPORE NEW READING TECHNOLOGY PTE. LTD.,13299,2022-01-12
+2026-12-23,flight,1,382233851,Flightradar24 | Flight Tracker,Flightradar24 AB,696089,2010-07-21
+2026-12-23,flight,2,1358823008,Flighty – Live Flight Tracker,Flighty LLC,169431,2019-08-19
+2026-12-23,flight,3,316793974,FlightAware Flight Tracker,FlightAware,399791,2009-06-04
+2026-12-23,flight,4,415458524,Skyscanner Flights & Travel,Skyscanner,506216,2011-02-17
+2026-12-23,flight,5,904052407,"Hopper: Flights, Hotels & Cars",Hopper,1233774,2015-01-28
+2026-12-23,flight,6,382698565,American Airlines,American Airlines,1901600,2010-07-26
+2026-12-23,flight,7,344542975,Southwest Airlines: Travel App,Southwest Airlines Co.,7331240,2009-12-18
+2026-12-23,flight,8,427916203,"Expedia: Hotels, Flights, Cars","Expedia, Inc.",6071315,2011-04-07
+2026-12-23,flight,9,449945214,United Airlines,United Airlines,8564495,2011-07-20
+2026-12-23,flight,10,388491656,Fly Delta,"Delta Air Lines, Inc.",7002803,2010-09-01
+2026-12-23,gps,1,585027354,Google Maps,Google,7515572,2012-12-13
+2026-12-23,gps,2,323229106,Waze Navigation & Live Traffic,Waze Inc.,3210132,2009-08-01
+2026-12-23,gps,3,915056765,Apple Maps,Apple,65549,2016-06-01
+2026-12-23,gps,4,425589565,GPS Tracks,David Morneault,17946,2011-05-26
+2026-12-23,gps,5,585193266,"Sygic: GPS Navigation, 3D Maps",Sygic a. s.,56957,2013-04-24
+2026-12-23,gps,6,1610276914,GPS Live Navigation & Live Map,Erasoft Technology,134,2022-02-17
+2026-12-23,gps,7,316126557,MapQuest GPS Navigation & Maps,MapQuest Holdings LLC,30767,2009-06-11
+2026-12-23,gps,8,384830320,Life360: Family Safety & GPS,Life360,3195423,2010-08-10
+2026-12-23,gps,9,1123033235,GPS Fields Area Measure Map,Rento UAB,13468,2016-06-15
+2026-12-23,gps,10,494286614,Coordinates – GPS Converter,Mapnitude Company Limited,6889,2012-01-18
+2026-12-23,forecast,1,6742382846,Budget Calendar | Forecast,Rainier Paige Dirawatun,26,2025-03-10
+2026-12-23,forecast,2,295646461,The Weather Channel - Radar,The Weather Channel Interactive,6207165,2008-11-09
+2026-12-23,forecast,3,1069513131,Weather,Apple,1903699,2016-05-10
+2026-12-23,forecast,4,300048137,AccuWeather: Weather Forecast,"AccuWeather International, Inc.",1496109,2008-12-22
+2026-12-23,forecast,5,322439990,MyRadar Accurate Weather Radar,"Aviation Data Systems, Inc",1088872,2009-07-17
+2026-12-23,forecast,6,749133753,Clime: NOAA Weather Radar Live,Mosaic S.r.l.,1059315,2013-11-25
+2026-12-23,forecast,7,525994479,Foreca Weather & Radar,Foreca Oy,5173,2012-05-29
+2026-12-23,forecast,8,1031653653,What The Forecast?!!,"Affiliated Apps, LLC",11117,2015-11-03
+2026-12-23,forecast,9,281940292,WeatherBug: Weather Forecast,WeatherBug,2200139,2019-02-07
+2026-12-23,forecast,10,749083919,Weather Live° - Local Forecast,Mosaic S.r.l.,401073,2013-11-26
+2026-12-23,drama,1,6445905219,DramaBox - Stream Drama Shorts,STORYMATRIX PTE. LTD.,921384,2023-04-18
+2026-12-23,drama,2,6670430706,DramaWave - Dramas & Reels,SKYWORK AI PTE LTD,227778,2024-09-23
+2026-12-23,drama,3,1636235979,ReelShort - Stream Drama & TV,NewLeaf Publishing,547481,2022-08-24
+2026-12-23,drama,4,6504849169,NetShort - Popular Dramas & TV,NETSTORY PTE. LTD.,286537,2024-07-12
+2026-12-23,drama,5,6768240254,FreeDrama: Watch Short Stories,Kuku Technologies Limited,62768,2026-06-14
+2026-12-23,drama,6,6776180188,MultiShorts,Mu Shahil A Rashid,7191,2026-06-03
+2026-12-23,drama,7,6754134922,PineDrama - Short Dramas,TikTok Ltd.,309804,2025-12-23
+2026-12-23,drama,8,6498713494,My Drama - Stream Short Dramas,Holy Water Limited,56399,2024-05-09
+2026-12-23,drama,9,6448176203,GoodShort - Short Dramas Hub,SINGAPORE NEW READING TECHNOLOGY PTE. LTD.,549585,2023-06-12
+2026-12-23,drama,10,6464002625,ShortMax - Short Dramas & TV,SHORTTV LIMITED,183540,2023-09-11
+2026-12-23,ssh,1,549039908,Termius - Modern SSH Client,Termius Corporation,20048,2012-08-07
+2026-12-23,ssh,2,6742807404,Easy SSH,Argsment Limited,215,2025-03-10
+2026-12-23,ssh,3,1436902243,iSH Shell,Theodore Dubois,1263,2020-10-22
+2026-12-23,ssh,4,497714887,WebSSH - Sysadmin Toolbox,MENGUS ARNAUD,2601,2012-03-08
+2026-12-23,ssh,5,1544728400,xTerminal - SSH Terminal Shell,婉媚 邵,1991,2020-12-17
+2026-12-23,ssh,6,1586449703,ServerBox,吐司工作室,104,2022-01-09
+2026-12-23,ssh,7,1501532023,ServerCat - SSH Terminal & VPS,"Early Moon, LLC",1014,2020-04-27
+2026-12-23,ssh,8,1336634154,SSH Client - Secure ShellFish,Anders Borum,1646,2019-06-28
+2026-12-23,ssh,9,1473805438,a-Shell,Nicolas Holzschuch,595,2019-10-25
+2026-12-23,ssh,10,6757859949,Moshi: herdr/tmux on SSH/MOSH,Moshi Tech Ltd.,670,2026-01-21
