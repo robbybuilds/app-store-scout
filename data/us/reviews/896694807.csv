@@ -1,4 +1,5 @@
 id,rating,version,date,title,body
+14947443329,1,7.1.2,2026-12-23,Difficult,Doesn’t support arbitrary git hosts. Doesn’t support a second gitlab account. Doesn’t support ssh keys. Doesn’t work with other apps so even if you do manage to clone a directory you can’t do anything with it.
 14763136627,1,7.0.7,2026-11-07,"really janky, doesn't feel native at all","really janky, doesn't feel native at all"
 14655144202,1,7.0.2,2026-10-11,Way too buggy. Not very intuitive,That’s all
 14358617882,1,6.9.2,2026-07-28,Bad,Why I need to pay for the opportunity to attach repo to every folder I want? Disgusting.
