@@ -1,11 +1,16 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-6849102977,Light Wars AR Laser Tag Party,MagicLabSolutions,Games,top-free,7001,5,2026-12-23,2026-12-24,,
-6496686696,Real-time GPS Location Sharing,Van Hoa Nguyen,Navigation,top-free,6010,6,2026-12-23,2026-12-24,,
-368305725,G-Whizz! Plus for Google Apps - The #1 Apps Browser,Richard A Bloomfield Jr.,Social Networking,top-paid,6005,14,2026-12-23,2026-12-24,,
-1037960018,Graphic for iPhone,"Picta, Inc",Productivity,top-paid,6007,30,2026-12-15,2026-12-24,,
-6757193700,Street View Google Live Maps,Olesia Hrebinka,Travel,top-grossing,6003,67,2026-12-23,2026-12-24,,
-6830128881,Pignea,AGRO TECH FINA EOOD,Reference,top-free,6006,80,2026-12-20,2026-12-24,,
-6504983230,Magifont: Facemoji & Fonts,Van Hoa Nguyen,Utilities,top-free,6002,81,2026-12-15,2026-12-24,,
+6698876690,WristTube+ Player for YouTube,WRISTTECH STUDIO COMPANY LIMITED,Photo & Video,top-paid,6008,27,2026-12-18,2026-12-25,,
+680084979,Build A Train 2,Playtend Apps LLP,Games,top-paid,7009,43,2026-12-20,2026-12-25,,
+6756460808,Storify - Read Books & Novels,晓霞 吴,Book,top-grossing,6018,61,2026-12-24,2026-12-25,,
+6763616488,Surume - PS4 PS3 PS2 VITA XBOX,Dylan Mathurin,Entertainment,top-paid,6016,76,2026-12-23,2026-12-25,,
+6832022710,Skyclimb: Daily trivia & quiz,Fintan Keenan,Games,top-grossing,7018,84,2026-12-12,2026-12-25,,
+6849102977,Light Wars AR Laser Tag Party,MagicLabSolutions,Games,top-free,7001,5,2026-12-23,2026-12-24,2026-12-25,
+6496686696,Real-time GPS Location Sharing,Van Hoa Nguyen,Navigation,top-free,6010,6,2026-12-23,2026-12-24,2026-12-25,
+368305725,G-Whizz! Plus for Google Apps - The #1 Apps Browser,Richard A Bloomfield Jr.,Social Networking,top-paid,6005,14,2026-12-23,2026-12-24,2026-12-25,
+1037960018,Graphic for iPhone,"Picta, Inc",Productivity,top-paid,6007,30,2026-12-15,2026-12-24,2026-12-25,
+6757193700,Street View Google Live Maps,Olesia Hrebinka,Travel,top-grossing,6003,67,2026-12-23,2026-12-24,2026-12-25,
+6830128881,Pignea,AGRO TECH FINA EOOD,Reference,top-free,6006,80,2026-12-20,2026-12-24,2026-12-25,
+6504983230,Magifont: Facemoji & Fonts,Van Hoa Nguyen,Utilities,top-free,6002,81,2026-12-15,2026-12-24,2026-12-25,
 313147645,World Newspapers - 200 countries,"BoCoSoft,Inc.",News,top-paid,6009,7,2026-12-22,2026-12-23,2026-12-24,
 672878122,CoPE Paediatric Emergency,Rigshospitalet,Medical,top-paid,6020,9,2026-12-22,2026-12-23,2026-12-24,
 6504559449,PicTrace: AR Drawing & Sketch,AvnTech Inc.,Graphics & Design,top-grossing,6027,13,2026-12-22,2026-12-23,2026-12-24,
@@ -96,7 +101,6 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6743198562,Mystical Graffiti Forest,DAYLEN DIAZ,Games,top-free,7002,78,2026-12-14,2026-12-16,2026-12-17,
 6822193497,Sunfa,Nicole Bourquin,Education,top-free,6017,81,2026-12-14,2026-12-16,2026-12-17,
 6738951772,Horror Beats: Scary Music,Phuong Anh Le,Games,top-free,7011,84,2026-12-03,2026-12-16,2026-12-17,
-6832022710,Skyclimb: Daily trivia & quiz,Fintan Keenan,Games,top-grossing,7018,84,2026-12-12,2026-12-16,2026-12-17,2026-12-19
 6474233312,Kimi - Your Personal AI Agent,Moonshot AI,Productivity,top-grossing,6007,88,2026-12-01,2026-12-16,2026-12-17,
 6833410555,Bass Win Carp Fishing Cup,Dana Diaz,Sports,top-free,6004,91,2026-12-10,2026-12-16,2026-12-17,
 6812700351,Quiet Lab: DJ Beat Maker,SYNAPPS AI LTD,Games,top-grossing,7011,30,2026-12-14,2026-12-15,2026-12-16,
@@ -318,7 +322,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 1137511623,Anglo Saxon Dictionary,Trang Hoai,Reference,top-paid,6006,50,2026-11-17,2026-11-20,2026-11-21,2026-11-22
 6755597581,KotatsuManga,el mehdi kolal,Entertainment,top-paid,6016,54,2026-11-13,2026-11-20,2026-11-21,
 6759659507,MyBullion: Gold & Silver,Rohan Barry,Finance,top-grossing,6015,60,2026-11-17,2026-11-20,2026-11-21,2026-11-24
-923922416,Speech Timer Visual,Paul Bennie,Utilities,top-paid,6002,64,2026-11-13,2026-11-20,2026-11-21,
+923922416,Speech Timer Visual,Paul Bennie,Utilities,top-paid,6002,64,2026-11-13,2026-11-20,2026-11-21,2026-12-25
 1541126021,Piazzale Michelangelo,D'Uva Workshop s.r.l.,Entertainment,top-paid,6016,79,2026-11-08,2026-11-20,2026-11-21,
 6827901499,PolyBuzz AI Character Chat,Evert Pfannenstiel,Graphics & Design,top-free,6027,1,2026-11-18,2026-11-19,2026-11-20,
 6757801598,Custom Cars: Online Drive,FEYZULLAH KAR,Games,top-paid,7013,3,2026-11-18,2026-11-19,2026-11-20,
