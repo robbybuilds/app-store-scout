@@ -1,7 +1,8 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-6756460808,Storify - Read Books & Novels,晓霞 吴,Book,top-grossing,6018,65,2026-12-23,2026-12-25,,
-6475424238,Actu Afrique Pro,BSMART COMPANY,News,top-paid,6009,78,2026-12-24,2026-12-25,,
-6756138691,Notiva: Sight Reading Trainer,ALEXANDER MONTGOMERY SMITH,Music,top-paid,6011,81,2026-12-18,2026-12-25,,
+6745137400,Supercharger for Tesla: Elektr,Arda Sen,Travel,top-grossing,6003,40,2026-12-24,2026-12-26,,
+1342877846,Finish The Lyrics,Daniel Baczkowski,Games,top-free,7011,86,2026-12-21,2026-12-26,,
+6475424238,Actu Afrique Pro,BSMART COMPANY,News,top-paid,6009,78,2026-12-24,2026-12-25,2026-12-26,
+6756138691,Notiva: Sight Reading Trainer,ALEXANDER MONTGOMERY SMITH,Music,top-paid,6011,81,2026-12-18,2026-12-25,2026-12-26,
 6849102977,Light Wars AR Laser Tag Party,MagicLabSolutions,Games,top-free,7001,2,2026-12-23,2026-12-24,2026-12-25,
 6496686696,Real-time GPS Location Sharing,Van Hoa Nguyen,Navigation,top-free,6010,5,2026-12-23,2026-12-24,2026-12-25,
 368305725,G-Whizz! Plus for Google Apps - The #1 Apps Browser,Richard A Bloomfield Jr.,Social Networking,top-paid,6005,12,2026-12-23,2026-12-24,2026-12-25,
@@ -23,7 +24,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6787002061,"Vari: Video, Connect & Live",TUAN PHUONG MECHANICAL & CONSTRUCTION COMPANY LIMITED,Social Networking,top-grossing,6005,40,2026-12-19,2026-12-23,2026-12-24,
 1594543444,Weather Plus: Radar & Forecast,AvnTech Inc.,Weather,top-grossing,6001,51,2026-12-18,2026-12-23,2026-12-24,
 6839954943,Glive.,ZERINA VERDEL,Graphics & Design,top-grossing,6027,73,2026-12-22,2026-12-23,2026-12-24,
-6770960653,Nuance AI - Video Chat labs,Govan Mawlood,Business,top-grossing,6000,74,2026-12-16,2026-12-23,2026-12-24,
+6770960653,Nuance AI - Video Chat labs,Govan Mawlood,Business,top-grossing,6000,74,2026-12-16,2026-12-23,2026-12-24,2026-12-26
 6743958037,القرآن الكريم - رحلة أعمق,AvnTech Inc.,Book,top-grossing,6018,76,2026-12-22,2026-12-23,2026-12-24,
 6843924879,Climbo.,Gray Wade Boulware,Sports,top-grossing,6004,78,2026-12-22,2026-12-23,2026-12-24,
 6762985980,Land of Arielia,MEDIAMAP LIMITED SRL,Games,top-grossing,7002,93,2026-12-17,2026-12-23,2026-12-24,

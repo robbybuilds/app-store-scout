@@ -1,6 +1,6 @@
-# App Store Scout: CA, 2026-12-25
+# App Store Scout: CA, 2026-12-26
 
-30 daily snapshots (2026-11-22 to 2026-12-25), 8973 apps on the tracked charts.
+30 daily snapshots (2026-11-24 to 2026-12-26), 8922 apps on the tracked charts.
 
 > Ranks, ratings and release dates are observed from Apple's public feeds. They are **not** downloads, revenue or profit. A top-grossing rank says an app earns more than its neighbours in that chart, nothing more. See [the guide](../../docs/guide.md) for how to turn this into research.
 
@@ -10,16 +10,16 @@ Phrases shared by new or small apps from **different publishers** that are all o
 
 | Niche | Publishers | Examples (top-grossing rank) |
 |---|--:|---|
-| **recipe** (also meal planner, recipe keeper, save recipe, recipe manager) | 41 | [Whipp: Meal Planner & Recipes](https://apps.apple.com/ca/app/whipp-meal-planner-recipes/id6778126199) (#3 Food & Drink), [NeatEat Recipes & Meal Planner](https://apps.apple.com/ca/app/neateat-recipes-meal-planner/id6783742855) (#5 Food & Drink), [Osta: Save & Share Recipes](https://apps.apple.com/ca/app/osta-save-share-recipes/id6739286231) (#8 Food & Drink) +38 more |
-| **party** (also party game) | 28 | [Ransom Notes: Party Game](https://apps.apple.com/ca/app/ransom-notes-party-game/id6833673234) (#19 Games: Word), [Adult Charades Party Game](https://apps.apple.com/ca/app/adult-charades-party-game/id1059177218) (#23 Games: Trivia), [BanG Dream! Girls Band Party!](https://apps.apple.com/ca/app/bang-dream-girls-band-party/id1335529760) (#24 Games: Music) +26 more |
-| **budget** (also budget planner, budget tracker) | 25 | [YNAB: Budget & Money Planner](https://apps.apple.com/ca/app/ynab-budget-money-planner/id1010865877) (#4 Finance), [Monarch: Budget & Track Money](https://apps.apple.com/ca/app/monarch-budget-track-money/id1459319842) (#11 Finance), [Waypoint Budget Planner App](https://apps.apple.com/ca/app/waypoint-budget-planner-app/id6781432747) (#17 Finance) +22 more |
-| **drama** (also short, short drama) | 23 | [BlinkDrama - HD Short Dramas](https://apps.apple.com/ca/app/blinkdrama-hd-short-dramas/id6768593043) (#11 Entertainment), [VibeShort: AI Short Dramas](https://apps.apple.com/ca/app/vibeshort-ai-short-dramas/id6758667154) (#12 Entertainment), [ReelyGo - Stream Short Dramas](https://apps.apple.com/ca/app/reelygo-stream-short-dramas/id6749936320) (#19 Entertainment) +20 more |
-| **rpg** (also idle rpg) | 22 | [Butcher Hero: Monster Idle RPG](https://apps.apple.com/ca/app/butcher-hero-monster-idle-rpg/id6757722046) (#7 Games: Role Playing), [MapleStory : Idle RPG](https://apps.apple.com/ca/app/maplestory-idle-rpg/id6739616715) (#13 Games: Adventure), [Rogue Legend - Roguelike RPG](https://apps.apple.com/ca/app/rogue-legend-roguelike-rpg/id6754965520) (#22 Games: Adventure) +20 more |
-| **novel** | 20 | [Hushee: Novels You Rewrite](https://apps.apple.com/ca/app/hushee-novels-you-rewrite/id6824464908) (#3 Books), [AnyStories-Top Novels & Books](https://apps.apple.com/ca/app/anystories-top-novels-books/id1500217654) (#6 Books), [Manta - Manga, Manhwa, Novels](https://apps.apple.com/ca/app/manta-manga-manhwa-novels/id1536116642) (#11 Books) +17 more |
-| **gps** (also gps maps, truck gps, gps tracker) | 20 | [Gaia GPS: Mobile Trail Maps](https://apps.apple.com/ca/app/gaia-gps-mobile-trail-maps/id1201979492) (#8 Navigation), [onX Offroad: Trail Maps & GPS](https://apps.apple.com/ca/app/onx-offroad-trail-maps-gps/id1475112177) (#9 Navigation), [MapXplorer: GPS Maps & Radar](https://apps.apple.com/ca/app/mapxplorer-gps-maps-radar/id6463052823) (#10 Navigation) +17 more |
-| **meal** | 17 | [Whipp: Meal Planner & Recipes](https://apps.apple.com/ca/app/whipp-meal-planner-recipes/id6778126199) (#3 Food & Drink), [NeatEat Recipes & Meal Planner](https://apps.apple.com/ca/app/neateat-recipes-meal-planner/id6783742855) (#5 Food & Drink), [Yuma: Weekly Meal Planner](https://apps.apple.com/ca/app/yuma-weekly-meal-planner/id6811329112) (#6 Food & Drink) +14 more |
-| **forecast** (also weather forecast) | 16 | [Snow-Forecast: Ski Weather](https://apps.apple.com/ca/app/snow-forecast-ski-weather/id418032026) (#10 Weather), [UAV Forecast](https://apps.apple.com/ca/app/uav-forecast/id1050023752) (#19 Weather), [Weatherly:Forecast&Radar](https://apps.apple.com/ca/app/weatherly-forecast-radar/id6754548876) (#27 Weather) +15 more |
-| **language** (also learning, language learning) | 16 | [Language Learning \| Pimsleur](https://apps.apple.com/ca/app/language-learning-pimsleur/id1405735469) (#14 Education), [HelloTalk - Language Learning](https://apps.apple.com/ca/app/hellotalk-language-learning/id557130558) (#25 Education), [Fluently: AI Language Learning](https://apps.apple.com/ca/app/fluently-ai-language-learning/id6683289805) (#41 Education) +13 more |
+| **recipe** (also meal planner, recipe keeper) | 43 | [Whipp: Meal Planner & Recipes](https://apps.apple.com/ca/app/whipp-meal-planner-recipes/id6778126199) (#3 Food & Drink), [Gronda: Recipes for Chefs](https://apps.apple.com/ca/app/gronda-recipes-for-chefs/id1164423781) (#5 Food & Drink), [Osta: Save & Share Recipes](https://apps.apple.com/ca/app/osta-save-share-recipes/id6739286231) (#8 Food & Drink) +40 more |
+| **party** (also party game) | 30 | [Ransom Notes: Party Game](https://apps.apple.com/ca/app/ransom-notes-party-game/id6833673234) (#18 Games: Word), [BanG Dream! Girls Band Party!](https://apps.apple.com/ca/app/bang-dream-girls-band-party/id1335529760) (#19 Games: Music), [Quizado: Trivia Party Games](https://apps.apple.com/ca/app/quizado-trivia-party-games/id1610106151) (#21 Games: Trivia) +28 more |
+| **budget** (also budget planner, expense tracker, budget tracker) | 27 | [YNAB: Budget & Money Planner](https://apps.apple.com/ca/app/ynab-budget-money-planner/id1010865877) (#4 Finance), [Monarch: Budget & Track Money](https://apps.apple.com/ca/app/monarch-budget-track-money/id1459319842) (#10 Finance), [Quicken: Budget & Track Money](https://apps.apple.com/ca/app/quicken-budget-track-money/id1449777194) (#14 Finance) +24 more |
+| **gps** (also gps maps, truck gps) | 24 | [Gaia GPS: Mobile Trail Maps](https://apps.apple.com/ca/app/gaia-gps-mobile-trail-maps/id1201979492) (#6 Navigation), [onX Offroad: Trail Maps & GPS](https://apps.apple.com/ca/app/onx-offroad-trail-maps-gps/id1475112177) (#10 Navigation), [MapXplorer: GPS Maps & Radar](https://apps.apple.com/ca/app/mapxplorer-gps-maps-radar/id6463052823) (#13 Navigation) +21 more |
+| **slot** (also casino slot, slot casino, slot game, vega slot, vega casino, casino game) | 23 | [Lightning Link Casino-Slots](https://apps.apple.com/ca/app/lightning-link-casino-slots/id1243005112) (#4 Games: Casino), [Jackpot Madness Slots Casino](https://apps.apple.com/ca/app/jackpot-madness-slots-casino/id1355023074) (#21 Games: Casino), [Cash Club Casino - Vegas Slots](https://apps.apple.com/ca/app/cash-club-casino-vegas-slots/id1591887467) (#31 Games: Casino) +28 more |
+| **drama** (also short, short drama) | 23 | [BlinkDrama - HD Short Dramas](https://apps.apple.com/ca/app/blinkdrama-hd-short-dramas/id6768593043) (#11 Entertainment), [VibeShort: AI Short Dramas](https://apps.apple.com/ca/app/vibeshort-ai-short-dramas/id6758667154) (#14 Entertainment), [ReelyGo - Stream Short Dramas](https://apps.apple.com/ca/app/reelygo-stream-short-dramas/id6749936320) (#18 Entertainment) +20 more |
+| **meal** | 19 | [Whipp: Meal Planner & Recipes](https://apps.apple.com/ca/app/whipp-meal-planner-recipes/id6778126199) (#3 Food & Drink), [Yuma: Weekly Meal Planner](https://apps.apple.com/ca/app/yuma-weekly-meal-planner/id6811329112) (#6 Food & Drink), [TapCook: Budget Meal Plans](https://apps.apple.com/ca/app/tapcook-budget-meal-plans/id6769601354) (#9 Food & Drink) +16 more |
+| **bible** | 17 | [Bible Path: Prayers & Widgets](https://apps.apple.com/ca/app/bible-path-prayers-widgets/id6504798650) (#21 Reference), [Sacred Shorts: Bible Videos](https://apps.apple.com/ca/app/sacred-shorts-bible-videos/id6759298323) (#28 Reference), [Ascension: Catholic Bible](https://apps.apple.com/ca/app/ascension-catholic-bible/id1660909501) (#34 Reference) +14 more |
+| **flight** (also flight tracker) | 16 | [Airclub - Flight Deals](https://apps.apple.com/ca/app/airclub-flight-deals/id6740247064) (#8 Travel), [RatePunk: Cheap Flight Deals](https://apps.apple.com/ca/app/ratepunk-cheap-flight-deals/id1607823726) (#9 Travel), [Next Departure: Cheap Flights](https://apps.apple.com/ca/app/next-departure-cheap-flights/id1388394030) (#15 Travel) +13 more |
+| **novel** | 15 | [Hushee: Novels You Rewrite](https://apps.apple.com/ca/app/hushee-novels-you-rewrite/id6824464908) (#2 Books), [AnyStories-Top Novels & Books](https://apps.apple.com/ca/app/anystories-top-novels-books/id1500217654) (#5 Books), [JoyRead – Novels & Dramas](https://apps.apple.com/ca/app/joyread-novels-dramas/id1551079603) (#11 Books) +13 more |
 
 _Search, reviews and prices are researched for US only. Add "ca" to `research.countries` in scout.config.json to research this country too._
 
@@ -29,47 +29,47 @@ How crowded each genre's top-grossing chart looks. More new apps (released in th
 
 | Genre | Apps on chart | New apps | Small apps | Median ratings |
 |---|--:|--:|--:|--:|
-| All apps | 100 | 9 | 8 | 89,188 |
-| Business | 100 | 1 | 75 | 1,386 |
+| All apps | 100 | 10 | 7 | 88,018 |
+| Business | 100 | 4 | 73 | 1,397 |
 | Weather | 100 | 16 | 80 | 255 |
-| Utilities | 100 | 5 | 65 | 2,106 |
-| Travel | 100 | 21 | 85 | 248 |
-| Sports | 100 | 9 | 73 | 810 |
-| Social Networking | 100 | 3 | 57 | 3,233 |
-| Reference | 100 | 21 | 79 | 751 |
-| Productivity | 100 | 9 | 41 | 8,130 |
-| Photo & Video | 100 | 6 | 48 | 5,270 |
-| News | 100 | 2 | 72 | 694 |
-| Navigation | 100 | 12 | 89 | 353 |
-| Music | 100 | 8 | 66 | 2,219 |
-| Lifestyle | 100 | 6 | 58 | 3,445 |
-| Health & Fitness | 100 | 4 | 41 | 7,151 |
-| Finance | 100 | 20 | 87 | 382 |
-| Entertainment | 100 | 20 | 61 | 1,909 |
-| Education | 100 | 3 | 51 | 4,877 |
-| Books | 100 | 18 | 86 | 363 |
-| Medical | 100 | 8 | 93 | 107 |
-| Food & Drink | 100 | 29 | 92 | 170 |
-| Shopping | 100 | 33 | 94 | 29 |
+| Utilities | 100 | 5 | 64 | 1,937 |
+| Travel | 100 | 21 | 85 | 220 |
+| Sports | 100 | 14 | 73 | 706 |
+| Social Networking | 100 | 5 | 58 | 2,889 |
+| Reference | 100 | 22 | 79 | 935 |
+| Productivity | 100 | 8 | 41 | 8,481 |
+| Photo & Video | 100 | 8 | 50 | 4,763 |
+| News | 100 | 1 | 72 | 761 |
+| Navigation | 100 | 15 | 89 | 449 |
+| Music | 100 | 13 | 68 | 1,628 |
+| Lifestyle | 100 | 7 | 57 | 3,446 |
+| Health & Fitness | 100 | 0 | 40 | 7,842 |
+| Finance | 100 | 17 | 88 | 402 |
+| Entertainment | 100 | 19 | 62 | 1,928 |
+| Education | 100 | 5 | 54 | 4,358 |
+| Books | 100 | 16 | 86 | 363 |
+| Medical | 100 | 8 | 93 | 136 |
+| Food & Drink | 100 | 33 | 91 | 176 |
+| Shopping | 100 | 37 | 95 | 22 |
 | Developer Tools | 100 | 35 | 99 | 6 |
-| Graphics & Design | 100 | 15 | 79 | 728 |
-| Games | 100 | 20 | 24 | 23,535 |
-| Games: Action | 100 | 16 | 47 | 5,842 |
-| Games: Adventure | 100 | 15 | 52 | 4,404 |
-| Games: Casual | 100 | 28 | 48 | 5,392 |
-| Games: Board | 100 | 8 | 53 | 4,180 |
-| Games: Card | 100 | 3 | 34 | 9,331 |
-| Games: Casino | 100 | 0 | 47 | 5,451 |
-| Games: Family | 100 | 8 | 57 | 2,703 |
-| Games: Music | 100 | 22 | 87 | 119 |
-| Games: Puzzle | 100 | 28 | 44 | 6,402 |
-| Games: Racing | 100 | 20 | 73 | 1,038 |
-| Games: Role Playing | 100 | 17 | 59 | 4,034 |
-| Games: Simulation | 100 | 10 | 51 | 4,944 |
-| Games: Sports | 100 | 20 | 61 | 2,555 |
-| Games: Strategy | 100 | 19 | 51 | 4,844 |
-| Games: Trivia | 100 | 21 | 76 | 361 |
-| Games: Word | 100 | 16 | 58 | 2,419 |
+| Graphics & Design | 100 | 20 | 79 | 710 |
+| Games | 100 | 20 | 25 | 23,597 |
+| Games: Action | 100 | 16 | 45 | 6,501 |
+| Games: Adventure | 100 | 12 | 47 | 5,689 |
+| Games: Casual | 100 | 25 | 48 | 5,405 |
+| Games: Board | 100 | 7 | 53 | 4,181 |
+| Games: Card | 100 | 2 | 35 | 9,331 |
+| Games: Casino | 100 | 0 | 49 | 5,225 |
+| Games: Family | 100 | 13 | 59 | 2,517 |
+| Games: Music | 100 | 20 | 87 | 130 |
+| Games: Puzzle | 100 | 28 | 44 | 6,404 |
+| Games: Racing | 100 | 16 | 72 | 1,207 |
+| Games: Role Playing | 100 | 17 | 57 | 4,170 |
+| Games: Simulation | 100 | 8 | 49 | 5,326 |
+| Games: Sports | 100 | 16 | 61 | 2,701 |
+| Games: Strategy | 100 | 18 | 49 | 5,549 |
+| Games: Trivia | 100 | 17 | 78 | 358 |
+| Games: Word | 100 | 17 | 61 | 2,119 |
 
 ## Solo developers earning
 
@@ -77,21 +77,21 @@ On a top-grossing chart and sold under a person's own name rather than a company
 
 | | App | Publisher | Top grossing | Their apps | Ratings | Released |
 |--:|---|---|---|--:|--:|---|
-| 1 | [RCKit - RevenueCat Dashboard](https://apps.apple.com/ca/app/rckit-revenuecat-dashboard/id1544144499) | Dylan Lualdi | #6 Developer Tools | ? | 34 | 2020-12-12 |
-| 2 | [Stocks to Buy Now Research](https://apps.apple.com/ca/app/stocks-to-buy-now-research/id1565527320) | Hello Stocker | #8 Finance | ? | 475 | 2022-02-03 |
-| 3 | [Charades - Family & Party Game](https://apps.apple.com/ca/app/charades-family-party-game/id1453837845) | Dmytro Cheverda | #8 Games: Word | ? | 10,559 | 2019-03-13 |
-| 4 | [WebSSH - Sysadmin Toolbox](https://apps.apple.com/ca/app/webssh-sysadmin-toolbox/id497714887) | MENGUS ARNAUD | #9 Developer Tools | ? | 372 | 2012-03-08 |
-| 5 | [SNKRS: Sneakers Release＋Raffle](https://apps.apple.com/ca/app/snkrs-sneakers-release-raffle/id1538187530) | David Eritsyan | #11 Shopping | ? | 3,022 | 2020-11-13 |
-| 6 | [xTerminal - SSH Terminal Shell](https://apps.apple.com/ca/app/xterminal-ssh-terminal-shell/id1544728400) | 婉媚 邵 | #11 Developer Tools | ? | 90 | 2020-12-17 |
-| 7 | [Weather on the Way](https://apps.apple.com/ca/app/weather-on-the-way/id1471394318) | Piotr Knapczyk | #12 Weather | ? | 1,757 | 2020-07-27 |
-| 8 | [Car Parking Multiplayer 2](https://apps.apple.com/ca/app/car-parking-multiplayer-2/id6514315118) | Aidana Kengbeiil | #13 Games: Racing | ? | 518 | 2024-08-20 |
-| 9 | [Wikicards : Wiki TCG](https://apps.apple.com/ca/app/wikicards-wiki-tcg/id6815222000) | Rayan Adamczak | #15 Games: Trivia | ? | 190 | 2026-10-04 |
-| 10 | [Le Monde, Live News](https://apps.apple.com/ca/app/le-monde-live-news/id294047850) | Societe Editrice du Monde | #16 News | ? | 2,894 | 2008-11-14 |
-| 11 | [Toy Value Scanner for Funko](https://apps.apple.com/ca/app/toy-value-scanner-for-funko/id6748356485) | Dung Vu | #16 Shopping | ? | 42 | 2025-07-10 |
-| 12 | [Reins: for Ollama & LM Studio](https://apps.apple.com/ca/app/reins-for-ollama-lm-studio/id6739738501) | Ibrahim Cetin | #16 Developer Tools | ? | 30 | 2025-01-02 |
-| 13 | [DynoRacer: Racing & Car Tuning](https://apps.apple.com/ca/app/dynoracer-racing-car-tuning/id6837690327) | Szymon Nytko | #16 Games: Racing | ? | 59 | 2026-12-10 |
-| 14 | [Roamtty: SSH, Mosh AI Terminal](https://apps.apple.com/ca/app/roamtty-ssh-mosh-ai-terminal/id6826986771) | 子华 袁 | #17 Developer Tools | ? | 0 | 2026-11-05 |
-| 15 | [Unit Converter - Best Unit App](https://apps.apple.com/ca/app/unit-converter-best-unit-app/id623691968) | Alan Mrvica | #18 Travel | ? | 58,571 | 2013-03-26 |
+| 1 | [GDevelop - Create & Play Games](https://apps.apple.com/ca/app/gdevelop-create-play-games/id1663675754) | GDEVELOP FRANCE | #4 Developer Tools | ? | 184 | 2023-04-10 |
+| 2 | [Charades - Family & Party Game](https://apps.apple.com/ca/app/charades-family-party-game/id1453837845) | Dmytro Cheverda | #7 Games: Word | ? | 10,567 | 2019-03-13 |
+| 3 | [Stocks to Buy Now Research](https://apps.apple.com/ca/app/stocks-to-buy-now-research/id1565527320) | Hello Stocker | #9 Finance | ? | 475 | 2022-02-03 |
+| 4 | [Weather on the Way](https://apps.apple.com/ca/app/weather-on-the-way/id1471394318) | Piotr Knapczyk | #10 Weather | ? | 1,758 | 2020-07-27 |
+| 5 | [Vibe Code: AI Code Generator](https://apps.apple.com/ca/app/vibe-code-ai-code-generator/id6469298113) | Malik Hamza Khalid | #10 Developer Tools | ? | 3 | 2023-12-22 |
+| 6 | [MakerWorld for Bambu Handy Lab](https://apps.apple.com/ca/app/makerworld-for-bambu-handy-lab/id6795589841) | Naseem Aktar | #10 Graphics & Design | ? | 1 | 2026-09-19 |
+| 7 | [SNKRS: Sneakers Release＋Raffle](https://apps.apple.com/ca/app/snkrs-sneakers-release-raffle/id1538187530) | David Eritsyan | #11 Shopping | ? | 3,022 | 2020-11-13 |
+| 8 | [Limits: AI Usage Tracker](https://apps.apple.com/ca/app/limits-ai-usage-tracker/id6783130074) | Pranav Karthik Mruthyunjayan | #11 Developer Tools | ? | 5 | 2026-07-14 |
+| 9 | [Vanta: Local AI & Self-Hosted](https://apps.apple.com/ca/app/vanta-local-ai-self-hosted/id6758898098) | EZEL BAYRAKTAR | #12 Developer Tools | ? | 1 | 2026-03-18 |
+| 10 | [Car Parking Multiplayer 2](https://apps.apple.com/ca/app/car-parking-multiplayer-2/id6514315118) | Aidana Kengbeiil | #12 Games: Racing | ? | 520 | 2024-08-20 |
+| 11 | [UAV Forecast](https://apps.apple.com/ca/app/uav-forecast/id1050023752) | Matthew LLOYD | #13 Weather | ? | 533 | 2015-11-18 |
+| 12 | [Le Monde, Live News](https://apps.apple.com/ca/app/le-monde-live-news/id294047850) | Societe Editrice du Monde | #14 News | ? | 2,895 | 2008-11-14 |
+| 13 | [Python Coding](https://apps.apple.com/ca/app/python-coding/id6738411328) | 婉媚 邵 | #15 Developer Tools | ? | 70 | 2024-11-20 |
+| 14 | [DynoRacer: Racing & Car Tuning](https://apps.apple.com/ca/app/dynoracer-racing-car-tuning/id6837690327) | Szymon Nytko | #15 Games: Racing | ? | 62 | 2026-12-10 |
+| 15 | [Thrifted: Scan & Price Clothes](https://apps.apple.com/ca/app/thrifted-scan-price-clothes/id6757867446) | Luke Tucich | #17 Shopping | ? | 0 | 2026-01-26 |
 
 ## Small and paying
 
@@ -99,21 +99,21 @@ On a top-grossing chart with fewer than 5,000 ratings: earning without a huge au
 
 | | App | Publisher | Top grossing | Avg rating | Ratings | Released |
 |--:|---|---|---|--:|--:|---|
-| 1 | [Cameo - Personal celeb videos](https://apps.apple.com/ca/app/cameo-personal-celeb-videos/id1258311581) | Baron App, Inc. | #1 Shopping | 4.82 | 3,106 | 2017-10-18 |
-| 2 | [Replit: AI for Work](https://apps.apple.com/ca/app/replit-ai-for-work/id1614022293) | Replit | #1 Developer Tools | 4.67 | 2,019 | 2022-10-18 |
-| 3 | [Fate/Grand Order (English)](https://apps.apple.com/ca/app/fate-grand-order-english/id1183802626) | Aniplex Inc. | #2 Games: Role Playing | 4.33 | 1,636 | 2017-06-25 |
-| 4 | [Express Delivery Tracking App](https://apps.apple.com/ca/app/express-delivery-tracking-app/id6447516226) | Planora Systems OU | #2 Shopping | 4.26 | 1,943 | 2023-07-05 |
-| 5 | [Termius - Modern SSH Client](https://apps.apple.com/ca/app/termius-modern-ssh-client/id549039908) | Termius Corporation | #2 Developer Tools | 4.64 | 2,266 | 2012-08-07 |
-| 6 | [Kling AI: AI Image&Video Maker](https://apps.apple.com/ca/app/kling-ai-ai-image-video-maker/id6738049229) | KLING AI PTE. LTD. | #2 Graphics & Design | 4.61 | 3,502 | 2025-01-06 |
-| 7 | [Last Asylum: Plague](https://apps.apple.com/ca/app/last-asylum-plague/id6756989323) | WISENESS GAME ONLINE INTERNATIONAL LTD | #3 Games: Simulation | 4.68 | 4,534 | 2026-02-11 |
-| 8 | [Hushee: Novels You Rewrite](https://apps.apple.com/ca/app/hushee-novels-you-rewrite/id6824464908) | RIVEROLL LIMITED | #3 Books | 4.72 | 133 | 2026-11-03 |
-| 9 | [Hilo Blood Pressure Companion](https://apps.apple.com/ca/app/hilo-blood-pressure-companion/id1503559263) | Aktiia SA | #3 Medical | 4.68 | 905 | 2024-09-17 |
-| 10 | [Whipp: Meal Planner & Recipes](https://apps.apple.com/ca/app/whipp-meal-planner-recipes/id6778126199) | EVOY LTD | #3 Food & Drink | 4.5 | 248 | 2026-09-27 |
+| 1 | [Express Delivery Tracking App](https://apps.apple.com/ca/app/express-delivery-tracking-app/id6447516226) | Planora Systems OU | #1 Shopping | 4.26 | 1,944 | 2023-07-05 |
+| 2 | [Hushee: Novels You Rewrite](https://apps.apple.com/ca/app/hushee-novels-you-rewrite/id6824464908) | RIVEROLL LIMITED | #2 Books | 4.7 | 135 | 2026-11-03 |
+| 3 | [Cameo - Personal celeb videos](https://apps.apple.com/ca/app/cameo-personal-celeb-videos/id1258311581) | Baron App, Inc. | #2 Shopping | 4.82 | 3,110 | 2017-10-18 |
+| 4 | [Replit: AI for Work](https://apps.apple.com/ca/app/replit-ai-for-work/id1614022293) | Replit | #2 Developer Tools | 4.67 | 2,021 | 2022-10-18 |
+| 5 | [Kling AI: AI Image&Video Maker](https://apps.apple.com/ca/app/kling-ai-ai-image-video-maker/id6738049229) | KLING AI PTE. LTD. | #2 Graphics & Design | 4.61 | 3,520 | 2025-01-06 |
+| 6 | [Last Asylum: Plague](https://apps.apple.com/ca/app/last-asylum-plague/id6756989323) | WISENESS GAME ONLINE INTERNATIONAL LTD | #3 Games: Simulation | 4.69 | 4,542 | 2026-02-11 |
+| 7 | [Navionics® Boating](https://apps.apple.com/ca/app/navionics-boating/id744920098) | Garmin | #3 Navigation | 2.61 | 631 | 2014-01-02 |
+| 8 | [Hilo Blood Pressure Companion](https://apps.apple.com/ca/app/hilo-blood-pressure-companion/id1503559263) | Aktiia SA | #3 Medical | 4.68 | 906 | 2024-09-17 |
+| 9 | [Whipp: Meal Planner & Recipes](https://apps.apple.com/ca/app/whipp-meal-planner-recipes/id6778126199) | EVOY LTD | #3 Food & Drink | 4.51 | 250 | 2026-09-27 |
+| 10 | [Termius - Modern SSH Client](https://apps.apple.com/ca/app/termius-modern-ssh-client/id549039908) | Termius Corporation | #3 Developer Tools | 4.64 | 2,266 | 2012-08-07 |
 | 11 | [Google Flow](https://apps.apple.com/ca/app/google-flow/id6751294549) | Google | #3 Graphics & Design | 2.82 | 17 | 2026-09-09 |
 | 12 | [Skylight App](https://apps.apple.com/ca/app/skylight-app/id1438779037) | Skylight Frame | #4 Photo & Video | 4.73 | 3,067 | 2018-10-15 |
-| 13 | [Wanderlog - Travel Planner](https://apps.apple.com/ca/app/wanderlog-travel-planner/id1476732439) | Vacation and Travel Planner App LLC | #4 Travel | 4.87 | 4,730 | 2019-08-22 |
-| 14 | [Live Translation - AI Tools](https://apps.apple.com/ca/app/live-translation-ai-tools/id6740606431) | DigitalSail (HK) Limited | #4 Reference | 4.49 | 1,759 | 2025-02-07 |
-| 15 | [Navionics® Boating](https://apps.apple.com/ca/app/navionics-boating/id744920098) | Garmin | #4 Navigation | 2.61 | 631 | 2014-01-02 |
+| 13 | [Willow - Watch Live Cricket](https://apps.apple.com/ca/app/willow-watch-live-cricket/id370916083) | Cricket Acquisition Corporation | #4 Sports | 3.51 | 4,234 | 2010-05-19 |
+| 14 | [Live Translation - AI Tools](https://apps.apple.com/ca/app/live-translation-ai-tools/id6740606431) | DigitalSail (HK) Limited | #4 Reference | 4.49 | 1,763 | 2025-02-07 |
+| 15 | [YNAB: Budget & Money Planner](https://apps.apple.com/ca/app/ynab-budget-money-planner/id1010865877) | You Need A Budget LLC | #4 Finance | 4.58 | 4,629 | 2015-10-20 |
 
 ## New and paying
 
@@ -121,21 +121,21 @@ Released in the last 365 days and already on a top-grossing chart. Most new apps
 
 | | App | Publisher | Top grossing | Age (days) | Ratings | Released |
 |--:|---|---|---|--:|--:|---|
-| 1 | [Fortnite](https://apps.apple.com/ca/app/fortnite/id6483539426) | Epic Games Inc. | #2 Games: Adventure | 220 | 23,561 | 2026-05-19 |
-| 2 | [Last Asylum: Plague](https://apps.apple.com/ca/app/last-asylum-plague/id6756989323) | WISENESS GAME ONLINE INTERNATIONAL LTD | #3 Games: Simulation | 317 | 4,534 | 2026-02-11 |
-| 3 | [Hushee: Novels You Rewrite](https://apps.apple.com/ca/app/hushee-novels-you-rewrite/id6824464908) | RIVEROLL LIMITED | #3 Books | 52 | 133 | 2026-11-03 |
-| 4 | [Whipp: Meal Planner & Recipes](https://apps.apple.com/ca/app/whipp-meal-planner-recipes/id6778126199) | EVOY LTD | #3 Food & Drink | 89 | 248 | 2026-09-27 |
-| 5 | [Google Flow](https://apps.apple.com/ca/app/google-flow/id6751294549) | Google | #3 Graphics & Design | 107 | 17 | 2026-09-09 |
-| 6 | [Package Tracker - TrackPack](https://apps.apple.com/ca/app/package-tracker-trackpack/id6762376278) | EpicScale Inc | #4 Shopping | 191 | 155 | 2026-06-17 |
-| 7 | [Grok Build](https://apps.apple.com/ca/app/grok-build/id6767085653) | X Corp. | #4 Developer Tools | 180 | 172 | 2026-06-28 |
-| 8 | [Photo Video Creator - ProVideo](https://apps.apple.com/ca/app/photo-video-creator-provideo/id6756776435) | JEWEL LIMITED | #4 Graphics & Design | 261 | 53 | 2026-04-08 |
-| 9 | [NeatEat Recipes & Meal Planner](https://apps.apple.com/ca/app/neateat-recipes-meal-planner/id6783742855) | Streamline Merch LLC | #5 Food & Drink | 161 | 175 | 2026-07-17 |
-| 10 | [Grok Bot](https://apps.apple.com/ca/app/grok-bot/id6794501026) | X Corp. | #6 Productivity | 136 | 2,746 | 2026-08-11 |
-| 11 | [BibleScroll: Christian Focus](https://apps.apple.com/ca/app/biblescroll-christian-focus/id6755406222) | Screen Detox Inc | #6 Reference | 327 | 1,064 | 2026-02-01 |
-| 12 | [Yuma: Weekly Meal Planner](https://apps.apple.com/ca/app/yuma-weekly-meal-planner/id6811329112) | Nolca (Pty) Ltd | #6 Food & Drink | 100 | 95 | 2026-09-16 |
-| 13 | [Double Holo: TCG Card Scanner](https://apps.apple.com/ca/app/double-holo-tcg-card-scanner/id6759494054) | Double Holo Inc. | #6 Shopping | 288 | 93 | 2026-03-12 |
-| 14 | [Songless.fm ~ Guess the Song!](https://apps.apple.com/ca/app/songless-fm-guess-the-song/id6804464432) | Melodico LLC | #6 Games: Trivia | 105 | 124 | 2026-09-11 |
-| 15 | [Muse from Meta](https://apps.apple.com/ca/app/muse-from-meta/id6760173601) | Meta Platforms, Inc. | #7 Productivity | 98 | 179,646 | 2026-09-18 |
+| 1 | [Hushee: Novels You Rewrite](https://apps.apple.com/ca/app/hushee-novels-you-rewrite/id6824464908) | RIVEROLL LIMITED | #2 Books | 53 | 135 | 2026-11-03 |
+| 2 | [Fortnite](https://apps.apple.com/ca/app/fortnite/id6483539426) | Epic Games Inc. | #3 Games: Action | 221 | 23,685 | 2026-05-19 |
+| 3 | [Last Asylum: Plague](https://apps.apple.com/ca/app/last-asylum-plague/id6756989323) | WISENESS GAME ONLINE INTERNATIONAL LTD | #3 Games: Simulation | 318 | 4,542 | 2026-02-11 |
+| 4 | [Whipp: Meal Planner & Recipes](https://apps.apple.com/ca/app/whipp-meal-planner-recipes/id6778126199) | EVOY LTD | #3 Food & Drink | 90 | 250 | 2026-09-27 |
+| 5 | [Google Flow](https://apps.apple.com/ca/app/google-flow/id6751294549) | Google | #3 Graphics & Design | 108 | 17 | 2026-09-09 |
+| 6 | [Marvel Comics](https://apps.apple.com/ca/app/marvel-comics/id6818062526) | WEBTOON ENTERTAINMENT INC. | #4 Books | 40 | 42 | 2026-11-16 |
+| 7 | [Package Tracker - TrackPack](https://apps.apple.com/ca/app/package-tracker-trackpack/id6762376278) | EpicScale Inc | #4 Shopping | 192 | 157 | 2026-06-17 |
+| 8 | [Grok Build](https://apps.apple.com/ca/app/grok-build/id6767085653) | X Corp. | #5 Developer Tools | 181 | 172 | 2026-06-28 |
+| 9 | [Photo Video Creator - ProVideo](https://apps.apple.com/ca/app/photo-video-creator-provideo/id6756776435) | JEWEL LIMITED | #5 Graphics & Design | 262 | 53 | 2026-04-08 |
+| 10 | [Butcher Hero: Monster Idle RPG](https://apps.apple.com/ca/app/butcher-hero-monster-idle-rpg/id6757722046) | MULTICAST GAMES LIMITED | #5 Games: Role Playing | 344 | 1,886 | 2026-01-16 |
+| 11 | [Grok Bot](https://apps.apple.com/ca/app/grok-bot/id6794501026) | X Corp. | #6 Productivity | 137 | 2,757 | 2026-08-11 |
+| 12 | [Yuma: Weekly Meal Planner](https://apps.apple.com/ca/app/yuma-weekly-meal-planner/id6811329112) | Nolca (Pty) Ltd | #6 Food & Drink | 101 | 95 | 2026-09-16 |
+| 13 | [Digital Neon Night Clock](https://apps.apple.com/ca/app/digital-neon-night-clock/id6757998015) | Rihlat Riasah | #6 Developer Tools | 317 | 5 | 2026-02-12 |
+| 14 | [Big Potato](https://apps.apple.com/ca/app/big-potato/id6748294939) | Big Potato Ltd. | #6 Games: Trivia | 324 | 2 | 2026-02-05 |
+| 15 | [Bâtir à Rabais: prix matériaux](https://apps.apple.com/ca/app/b%C3%A2tir-%C3%A0-rabais-prix-mat%C3%A9riaux/id6820545873) | Bâtir à Rabais | #7 Shopping | 67 | 5 | 2026-10-20 |
 
 ## Earning without updates
 
@@ -143,43 +143,43 @@ On a top-grossing chart but not updated in over a year. People still pay for the
 
 | | App | Publisher | Top grossing | Last update | Ratings | Released |
 |--:|---|---|---|--:|--:|---|
-| 1 | [BingeCherry-Meet Novels Here](https://apps.apple.com/ca/app/bingecherry-meet-novels-here/id6590616349) | THE HIGH STOOL LIMITED | #11 Games: Music | 2024-12-25 | 2 | 2024-12-02 |
-| 2 | [Idle Heroes - Idle Games](https://apps.apple.com/ca/app/idle-heroes-idle-games/id1153461915) | DHGames Limited | #18 Games: Role Playing | 2025-11-26 | 14,865 | 2016-11-09 |
-| 3 | [Incredibox](https://apps.apple.com/ca/app/incredibox/id1093131935) | So Far So Good | #18 Games: Music | 2025-12-10 | 4,468 | 2016-03-27 |
-| 4 | [Adult Charades Party Game](https://apps.apple.com/ca/app/adult-charades-party-game/id1059177218) | Appcano LLC | #23 Games: Trivia | 2024-07-19 | 209 | 2015-11-23 |
-| 5 | [TaleTrail-Story Stream](https://apps.apple.com/ca/app/taletrail-story-stream/id6720741253) | TOP TABLE PERSONNEL LTD | #24 Games: Word | 2024-10-08 | 3 | 2024-10-07 |
-| 6 | [WorldWideWeb – Mobile](https://apps.apple.com/ca/app/worldwideweb-mobile/id1623006812) | The Iconfactory | #26 Developer Tools | 2025-09-15 | 6 | 2022-06-02 |
-| 7 | [GoSnowmobiling NB](https://apps.apple.com/ca/app/gosnowmobiling-nb/id1592377520) | MapGears inc. | #28 Navigation | 2025-11-17 | 328 | 2021-11-01 |
-| 8 | [Privault - Private Photo Vault](https://apps.apple.com/ca/app/privault-private-photo-vault/id1186436980) | Binspir Technologies Co., Ltd. | #29 Shopping | 2025-02-28 | 7,662 | 2017-01-03 |
-| 9 | [Radar & Weather Forecast](https://apps.apple.com/ca/app/radar-weather-forecast/id1520179063) | Position Mobile Ltd SEZC | #33 Weather | 2024-12-03 | 1,204 | 2020-06-25 |
-| 10 | [Snowmobile Manitoba](https://apps.apple.com/ca/app/snowmobile-manitoba/id1537839754) | MapGears inc. | #33 Navigation | 2025-11-17 | 194 | 2020-11-23 |
-| 11 | [Sask Snowmobile Trails](https://apps.apple.com/ca/app/sask-snowmobile-trails/id1537839808) | MapGears inc. | #34 Navigation | 2025-11-17 | 254 | 2020-11-27 |
-| 12 | [Essential Anatomy 5](https://apps.apple.com/ca/app/essential-anatomy-5/id596684220) | 3D4Medical from Elsevier | #34 Medical | 2022-01-22 | 2,719 | 2013-02-14 |
-| 13 | [Legit Check: AI Scanner](https://apps.apple.com/ca/app/legit-check-ai-scanner/id6746682460) | Meltem Arslan | #35 Shopping | 2025-06-22 | 13 | 2025-06-03 |
-| 14 | [Hollywood Movie Star Life Sim](https://apps.apple.com/ca/app/hollywood-movie-star-life-sim/id6445923456) | Chimpanzee, LLC | #35 Games: Music | 2025-12-10 | 1,464 | 2023-03-05 |
-| 15 | [Most Likely To: Group Games](https://apps.apple.com/ca/app/most-likely-to-group-games/id1225246161) | Boris Mikic | #35 Games: Word | 2025-09-24 | 505 | 2017-04-19 |
+| 1 | [BingeCherry-Meet Novels Here](https://apps.apple.com/ca/app/bingecherry-meet-novels-here/id6590616349) | THE HIGH STOOL LIMITED | #7 Games: Music | 2024-12-25 | 2 | 2024-12-02 |
+| 2 | [Weather Underground: Local Map](https://apps.apple.com/ca/app/weather-underground-local-map/id486154808) | Weather Underground, LLC | #14 Weather | 2025-06-30 | 427 | 2011-12-21 |
+| 3 | [Incredibox](https://apps.apple.com/ca/app/incredibox/id1093131935) | So Far So Good | #14 Games: Music | 2025-12-10 | 4,472 | 2016-03-27 |
+| 4 | [Wifi Analyzer: Network Scanner](https://apps.apple.com/ca/app/wifi-analyzer-network-scanner/id1578710731) | Muhammet Yalcın Ozdemir Halil Ibrahim Karahan Mustafa Ayten Kupertino Bilisim Yazılım K.S | #16 Developer Tools | 2025-10-24 | 45 | 2022-07-22 |
+| 5 | [Idle Heroes - Idle Games](https://apps.apple.com/ca/app/idle-heroes-idle-games/id1153461915) | DHGames Limited | #17 Games: Role Playing | 2025-11-26 | 14,865 | 2016-11-09 |
+| 6 | [Privault - Private Photo Vault](https://apps.apple.com/ca/app/privault-private-photo-vault/id1186436980) | Binspir Technologies Co., Ltd. | #22 Shopping | 2025-02-28 | 7,662 | 2017-01-03 |
+| 7 | [Sask Snowmobile Trails](https://apps.apple.com/ca/app/sask-snowmobile-trails/id1537839808) | MapGears inc. | #27 Navigation | 2025-11-17 | 254 | 2020-11-27 |
+| 8 | [Adult Charades Party Game](https://apps.apple.com/ca/app/adult-charades-party-game/id1059177218) | Appcano LLC | #27 Games: Trivia | 2024-07-19 | 209 | 2015-11-23 |
+| 9 | [VinylSnap: Scan & Value Record](https://apps.apple.com/ca/app/vinylsnap-scan-value-record/id6748595105) | Next Vision Limited | #32 Reference | 2025-11-12 | 432 | 2025-08-25 |
+| 10 | [TaleTrail-Story Stream](https://apps.apple.com/ca/app/taletrail-story-stream/id6720741253) | TOP TABLE PERSONNEL LTD | #32 Games: Word | 2024-10-08 | 3 | 2024-10-07 |
+| 11 | [GoSnowmobiling NB](https://apps.apple.com/ca/app/gosnowmobiling-nb/id1592377520) | MapGears inc. | #34 Navigation | 2025-11-17 | 328 | 2021-11-01 |
+| 12 | [Radar & Weather Forecast](https://apps.apple.com/ca/app/radar-weather-forecast/id1520179063) | Position Mobile Ltd SEZC | #35 Weather | 2024-12-03 | 1,204 | 2020-06-25 |
+| 13 | [Journal de Montréal – EÉdition](https://apps.apple.com/ca/app/journal-de-montr%C3%A9al-e%C3%A9dition/id512759149) | Canoe | #35 News | 2023-06-19 | 9,218 | 2012-08-13 |
+| 14 | [Snowmobile Manitoba](https://apps.apple.com/ca/app/snowmobile-manitoba/id1537839754) | MapGears inc. | #35 Navigation | 2025-11-17 | 194 | 2020-11-23 |
+| 15 | [Prairie Locator](https://apps.apple.com/ca/app/prairie-locator/id1450755919) | Flipwire | #36 Navigation | 2024-05-28 | 16 | 2019-03-14 |
 
 ## New on the grossing charts
 
-On a top-grossing chart today and on none on 2026-12-24. "First time" means Scout has never seen the app on one before.
+On a top-grossing chart today and on none on 2026-12-25. "First time" means Scout has never seen the app on one before.
 
 | | App | Publisher | Top grossing | First time | Ratings | Released |
 |--:|---|---|---|--:|--:|---|
-| 1 | [Content Manager: AI Cleaner](https://apps.apple.com/ca/app/content-manager-ai-cleaner/id1541639300) | DevMeApp | #9 Utilities |  | 7,372 | 2021-01-06 |
-| 2 | [xTerminal - SSH Terminal Shell](https://apps.apple.com/ca/app/xterminal-ssh-terminal-shell/id1544728400) | 婉媚 邵 | #11 Developer Tools |  | 90 | 2020-12-17 |
-| 3 | [Az DevOps](https://apps.apple.com/ca/app/az-devops/id1666994628) | PURPLESOFT SRL | #12 Developer Tools |  | 6 | 2023-03-01 |
-| 4 | [Code App](https://apps.apple.com/ca/app/code-app/id1512938504) | thebaselab Ltd | #14 Developer Tools |  | 36 | 2020-05-28 |
-| 5 | [Roamtty: SSH, Mosh AI Terminal](https://apps.apple.com/ca/app/roamtty-ssh-mosh-ai-terminal/id6826986771) | 子华 袁 | #17 Developer Tools | yes | 0 | 2026-11-05 |
-| 6 | [NAS Reborn](https://apps.apple.com/ca/app/nas-reborn/id6792676995) | Anders Borum ApS | #18 Developer Tools | yes | 1 | 2026-12-02 |
-| 7 | [Idle Heroes - Idle Games](https://apps.apple.com/ca/app/idle-heroes-idle-games/id1153461915) | DHGames Limited | #18 Games: Role Playing |  | 14,865 | 2016-11-09 |
-| 8 | [The Information: Tech News](https://apps.apple.com/ca/app/the-information-tech-news/id1485459932) | The Information | #21 News |  | 5 | 2019-12-02 |
-| 9 | [Daily Bite: Save Recipes](https://apps.apple.com/ca/app/daily-bite-save-recipes/id6779701143) | Jasper Arandela | #21 Food & Drink |  | 18 | 2026-08-07 |
-| 10 | [The Stack System](https://apps.apple.com/ca/app/the-stack-system/id1534757407) | The Stack System, LP | #23 Health & Fitness |  | 716 | 2021-02-01 |
-| 11 | [SQL Practice: Learn Database](https://apps.apple.com/ca/app/sql-practice-learn-database/id6749337619) | Marton Greber | #23 Developer Tools |  | 9 | 2025-08-04 |
-| 12 | [Soul.App - The AI Friend](https://apps.apple.com/ca/app/soul-app-the-ai-friend/id6755092667) | Soul Global, Inc. | #24 Books | yes | 17 | 2026-04-09 |
-| 13 | [iPacemaker Device](https://apps.apple.com/ca/app/ipacemaker-device/id1126088055) | IPACEMAKER S.R.L. | #24 Medical |  | 20 | 2016-06-25 |
-| 14 | [GenWeb｜HTML, CSS & JS IDE](https://apps.apple.com/ca/app/genweb-html-css-js-ide/id6841205261) | 敏飞 陈 | #24 Developer Tools | yes | 0 | 2026-12-10 |
-| 15 | [Couple Games & Quiz DuoReveal](https://apps.apple.com/ca/app/couple-games-quiz-duoreveal/id6758341475) | Florian Gateau | #24 Games: Trivia |  | 3 | 2026-09-16 |
+| 1 | [5 Minute Clinical Consult](https://apps.apple.com/ca/app/5-minute-clinical-consult/id301865751) | Unbound Medicine, Inc. | #17 Medical |  | 117 | 2009-03-27 |
+| 2 | [Thrifted: Scan & Price Clothes](https://apps.apple.com/ca/app/thrifted-scan-price-clothes/id6757867446) | Luke Tucich | #17 Shopping |  | 0 | 2026-01-26 |
+| 3 | [Wearboard: Clothes Finder](https://apps.apple.com/ca/app/wearboard-clothes-finder/id6760562103) | Sergio Barriga Marin | #18 Shopping |  | 2 | 2026-04-14 |
+| 4 | [Doctor’s Hour: Meal Prep](https://apps.apple.com/ca/app/doctors-hour-meal-prep/id6836112346) | COOPER JEREMY PAGE | #19 Food & Drink | yes | 0 | 2026-12-03 |
+| 5 | [Easy CSV Editor Mobile](https://apps.apple.com/ca/app/easy-csv-editor-mobile/id1634410417) | VDT LABS S.R.L. | #19 Developer Tools | yes | 8 | 2022-08-30 |
+| 6 | [Outpost Alerts](https://apps.apple.com/ca/app/outpost-alerts/id6777955638) | Julian Burst | #21 Shopping |  | 0 | 2026-09-30 |
+| 7 | [Quizado: Trivia Party Games](https://apps.apple.com/ca/app/quizado-trivia-party-games/id1610106151) | Hernas OÜ | #21 Games: Trivia |  | 2 | 2022-03-31 |
+| 8 | [Osmosis - Nursing Exam Prep](https://apps.apple.com/ca/app/osmosis-nursing-exam-prep/id1618951054) | Knowledge Diffusion | #22 Medical |  | 87 | 2022-05-03 |
+| 9 | [UpToDate Expert AI](https://apps.apple.com/ca/app/uptodate-expert-ai/id6756627759) | UpToDate, Inc. | #24 Medical |  | 225 | 2026-04-24 |
+| 10 | [Garmin Pilot](https://apps.apple.com/ca/app/garmin-pilot/id340917615) | Garmin DCI | #25 Weather |  | 213 | 2009-12-23 |
+| 11 | [DishSavvy: Recipes & Groceries](https://apps.apple.com/ca/app/dishsavvy-recipes-groceries/id6771396319) | 9563-4523 Quebec inc. | #26 Food & Drink |  | 24 | 2026-06-11 |
+| 12 | [Sniper for ebay bid auctions](https://apps.apple.com/ca/app/sniper-for-ebay-bid-auctions/id490091459) | THINKLAB GmbH | #26 Shopping |  | 168 | 2013-08-16 |
+| 13 | [Pupify](https://apps.apple.com/ca/app/pupify/id6756093362) | Connie Williamson | #27 Shopping |  | 0 | 2026-05-12 |
+| 14 | [Vinmate](https://apps.apple.com/ca/app/vinmate/id6553987392) | Tianjin Liuzhong Technology Co., Ltd | #28 Travel | yes | 0 | 2024-07-18 |
+| 15 | [Riley: Child Development Coach](https://apps.apple.com/ca/app/riley-child-development-coach/id6738063220) | Riley Collective | #28 Medical |  | 20 | 2024-11-20 |
 
 ## Listing changes this week
 
@@ -189,34 +189,34 @@ Apps on a top-grossing chart that changed their name, price, in-app purchases, s
 |---|---|---|---|
 | [Yuma: Weekly Meal Planner](https://apps.apple.com/ca/app/yuma-weekly-meal-planner/id6811329112) | #6 Food & Drink | 2026-12-23 | Publisher name changed from Adrien Long to Nolca (Pty) Ltd. |
 | [Yuma: Weekly Meal Planner](https://apps.apple.com/ca/app/yuma-weekly-meal-planner/id6811329112) | #6 Food & Drink | 2026-12-23 | Seller changed from Adrien Long to Nolca (Pty) Ltd. |
-| [Double Holo: TCG Card Scanner](https://apps.apple.com/ca/app/double-holo-tcg-card-scanner/id6759494054) | #6 Shopping | 2026-12-22 | Renamed from “Double Holo: Card Scanner” to “Double Holo: TCG Card Scanner”. |
-| [Content Manager: AI Cleaner](https://apps.apple.com/ca/app/content-manager-ai-cleaner/id1541639300) | #9 Utilities | 2026-12-21 | Renamed from “Content Manager: AI Сleaner” to “Content Manager: AI Cleaner”. |
-| [RatePunk: Cheap Flight Deals](https://apps.apple.com/ca/app/ratepunk-cheap-flight-deals/id1607823726) | #11 Travel | 2026-12-24 | Renamed from “RatePunk: Flight Search” to “RatePunk: Cheap Flight Deals”. |
-| [Offroad Outlaws: Truck Games](https://apps.apple.com/ca/app/offroad-outlaws-truck-games/id1286538410) | #12 Games: Racing | 2026-12-24 | Renamed from “Offroad Outlaws” to “Offroad Outlaws: Truck Games”. |
-| [nymph: Open-Minded Dating App](https://apps.apple.com/ca/app/nymph-open-minded-dating-app/id6475792735) | #13 Lifestyle | 2026-12-20 | Renamed from “Nymph: Open-Minded Dating App” to “nymph: Open-Minded Dating App”. |
+| [STL Viewer & STEP File - Mes3D](https://apps.apple.com/ca/app/stl-viewer-step-file-mes3d/id6761634572) | #8 Developer Tools | 2026-12-20 | Renamed from “STL & STEP File Viewer - Mes3D” to “STL Viewer & STEP File - Mes3D”. |
+| [RatePunk: Cheap Flight Deals](https://apps.apple.com/ca/app/ratepunk-cheap-flight-deals/id1607823726) | #9 Travel | 2026-12-24 | Renamed from “RatePunk: Flight Search” to “RatePunk: Cheap Flight Deals”. |
+| [nymph: Open-Minded Dating App](https://apps.apple.com/ca/app/nymph-open-minded-dating-app/id6475792735) | #10 Lifestyle | 2026-12-20 | Renamed from “Nymph: Open-Minded Dating App” to “nymph: Open-Minded Dating App”. |
+| [Offroad Outlaws: Truck Games](https://apps.apple.com/ca/app/offroad-outlaws-truck-games/id1286538410) | #11 Games: Racing | 2026-12-24 | Renamed from “Offroad Outlaws” to “Offroad Outlaws: Truck Games”. |
+| [Double Holo: TCG Card Scanner](https://apps.apple.com/ca/app/double-holo-tcg-card-scanner/id6759494054) | #12 Shopping | 2026-12-22 | Renamed from “Double Holo: Card Scanner” to “Double Holo: TCG Card Scanner”. |
 | [MoonX: Moon Calendar for Life](https://apps.apple.com/ca/app/moonx-moon-calendar-for-life/id1454249438) | #15 Weather | 2026-12-19 | Moved from Lifestyle to Weather. |
 | [MoonX: Moon Calendar for Life](https://apps.apple.com/ca/app/moonx-moon-calendar-for-life/id1454249438) | #15 Weather | 2026-12-19 | Renamed from “MoonX: Moon Phase Calendar” to “MoonX: Moon Calendar for Life”. |
-| [Canadian Citizenship 2027](https://apps.apple.com/ca/app/canadian-citizenship-2027/id1530490881) | #17 Reference | 2026-12-21 | Renamed from “Canadian Citizenship 2026” to “Canadian Citizenship 2027”. |
-| [Race Star 27 - Idle Manager](https://apps.apple.com/ca/app/race-star-27-idle-manager/id6782871814) | #22 Games: Racing | 2026-12-24 | Renamed from “Race Star - Team Manager Game” to “Race Star 27 - Idle Manager”. |
-| [SCRL: Photo Collage Maker](https://apps.apple.com/ca/app/scrl-photo-collage-maker/id1289057196) | #23 Photo & Video | 2026-12-24 | Renamed from “Photo Collage Maker: SCRL” to “SCRL: Photo Collage Maker”. |
-| [Reface: Face Swap AI Photo App](https://apps.apple.com/ca/app/reface-face-swap-ai-photo-app/id1488782587) | #24 Graphics & Design | 2026-12-24 | Renamed from “Reface: Face Swap, Hair Editor” to “Reface: Face Swap AI Photo App”. |
-| [Lords Mobile: Dune Survival](https://apps.apple.com/ca/app/lords-mobile-dune-survival/id1071976327) | #24 Games: Role Playing | 2026-12-21 | Renamed from “Lords Mobile: Kingdom Wars” to “Lords Mobile: Dune Survival”. |
-| [82-0.com™](https://apps.apple.com/ca/app/82-0-com/id6780195090) | #36 Games: Sports | 2026-12-23 | Renamed from “82-0.com” to “82-0.com™”. |
-| [Boomit Party: Most Likely To](https://apps.apple.com/ca/app/boomit-party-most-likely-to/id1526940871) | #41 Games: Trivia | 2026-12-19 | Renamed from “Boomit - Most Likely” to “Boomit Party: Most Likely To”. |
-| [Scroll The Bible: Bible Widget](https://apps.apple.com/ca/app/scroll-the-bible-bible-widget/id6756558351) | #42 Books | 2026-12-25 | Renamed from “Scroll The Bible” to “Scroll The Bible: Bible Widget”. |
-| [Blaire: Budget & Savings Goals](https://apps.apple.com/ca/app/blaire-budget-savings-goals/id6812949147) | #43 Finance | 2026-12-21 | Publisher name changed from Timothy Iyere to Blaire Labs, Inc. |
-| [Blaire: Budget & Savings Goals](https://apps.apple.com/ca/app/blaire-budget-savings-goals/id6812949147) | #43 Finance | 2026-12-21 | Seller changed from Timothy Iyere to Blaire Labs, Inc. |
-| [iQIYI - Drama, Anime, Show](https://apps.apple.com/ca/app/iqiyi-drama-anime-show/id1461999674) | #44 Entertainment | 2026-12-23 | Renamed from “iQIYI - Dramas, Anime, Shows” to “iQIYI - Drama, Anime, Show”. |
-| [StageStar: Pop Star Simulator](https://apps.apple.com/ca/app/stagestar-pop-star-simulator/id6745702548) | #47 Games: Music | 2026-12-24 | Renamed from “StageStar” to “StageStar: Pop Star Simulator”. |
-| [Sneaker AI: Shoe Identifier](https://apps.apple.com/ca/app/sneaker-ai-shoe-identifier/id6554000664) | #47 Shopping | 2026-12-19 | Renamed from “Sneaker AI: Shoe Authenticator” to “Sneaker AI: Shoe Identifier”. |
-| [NCLEX 2027 \| Prep RN & PN Test](https://apps.apple.com/ca/app/nclex-2027-prep-rn-pn-test/id6742110991) | #51 Medical | 2026-12-23 | Renamed from “NCLEX \| Prep RN Nursing Test” to “NCLEX 2027 \| Prep RN & PN Test”. |
-| [UDisc: Disc Golf Maps & Scores](https://apps.apple.com/ca/app/udisc-disc-golf-maps-scores/id1072228953) | #54 Sports | 2026-12-18 | Renamed from “UDisc: Disc Golf Maps & Score” to “UDisc: Disc Golf Maps & Scores”. |
-| [Subscription Manager: Submo](https://apps.apple.com/ca/app/subscription-manager-submo/id6796041389) | #55 Finance | 2026-12-18 | Renamed from “Cancel Subscriptions: Submo” to “Subscription Manager: Submo”. |
-| [Racing Kingdom: Drag Car Games](https://apps.apple.com/ca/app/racing-kingdom-drag-car-games/id6468027706) | #62 Games: Racing | 2026-12-22 | Renamed from “Racing Kingdom: Car Drag Race” to “Racing Kingdom: Drag Car Games”. |
-| [Authenticator App ∞](https://apps.apple.com/ca/app/authenticator-app/id6742086933) | #64 Productivity | 2026-12-18 | Publisher name changed from Small Steps LLC to Rushdata Limited. |
-| [Authenticator App ∞](https://apps.apple.com/ca/app/authenticator-app/id6742086933) | #64 Productivity | 2026-12-18 | Seller changed from Small Steps LLC to Rushdata Limited. |
-| [Social Gamebox: Party Games](https://apps.apple.com/ca/app/social-gamebox-party-games/id6503262430) | #65 Games: Board | 2026-12-24 | Renamed from “Social Gamebox: Impostor Game” to “Social Gamebox: Party Games”. |
-| [PennyGuard: Subscriptions](https://apps.apple.com/ca/app/pennyguard-subscriptions/id6818531544) | #66 Finance | 2026-12-24 | Renamed from “PennyGuard” to “PennyGuard: Subscriptions”. |
+| [Canadian Citizenship 2027](https://apps.apple.com/ca/app/canadian-citizenship-2027/id1530490881) | #16 Reference | 2026-12-21 | Renamed from “Canadian Citizenship 2026” to “Canadian Citizenship 2027”. |
+| [Content Manager: AI Cleaner](https://apps.apple.com/ca/app/content-manager-ai-cleaner/id1541639300) | #16 Utilities | 2026-12-21 | Renamed from “Content Manager: AI Сleaner” to “Content Manager: AI Cleaner”. |
+| [Race Star 27 - Idle Manager](https://apps.apple.com/ca/app/race-star-27-idle-manager/id6782871814) | #20 Games: Racing | 2026-12-24 | Renamed from “Race Star - Team Manager Game” to “Race Star 27 - Idle Manager”. |
+| [SCRL: Photo Collage Maker](https://apps.apple.com/ca/app/scrl-photo-collage-maker/id1289057196) | #21 Photo & Video | 2026-12-24 | Renamed from “Photo Collage Maker: SCRL” to “SCRL: Photo Collage Maker”. |
+| [Reface: Face Swap AI Photo App](https://apps.apple.com/ca/app/reface-face-swap-ai-photo-app/id1488782587) | #21 Graphics & Design | 2026-12-24 | Renamed from “Reface: Face Swap, Hair Editor” to “Reface: Face Swap AI Photo App”. |
+| [Blaire: Budget & Savings Goals](https://apps.apple.com/ca/app/blaire-budget-savings-goals/id6812949147) | #28 Finance | 2026-12-21 | Publisher name changed from Timothy Iyere to Blaire Labs, Inc. |
+| [Blaire: Budget & Savings Goals](https://apps.apple.com/ca/app/blaire-budget-savings-goals/id6812949147) | #28 Finance | 2026-12-21 | Seller changed from Timothy Iyere to Blaire Labs, Inc. |
+| [82-0.com™](https://apps.apple.com/ca/app/82-0-com/id6780195090) | #30 Games: Sports | 2026-12-23 | Renamed from “82-0.com” to “82-0.com™”. |
+| [Scroll The Bible: Bible Widget](https://apps.apple.com/ca/app/scroll-the-bible-bible-widget/id6756558351) | #31 Books | 2026-12-25 | Renamed from “Scroll The Bible” to “Scroll The Bible: Bible Widget”. |
+| [Lords Mobile: Dune Survival](https://apps.apple.com/ca/app/lords-mobile-dune-survival/id1071976327) | #32 Games: Role Playing | 2026-12-21 | Renamed from “Lords Mobile: Kingdom Wars” to “Lords Mobile: Dune Survival”. |
+| [PennyGuard: Subscriptions](https://apps.apple.com/ca/app/pennyguard-subscriptions/id6818531544) | #41 Finance | 2026-12-24 | Renamed from “PennyGuard” to “PennyGuard: Subscriptions”. |
+| [StageStar: Pop Star Simulator](https://apps.apple.com/ca/app/stagestar-pop-star-simulator/id6745702548) | #42 Games: Music | 2026-12-24 | Renamed from “StageStar” to “StageStar: Pop Star Simulator”. |
+| [NCLEX 2027 \| Prep RN & PN Test](https://apps.apple.com/ca/app/nclex-2027-prep-rn-pn-test/id6742110991) | #42 Medical | 2026-12-23 | Renamed from “NCLEX \| Prep RN Nursing Test” to “NCLEX 2027 \| Prep RN & PN Test”. |
+| [Canada VPN Proxy – Windscribe](https://apps.apple.com/ca/app/canada-vpn-proxy-windscribe/id1129435228) | #46 Utilities | 2026-12-22 | Moved from Productivity to Utilities. |
+| [iQIYI - Drama, Anime, Show](https://apps.apple.com/ca/app/iqiyi-drama-anime-show/id1461999674) | #49 Entertainment | 2026-12-23 | Renamed from “iQIYI - Dramas, Anime, Shows” to “iQIYI - Drama, Anime, Show”. |
+| [Boomit Party: Most Likely To](https://apps.apple.com/ca/app/boomit-party-most-likely-to/id1526940871) | #49 Games: Trivia | 2026-12-19 | Renamed from “Boomit - Most Likely” to “Boomit Party: Most Likely To”. |
+| [Server Pal: Tip Tracker](https://apps.apple.com/ca/app/server-pal-tip-tracker/id1619187216) | #51 Finance | 2026-12-26 | Renamed from “Waiter Pal: Tip Tracker” to “Server Pal: Tip Tracker”. |
+| [Life Bible](https://apps.apple.com/ca/app/life-bible/id325955298) | #51 Reference | 2026-12-22 | Renamed from “Life Bible App” to “Life Bible”. |
+| [Racing Kingdom: Drag Car Games](https://apps.apple.com/ca/app/racing-kingdom-drag-car-games/id6468027706) | #52 Games: Racing | 2026-12-22 | Renamed from “Racing Kingdom: Car Drag Race” to “Racing Kingdom: Drag Car Games”. |
+| [Decadio: Guess the Song](https://apps.apple.com/ca/app/decadio-guess-the-song/id6761669807) | #56 Games: Music | 2026-12-26 | Renamed from “HitstMusic: Guess the Song” to “Decadio: Guess the Song”. |
+| [Crsel: 2026 Recap Maker](https://apps.apple.com/ca/app/crsel-2026-recap-maker/id6744095828) | #56 Photo & Video | 2026-12-23 | Renamed from “Crsel: Templates & Story Maker” to “Crsel: 2026 Recap Maker”. |
 
 ## Vanished from the App Store
 
@@ -224,6 +224,8 @@ Apps that were on a chart and that Apple no longer lists in this country, two sc
 
 | App | Publisher | Best place seen | Found missing |
 |---|---|---|---|
+| Actu Afrique Pro | BSMART COMPANY | #78 paid, News | 2026-12-25 |
+| Notiva: Sight Reading Trainer | ALEXANDER MONTGOMERY SMITH | #81 paid, Music | 2026-12-25 |
 | Light Wars AR Laser Tag Party | MagicLabSolutions | #2 free, Games: Action | 2026-12-24 |
 | Real-time GPS Location Sharing | Van Hoa Nguyen | #5 free, Navigation | 2026-12-24 |
 | G-Whizz! Plus for Google Apps - The #1 Apps Browser | Richard A Bloomfield Jr. | #12 paid, Social Networking | 2026-12-24 |
@@ -245,7 +247,6 @@ Apps that were on a chart and that Apple no longer lists in this country, two sc
 | Vari: Video, Connect & Live | TUAN PHUONG MECHANICAL & CONSTRUCTION COMPANY LIMITED | #40 grossing, Social Networking | 2026-12-23 |
 | Weather Plus: Radar & Forecast | AvnTech Inc. | #51 grossing, Weather | 2026-12-23 |
 | Glive. | ZERINA VERDEL | #73 grossing, Graphics & Design | 2026-12-23 |
-| Nuance AI - Video Chat labs | Govan Mawlood | #74 grossing, Business | 2026-12-23 |
 | القرآن الكريم - رحلة أعمق | AvnTech Inc. | #76 grossing, Books | 2026-12-23 |
 | Climbo. | Gray Wade Boulware | #78 grossing, Sports | 2026-12-23 |
 | Land of Arielia | MEDIAMAP LIMITED SRL | #93 grossing, Games: Adventure | 2026-12-23 |
@@ -253,7 +254,6 @@ Apps that were on a chart and that Apple no longer lists in this country, two sc
 | FODMAPLAB: Low FODMAP Diet App | Friebe Mobile | #5 paid, Food & Drink | 2026-12-22 |
 | The ROLEX Enthusiast | Klaas Kremer | #12 paid, Lifestyle | 2026-12-22 |
 | Antigravity: Mobile Editor | Salih Etka Akagunduz | #20 grossing, Developer Tools | 2026-12-22 |
-| NekoAI | David Nemec | #28 paid, Photo & Video | 2026-12-22 |
 
 ## Climbing the grossing charts
 
@@ -261,21 +261,21 @@ Places gained on the same top-grossing chart over the last 7 days.
 
 | | App | Publisher | Top grossing | Places gained | Ratings | Released |
 |--:|---|---|---|--:|--:|---|
-| 1 | [RCKit - RevenueCat Dashboard](https://apps.apple.com/ca/app/rckit-revenuecat-dashboard/id1544144499) | Dylan Lualdi | #6 Developer Tools | +88 | 34 | 2020-12-12 |
-| 2 | [xTerminal - SSH Terminal Shell](https://apps.apple.com/ca/app/xterminal-ssh-terminal-shell/id1544728400) | 婉媚 邵 | #11 Developer Tools | +86 | 90 | 2020-12-17 |
-| 3 | [Inspect Browser](https://apps.apple.com/ca/app/inspect-browser/id1203594958) | Parallax Dynamics Inc. | #15 Developer Tools | +80 | 11 | 2017-02-09 |
-| 4 | [Toy Value Scanner for Funko](https://apps.apple.com/ca/app/toy-value-scanner-for-funko/id6748356485) | Dung Vu | #16 Shopping | +79 | 42 | 2025-07-10 |
-| 5 | [FlutterFlow Studio](https://apps.apple.com/ca/app/flutterflow-studio/id6457995947) | FlutterFlow | #8 Developer Tools | +79 | 6 | 2023-09-14 |
-| 6 | [Google](https://apps.apple.com/ca/app/google/id284815942) | Google | #3 Utilities | +67 | 540,568 | 2019-02-12 |
-| 7 | [HopUp - Airsoft Marketplace](https://apps.apple.com/ca/app/hopup-airsoft-marketplace/id1128903141) | HopUp | #32 Shopping | +67 | 617 | 2016-07-05 |
-| 8 | [Fire Emblem Heroes](https://apps.apple.com/ca/app/fire-emblem-heroes/id1181774280) | Nintendo Co., Ltd. | #19 Games: Role Playing | +66 | 12,994 | 2017-02-02 |
-| 9 | [Jackpot Madness Slots Casino](https://apps.apple.com/ca/app/jackpot-madness-slots-casino/id1355023074) | Bagelcode, Inc. | #34 Games: Casino | +65 | 756 | 2018-04-25 |
-| 10 | [Coya: Makeup Match & Analysis](https://apps.apple.com/ca/app/coya-makeup-match-analysis/id6762293717) | Bluehoney Creative Consulting LLC | #30 Shopping | +64 | 0 | 2026-04-26 |
-| 11 | [Find the Imposter](https://apps.apple.com/ca/app/find-the-imposter/id6745120053) | Sven Vucak | #29 Games: Word | +64 | 1,622 | 2025-05-18 |
-| 12 | [Music Star - Life Simulator](https://apps.apple.com/ca/app/music-star-life-simulator/id6443602573) | Chimpanzee, LLC | #25 Games: Music | +64 | 2,101 | 2022-10-03 |
-| 13 | [MSK Sono: Ultrasound Guide](https://apps.apple.com/ca/app/msk-sono-ultrasound-guide/id6765696708) | The Bold Apps | #19 Medical | +61 | 7 | 2026-06-09 |
-| 14 | [TapSheet: Budget App](https://apps.apple.com/ca/app/tapsheet-budget-app/id6757964945) | AVIAN JONAS LEUNG | #26 Finance | +60 | 287 | 2026-01-27 |
-| 15 | [RecipeBox - Save Your Recipes!](https://apps.apple.com/ca/app/recipebox-save-your-recipes/id1433840494) | RecipeBox, LLC | #30 Food & Drink | +58 | 1,130 | 2018-11-13 |
+| 1 | [RCKit - RevenueCat Dashboard](https://apps.apple.com/ca/app/rckit-revenuecat-dashboard/id1544144499) | Dylan Lualdi | #17 Developer Tools | +80 | 34 | 2020-12-12 |
+| 2 | [Backbone — Next-Level Play](https://apps.apple.com/ca/app/backbone-next-level-play/id1449660663) | Backbone Labs, Inc. (US) | #19 Social Networking | +73 | 3,390 | 2020-10-17 |
+| 3 | [xTerminal - SSH Terminal Shell](https://apps.apple.com/ca/app/xterminal-ssh-terminal-shell/id1544728400) | 婉媚 邵 | #27 Developer Tools | +73 | 90 | 2020-12-17 |
+| 4 | [Pupify](https://apps.apple.com/ca/app/pupify/id6756093362) | Connie Williamson | #27 Shopping | +72 | 0 | 2026-05-12 |
+| 5 | [VoiceMap: Audio Tour Guides](https://apps.apple.com/ca/app/voicemap-audio-tour-guides/id852027939) | Audio Guide | #27 Travel | +69 | 356 | 2014-06-07 |
+| 6 | [Limits: AI Usage Tracker](https://apps.apple.com/ca/app/limits-ai-usage-tracker/id6783130074) | Pranav Karthik Mruthyunjayan | #11 Developer Tools | +69 | 5 | 2026-07-14 |
+| 7 | [Google](https://apps.apple.com/ca/app/google/id284815942) | Google | #3 Utilities | +67 | 541,060 | 2019-02-12 |
+| 8 | [Inspect Browser](https://apps.apple.com/ca/app/inspect-browser/id1203594958) | Parallax Dynamics Inc. | #32 Developer Tools | +66 | 11 | 2017-02-09 |
+| 9 | [Music Star - Life Simulator](https://apps.apple.com/ca/app/music-star-life-simulator/id6443602573) | Chimpanzee, LLC | #31 Games: Music | +66 | 2,102 | 2022-10-03 |
+| 10 | [Scroll The Bible: Bible Widget](https://apps.apple.com/ca/app/scroll-the-bible-bible-widget/id6756558351) | Gabriel Jacobson | #31 Books | +65 | 217 | 2025-12-17 |
+| 11 | [猫耳FM(M站) - 让广播剧流行起来](https://apps.apple.com/ca/app/%E7%8C%AB%E8%80%B3fm-m%E7%AB%99-%E8%AE%A9%E5%B9%BF%E6%92%AD%E5%89%A7%E6%B5%81%E8%A1%8C%E8%B5%B7%E6%9D%A5/id1148465254) | Chongqing Zhaimiao Technology Co.,Ltd | #25 Music | +64 | 92 | 2016-09-11 |
+| 12 | [Noom Weight Loss, Food Tracker](https://apps.apple.com/ca/app/noom-weight-loss-food-tracker/id634598719) | Noom, Inc. | #21 Health & Fitness | +63 | 87,821 | 2013-05-09 |
+| 13 | [Find the Imposter](https://apps.apple.com/ca/app/find-the-imposter/id6745120053) | Sven Vucak | #29 Games: Word | +62 | 1,632 | 2025-05-18 |
+| 14 | [Delta by etoro](https://apps.apple.com/ca/app/delta-by-etoro/id1288676542) | Opus Labs CVBA | #20 Finance | +61 | 1,640 | 2017-09-25 |
+| 15 | [Fire Emblem Heroes](https://apps.apple.com/ca/app/fire-emblem-heroes/id1181774280) | Nintendo Co., Ltd. | #25 Games: Role Playing | +60 | 12,994 | 2017-02-02 |
 
 ## Ratings momentum
 
@@ -283,21 +283,21 @@ Fastest ratings growth over 7 days relative to size. Ratings are a rough proxy f
 
 | | App | Publisher | Top grossing | New ratings (7d) | Ratings | Released |
 |--:|---|---|---|--:|--:|---|
-| 1 | [Claude Duet by Anthropic](https://apps.apple.com/ca/app/claude-duet-by-anthropic/id6803276000) | Anthropic PBC |  | +782 | 782 | 2026-12-09 |
-| 2 | [Ratfall — Plague Survival](https://apps.apple.com/ca/app/ratfall-plague-survival/id6824460055) | SayGames LTD |  | +98 | 99 | 2026-12-16 |
-| 3 | [Skyblade: Idle Immortal](https://apps.apple.com/ca/app/skyblade-idle-immortal/id6761033889) | Boltray Games | #44 Games: Role Playing | +89 | 89 | 2026-12-17 |
-| 4 | [Word Spot!](https://apps.apple.com/ca/app/word-spot/id6829762228) | Agave Plus |  | +191 | 194 | 2026-12-05 |
-| 5 | [Mochimoji: Emoji Battery](https://apps.apple.com/ca/app/mochimoji-emoji-battery/id6814317329) | Dao thi Ngoc Mai |  | +41 | 41 | 2026-11-25 |
-| 6 | [Yarn Sort Craze!](https://apps.apple.com/ca/app/yarn-sort-craze/id6838203800) | Brave HK Limited |  | +35 | 36 | 2026-12-01 |
-| 7 | [Playout: Get Rewarded](https://apps.apple.com/ca/app/playout-get-rewarded/id6839538233) | TesterMAX |  | +920 | 954 | 2026-12-11 |
-| 8 | [Guess The Answer: Trivia Game](https://apps.apple.com/ca/app/guess-the-answer-trivia-game/id6819648405) | MNO GO APPS LTD |  | +73 | 81 | 2026-12-08 |
-| 9 | [Blaire: Budget & Savings Goals](https://apps.apple.com/ca/app/blaire-budget-savings-goals/id6812949147) | Blaire Labs, Inc | #43 Finance | +43 | 50 | 2026-12-01 |
-| 10 | [Base Demolish](https://apps.apple.com/ca/app/base-demolish/id6797715356) | Voodoo |  | +1,279 | 1,496 | 2026-09-07 |
-| 11 | [Pachinko RPG - Tower Defense](https://apps.apple.com/ca/app/pachinko-rpg-tower-defense/id6831693385) | SayGames LTD |  | +30 | 38 | 2026-12-07 |
-| 12 | [Slice Out: Cut & Drop](https://apps.apple.com/ca/app/slice-out-cut-drop/id6837265736) | Deniz Sevincli |  | +261 | 375 | 2026-11-27 |
-| 13 | [BlockVerse: ColorBlast](https://apps.apple.com/ca/app/blockverse-colorblast/id6829641290) | EASY PLAY GAME TECHNOLOGY LIMITED | #56 Games: Casual | +103 | 151 | 2026-11-22 |
-| 14 | [Hold The Wall: Zombie Defense](https://apps.apple.com/ca/app/hold-the-wall-zombie-defense/id6840026158) | Mamboo Entertainment |  | +34 | 54 | 2026-12-01 |
-| 15 | [Idle Missile - Evolve Game](https://apps.apple.com/ca/app/idle-missile-evolve-game/id6801607933) | Voodoo |  | +93 | 153 | 2026-08-17 |
+| 1 | [Claude Duet by Anthropic](https://apps.apple.com/ca/app/claude-duet-by-anthropic/id6803276000) | Anthropic PBC |  | +852 | 857 | 2026-12-09 |
+| 2 | [Playout: Get Rewarded](https://apps.apple.com/ca/app/playout-get-rewarded/id6839538233) | TesterMAX |  | +1,038 | 1,071 | 2026-12-11 |
+| 3 | [Word Spot!](https://apps.apple.com/ca/app/word-spot/id6829762228) | Agave Plus |  | +206 | 216 | 2026-12-05 |
+| 4 | [Yarn Sort Craze!](https://apps.apple.com/ca/app/yarn-sort-craze/id6838203800) | Brave HK Limited |  | +40 | 45 | 2026-12-01 |
+| 5 | [Blaire: Budget & Savings Goals](https://apps.apple.com/ca/app/blaire-budget-savings-goals/id6812949147) | Blaire Labs, Inc | #28 Finance | +54 | 63 | 2026-12-01 |
+| 6 | [Base Demolish](https://apps.apple.com/ca/app/base-demolish/id6797715356) | Voodoo |  | +1,518 | 1,799 | 2026-09-07 |
+| 7 | [Block Bus](https://apps.apple.com/ca/app/block-bus/id6818457049) | TesterMAX |  | +71 | 88 | 2026-10-28 |
+| 8 | [Ratfall — Plague Survival](https://apps.apple.com/ca/app/ratfall-plague-survival/id6824460055) | SayGames LTD |  | +78 | 101 | 2026-12-16 |
+| 9 | [Guess The Answer: Trivia Game](https://apps.apple.com/ca/app/guess-the-answer-trivia-game/id6819648405) | MNO GO APPS LTD |  | +69 | 92 | 2026-12-08 |
+| 10 | [Slice Out: Cut & Drop](https://apps.apple.com/ca/app/slice-out-cut-drop/id6837265736) | Deniz Sevincli |  | +268 | 401 | 2026-11-27 |
+| 11 | [Pagebound: Social Book Tracker](https://apps.apple.com/ca/app/pagebound-social-book-tracker/id6751526412) | Pagebound LLC |  | +147 | 220 | 2025-10-02 |
+| 12 | [Pachinko RPG - Tower Defense](https://apps.apple.com/ca/app/pachinko-rpg-tower-defense/id6831693385) | SayGames LTD |  | +25 | 39 | 2026-12-07 |
+| 13 | [BlockVerse: ColorBlast](https://apps.apple.com/ca/app/blockverse-colorblast/id6829641290) | EASY PLAY GAME TECHNOLOGY LIMITED | #54 Games: Casual | +104 | 167 | 2026-11-22 |
+| 14 | [Hold The Wall: Zombie Defense](https://apps.apple.com/ca/app/hold-the-wall-zombie-defense/id6840026158) | Mamboo Entertainment |  | +36 | 58 | 2026-12-01 |
+| 15 | [A Button](https://apps.apple.com/ca/app/a-button/id6833645852) | Heseri Games Inc |  | +42 | 72 | 2026-11-20 |
 
 ## Staying power
 
@@ -305,21 +305,21 @@ New apps that were on a chart at least two thirds of the last 30 days.
 
 | | App | Publisher | Top grossing | Days on chart | Ratings | Released |
 |--:|---|---|---|--:|--:|---|
-| 1 | [Muse from Meta](https://apps.apple.com/ca/app/muse-from-meta/id6760173601) | Meta Platforms, Inc. | #7 Productivity | 30/30 | 179,646 | 2026-09-18 |
-| 2 | [Clash of Critters](https://apps.apple.com/ca/app/clash-of-critters/id6741567125) | Farlight Games | #10 Games: Role Playing | 30/30 | 5,413 | 2026-05-20 |
-| 3 | [Meowdoku!](https://apps.apple.com/ca/app/meowdoku/id6761760135) | Oakever Games |  | 30/30 | 46,293 | 2026-05-19 |
-| 4 | [ROLLIE'S: 35mm Film Camera](https://apps.apple.com/ca/app/rollies-35mm-film-camera/id6805318319) | 마야크루 |  | 30/30 | 47 | 2026-09-28 |
+| 1 | [Muse from Meta](https://apps.apple.com/ca/app/muse-from-meta/id6760173601) | Meta Platforms, Inc. | #8 Productivity | 30/30 | 182,319 | 2026-09-18 |
+| 2 | [Clash of Critters](https://apps.apple.com/ca/app/clash-of-critters/id6741567125) | Farlight Games | #7 Games: Role Playing | 30/30 | 5,429 | 2026-05-20 |
+| 3 | [Meowdoku!](https://apps.apple.com/ca/app/meowdoku/id6761760135) | Oakever Games |  | 30/30 | 46,721 | 2026-05-19 |
+| 4 | [2AM CAM](https://apps.apple.com/ca/app/2am-cam/id6793744610) | Aiden Magarian |  | 30/30 | 2 | 2026-09-01 |
 | 5 | [Face Witness](https://apps.apple.com/ca/app/face-witness/id6822738484) | Denis Michkarev |  | 30/30 | 2 | 2026-11-06 |
 | 6 | [Manager for Scooters](https://apps.apple.com/ca/app/manager-for-scooters/id6778099993) | Radoslaw Marciniak |  | 30/30 | 80 | 2026-06-09 |
-| 7 | [Fortnite](https://apps.apple.com/ca/app/fortnite/id6483539426) | Epic Games Inc. | #2 Games: Adventure | 30/30 | 23,561 | 2026-05-19 |
-| 8 | [Police Chief](https://apps.apple.com/ca/app/police-chief/id6757350661) | VoyagerOne | #14 Games: Strategy | 30/30 | 6,305 | 2026-05-08 |
-| 9 | [Tidy Room!](https://apps.apple.com/ca/app/tidy-room/id6831317859) | Circle Games | #21 Games: Puzzle | 30/30 | 6,946 | 2026-11-18 |
-| 10 | [Tiny Ride](https://apps.apple.com/ca/app/tiny-ride/id6775941016) | Crazy Labs | #26 Games: Racing | 30/30 | 755 | 2026-09-17 |
-| 11 | [Scritchy Scratchy](https://apps.apple.com/ca/app/scritchy-scratchy/id6758328352) | Funday Games ApS |  | 30/30 | 234 | 2026-03-18 |
-| 12 | [2AM CAM](https://apps.apple.com/ca/app/2am-cam/id6793744610) | Aiden Magarian |  | 30/30 | 2 | 2026-09-01 |
-| 13 | [Servant of the Lake](https://apps.apple.com/ca/app/servant-of-the-lake/id6748751735) | Rusty Lake |  | 30/30 | 408 | 2026-08-13 |
+| 7 | [Police Chief](https://apps.apple.com/ca/app/police-chief/id6757350661) | VoyagerOne | #9 Games: Strategy | 30/30 | 6,349 | 2026-05-08 |
+| 8 | [Hushee: Novels You Rewrite](https://apps.apple.com/ca/app/hushee-novels-you-rewrite/id6824464908) | RIVEROLL LIMITED | #2 Books | 30/30 | 135 | 2026-11-03 |
+| 9 | [Tidy Room!](https://apps.apple.com/ca/app/tidy-room/id6831317859) | Circle Games | #18 Games: Puzzle | 30/30 | 7,263 | 2026-11-18 |
+| 10 | [Tiny Ride](https://apps.apple.com/ca/app/tiny-ride/id6775941016) | Crazy Labs | #24 Games: Racing | 30/30 | 783 | 2026-09-17 |
+| 11 | [Pocket: Make Gizmos](https://apps.apple.com/ca/app/pocket-make-gizmos/id6761221765) | Meta Platforms, Inc. |  | 30/30 | 1,261 | 2026-08-28 |
+| 12 | [ROLLIE'S: 35mm Film Camera](https://apps.apple.com/ca/app/rollies-35mm-film-camera/id6805318319) | 마야크루 |  | 30/30 | 48 | 2026-09-28 |
+| 13 | [Scritchy Scratchy](https://apps.apple.com/ca/app/scritchy-scratchy/id6758328352) | Funday Games ApS |  | 30/30 | 236 | 2026-03-18 |
 | 14 | [Current - RSS Feed Reader](https://apps.apple.com/ca/app/current-rss-feed-reader/id6758530974) | Jupiter Interactive Group LLC |  | 30/30 | 18 | 2026-02-17 |
-| 15 | [Top Lords](https://apps.apple.com/ca/app/top-lords/id6767834940) | GAME SPARK PTE. LTD. | #10 Games: Strategy | 30/30 | 2,055 | 2026-06-01 |
+| 15 | [Fortnite](https://apps.apple.com/ca/app/fortnite/id6483539426) | Epic Games Inc. | #3 Games: Action | 30/30 | 23,685 | 2026-05-19 |
 
 ## What to do with this
 
