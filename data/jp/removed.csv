@@ -1,7 +1,8 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-1587193214,PROQRコードスキャナー,Best Rating Apps Limited,Business,top-grossing,6000,73,2026-12-25,2026-12-26,,
+6727005420,UFO-Man,Kake Koyo,Games,top-paid,7003,64,2026-12-24,2026-12-27,,
+1587193214,PROQRコードスキャナー,Best Rating Apps Limited,Business,top-grossing,6000,73,2026-12-25,2026-12-26,2026-12-27,
 6763616488,Surume - PS4 PS3 PS2 VITA XBOX,Dylan Mathurin,Entertainment,top-paid,6016,12,2026-12-23,2026-12-25,2026-12-26,
-1030310599,四駆伝説 - Mini 4WDレーシングシミュゲーム,Twitchy Finger Ltd,Games,top-grossing,7013,40,2026-12-23,2026-12-25,2026-12-26,
+1030310599,四駆伝説 - Mini 4WDレーシングシミュゲーム,Twitchy Finger Ltd,Games,top-grossing,7013,40,2026-12-23,2026-12-25,2026-12-26,2026-12-27
 6756912911,カウモ,tsukasa kamiya,Shopping,top-paid,6024,49,2026-12-24,2026-12-25,2026-12-26,
 6823128381,人人片单,仪帆 雷,Reference,top-free,6006,90,2026-12-24,2026-12-25,2026-12-26,
 6849102977,Light Wars AR Laser Tag Party,MagicLabSolutions,Games,top-free,7001,1,2026-12-23,2026-12-24,2026-12-25,
@@ -32,7 +33,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6834809690,DeepHarness,少波 陈,Developer Tools,top-grossing,6026,44,2026-12-21,2026-12-22,2026-12-23,
 6756496106,筆文字〜透かしてなぞる〜,Shiro Yoshioka,Utilities,top-paid,6002,55,2026-12-16,2026-12-22,2026-12-23,
 6848588987,MuseDive,"NEIGHBOR CO., LTD.,",Utilities,top-free,6002,55,2026-12-21,2026-12-22,2026-12-23,
-6831404133,ワードロワイヤル - 早押しクイズ,Kazuki Tokui,Games,top-free,7019,63,2026-12-10,2026-12-22,2026-12-23,
+6831404133,ワードロワイヤル - 早押しクイズ,Kazuki Tokui,Games,top-free,7019,63,2026-12-10,2026-12-22,2026-12-23,2026-12-27
 969900423,Air Tracker XL,Fikret Urgan,Travel,top-paid,6003,63,2026-12-21,2026-12-22,2026-12-23,
 6843924879,Climbo.,Gray Wade Boulware,Sports,top-grossing,6004,65,2026-12-21,2026-12-22,2026-12-23,
 463195252,ブースの油絵,福恩 毛,Photo & Video,top-paid,6008,66,2026-12-08,2026-12-22,2026-12-23,
