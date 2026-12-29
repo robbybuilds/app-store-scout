@@ -1,6 +1,11 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-6844254580,Thoka: Microhouse Loops,Patryk Twardowski,Music,top-paid,6011,84,2026-12-25,2026-12-27,,
-6739941931,CONUS,CONUS Medical Solutions,Medical,top-grossing,6020,91,2026-12-21,2026-12-27,,
+6446460736,X01 DARTS COUNTER,Daniel Korn,Sports,top-paid,6004,26,2026-12-25,2026-12-28,,
+6842723169,Niiice Rogue,Michael Cocat,Games,top-paid,7014,39,2026-12-20,2026-12-28,,
+607205403,Marvel Unlimited,Disney,Book,top-free,6018,41,2026-12-27,2026-12-28,,
+382494400,Sound Board - Funny Sounds!,Wendy Bernfeld,Entertainment,top-paid,6016,46,2026-12-22,2026-12-28,,
+6443993125,Auto Clicker - Click Assistant,Hamza El karmouni,Productivity,top-free,6007,84,2026-12-27,2026-12-28,,
+6844254580,Thoka: Microhouse Loops,Patryk Twardowski,Music,top-paid,6011,84,2026-12-25,2026-12-27,2026-12-28,
+6739941931,CONUS,CONUS Medical Solutions,Medical,top-grossing,6020,91,2026-12-21,2026-12-27,2026-12-28,
 1661287901,Blutzucker Tagebuch Deutsch!,Florian Hainka,Medical,top-grossing,6020,63,2026-12-25,2026-12-26,2026-12-27,
 6745137400,Supercharger für Tesla: Elektr,Arda Sen,Travel,top-grossing,6003,64,2026-12-23,2026-12-26,2026-12-27,
 6761451136,Nova Bitcoin Pool,Nimuben Kotadiya,Finance,top-grossing,6015,64,2026-12-24,2026-12-26,2026-12-27,
@@ -8,7 +13,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 1527402891,Tindoo Dating App: Chat & Date,Planet Mobile Services Ltd.,Lifestyle,top-grossing,6012,85,2026-12-20,2026-12-26,2026-12-27,
 6768455467,Hausmeister,MARKUS ISCHRAMM,Business,top-paid,6000,12,2026-12-13,2026-12-25,2026-12-26,
 6763616488,Surume - PS4 PS3 PS2 VITA XBOX,Dylan Mathurin,Entertainment,top-paid,6016,29,2026-12-20,2026-12-25,2026-12-26,
-1640277495,itslearning,itslearning AS,Education,top-free,6017,64,2026-12-18,2026-12-25,2026-12-26,
+1640277495,itslearning,itslearning AS,Education,top-free,6017,64,2026-12-18,2026-12-25,2026-12-26,2026-12-28
 6832022710,Skyclimb: Daily trivia & quiz,Fintan Keenan,Games,top-free,7019,97,2026-12-03,2026-12-25,2026-12-26,
 6849102977,Light Wars AR Laser Tag Party,MagicLabSolutions,Games,top-free,7001,3,2026-12-23,2026-12-24,2026-12-25,
 6496686696,Real-time GPS Location Sharing,Van Hoa Nguyen,Navigation,top-free,6010,10,2026-12-23,2026-12-24,2026-12-25,
@@ -80,7 +85,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6745003625,Cute Monster Band,8 Sport,Games,top-free,7011,90,2026-12-14,2026-12-21,2026-12-22,
 6760581651,SwiftWire - RSS Reader,Dustin Olsen,News,top-paid,6009,92,2026-12-18,2026-12-21,2026-12-22,
 6670756782,AcciDent 4.0,Andreas Filippi,Medical,top-grossing,6020,94,2026-12-20,2026-12-21,2026-12-22,2026-12-23
-6737232538,Hinkel,Bäckerei Hinkel GmbH & Co. KG,Food & Drink,top-free,6023,97,2026-12-18,2026-12-21,2026-12-22,
+6737232538,Hinkel,Bäckerei Hinkel GmbH & Co. KG,Food & Drink,top-free,6023,97,2026-12-18,2026-12-21,2026-12-22,2026-12-28
 838959352,VERO MODA: Women's Fashion,BESTSELLER Stores AS,Shopping,top-free,6024,98,2026-12-05,2026-12-21,2026-12-22,2026-12-23
 6840667988,Yonder: Map Quiz,Lufi,Games,top-grossing,7018,81,2026-12-17,2026-12-20,2026-12-21,
 602989060,Dark Sky Meter,DDQ,Utilities,top-paid,6002,84,2026-12-05,2026-12-20,2026-12-21,
@@ -98,7 +103,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6741106306,VoBeOrg,RoWo UG,Productivity,top-paid,6007,90,2026-12-18,2026-12-19,2026-12-20,
 1441295188,Oohla,欣欣 黄,Entertainment,top-grossing,6016,98,2026-12-03,2026-12-19,2026-12-20,
 6839928588,Vistub,Chiporum Investments Inc,Travel,top-grossing,6003,99,2026-12-18,2026-12-19,2026-12-20,
-6787752157,SkyPocket,John Mckay,Navigation,top-paid,6010,6,2026-12-11,2026-12-18,2026-12-19,
+6787752157,SkyPocket,John Mckay,Navigation,top-paid,6010,6,2026-12-11,2026-12-18,2026-12-19,2026-12-28
 6760459330,"Base44 IDE, AI Code Assistant",Merrick Larsen,Developer Tools,top-grossing,6026,16,2026-12-17,2026-12-18,2026-12-19,
 6838191437,SandFrame Photo Studio,Zachary Emery Eastwood,Graphics & Design,top-free,6027,20,2026-12-17,2026-12-18,2026-12-19,
 1068808996,Pixel Car Racer,"STUDIO FURUKAWA, LLC",Games,top-free,7013,36,2026-12-17,2026-12-18,2026-12-19,2026-12-21
@@ -117,7 +122,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 755998890,Dog Decoder,jill breitner,Education,top-paid,6017,91,2026-12-14,2026-12-17,2026-12-18,
 335029050,Catan Classic,USM,Games,top-paid,7004,3,2026-12-15,2026-12-16,2026-12-17,
 919935237,Selbstauslöser - Multi-Shot,astrovicApps,Photo & Video,top-paid,6008,46,2026-12-08,2026-12-16,2026-12-17,
-648668184,Happy Wheels,Jim Bonacci,Games,top-free,7013,47,2026-12-15,2026-12-16,2026-12-17,
+648668184,Happy Wheels,Jim Bonacci,Games,top-free,7013,47,2026-12-15,2026-12-16,2026-12-17,2026-12-28
 6799528361,MODE - Wähle deine Routine,Lennert Rohrig,Health & Fitness,top-free,6013,49,2026-12-15,2026-12-16,2026-12-17,2026-12-22
 6448212727,Insekten Wech! mit Ethiktech,EthikTech GmbH,Food & Drink,top-paid,6023,59,2026-12-15,2026-12-16,2026-12-17,
 6474233312,Kimi,Moonshot AI,Productivity,top-grossing,6007,77,2026-12-10,2026-12-16,2026-12-17,
@@ -207,7 +212,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6824501137,Badminton Analyzer,星然 许,Sports,top-paid,6004,32,2026-11-20,2026-12-05,2026-12-06,2026-12-10
 6839183960,Sifted.,"Affiliated Resource Group, Inc.",Food & Drink,top-grossing,6023,55,2026-12-04,2026-12-05,2026-12-06,
 6837278479,Doglog-,TANNE PAES,Lifestyle,top-grossing,6012,62,2026-12-04,2026-12-05,2026-12-06,
-6738026699,RSS-Filter – News Feed Reader,Volker Koch,News,top-paid,6009,77,2026-12-04,2026-12-05,2026-12-06,
+6738026699,RSS-Filter – News Feed Reader,Volker Koch,News,top-paid,6009,77,2026-12-04,2026-12-05,2026-12-06,2026-12-28
 6803642650,Golden Book | Casino Slots,Catalyst Gamer Studios,Games,top-free,7006,1,2026-12-03,2026-12-04,2026-12-05,
 6833669070,Chai — Night Letters,Augusto Peixoto,Book,top-free,6018,4,2026-12-03,2026-12-04,2026-12-05,
 6825670570,Plinkle,Quenwardle,Games,top-free,7006,17,2026-12-03,2026-12-04,2026-12-05,

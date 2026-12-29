@@ -339,6 +339,16 @@ app_id,position,similar_id,name,developer,checked_at
 1458505675,8,6819421127,FlyNest - Calm Flight Buddy,Le Super Cent,2026-12-25
 1458505675,9,6761875552,Turby - Turbulence Forecasts,MOUSTAFA AHMED EL-DAYISTY,2026-12-25
 1458505675,10,1532121463,SimpliFly: Fly with Confidence,SimpliFly Ltd,2026-12-25
+1460038809,1,471112395,Goodbudget Budget Planner,Dayspring Technologies,2026-12-28
+1460038809,2,936422955,Buddy: Budget Planner App,Buddy Budgeting AB,2026-12-28
+1460038809,3,1525179720,Budget app - spending tracker,InnerGrow,2026-12-28
+1460038809,4,932322041,Expenses OK - expenses tracker,Mobion OOO,2026-12-28
+1460038809,5,6460258044,Budget Bestie,Budget Bestie Corp.,2026-12-28
+1460038809,6,548615579,Spending Tracker,MH Riley Ltd,2026-12-28
+1460038809,7,635861140,Spendee: Budget & Expenses,Cleevio s.r.o.,2026-12-28
+1460038809,8,949414211,PocketGuard - Budget App,"PocketGuard, Inc.",2026-12-28
+1460038809,9,1569230951,Envy: Envelope Budget Planner,"Chimpanzee, LLC",2026-12-28
+1460038809,10,651896614,Daily Budget Original,Christopher Ruttinger,2026-12-28
 1461650987,1,1548466041,Mela - Recipe Manager,Silvio Rizzi,2026-12-22
 1461650987,2,1574776971,Pestle: Recipe Manager,Will Bishop,2026-12-22
 1461650987,3,1073341917,Recipe Keeper: CookBook,CookBook Co. Pty Ltd,2026-12-22
@@ -719,16 +729,16 @@ app_id,position,similar_id,name,developer,checked_at
 1565527320,8,1335577505,Finimize: Investing Insights,Finimize Ltd.,2026-12-08
 1565527320,9,552799694,Seeking Alpha: News & Analysis,Seeking Alpha Ltd.,2026-12-08
 1565527320,10,1600631237,Finview: Stock Screener Signal,YDMX Ltd,2026-12-08
-1565797040,1,1204446091,Movie Deals Discount Movie Box,Flickdirect Inc,2026-12-21
-1565797040,2,1562025506,Vinegar Syndrome,Vinegar Syndrome LLC,2026-12-21
-1565797040,3,772046134,CheapCharts - Movie & TV Deals,LollipApp GmbH,2026-12-21
-1565797040,4,1499508083,Zavvi,The Hut.com Ltd,2026-12-21
-1565797040,5,1608547169,Goodiez,Goodiez Inc.,2026-12-21
-1565797040,6,6448482241,Deku Deals,Deku Deals,2026-12-21
-1565797040,7,1639089615,FTTN App,Rucking Fotten LLC,2026-12-21
-1565797040,8,6504344271,Gamefound,Gamefound,2026-12-21
-1565797040,9,335503017,GameFly,GameFly,2026-12-21
-1565797040,10,1601874116,Brickfact,LSMF Tech Ventures Limited,2026-12-21
+1565797040,1,1562025506,Vinegar Syndrome,Vinegar Syndrome LLC,2026-12-28
+1565797040,2,1204446091,Movie Deals Discount Movie Box,Flickdirect Inc,2026-12-28
+1565797040,3,772046134,CheapCharts - Movie & TV Deals,LollipApp GmbH,2026-12-28
+1565797040,4,1499508083,Zavvi,The Hut.com Ltd,2026-12-28
+1565797040,5,1608547169,Goodiez,Goodiez Inc.,2026-12-28
+1565797040,6,6448482241,Deku Deals,Deku Deals,2026-12-28
+1565797040,7,1639089615,FTTN App,Rucking Fotten LLC,2026-12-28
+1565797040,8,6504344271,Gamefound,Gamefound,2026-12-28
+1565797040,9,966702368,Pantry Check - Grocery List,"Sunroom Labs, LLC",2026-12-28
+1565797040,10,335503017,GameFly,GameFly,2026-12-28
 1572826611,1,1446617122,Vegan Friendly,The Association For a Vegan Future (RA),2026-11-22
 1572826611,2,757712938,Garden Plate,Burleigh Creative,2026-11-22
 1572826611,3,1088859983,Fivesec Health by Alexandra,QPM Invest AB,2026-11-22
@@ -979,16 +989,26 @@ app_id,position,similar_id,name,developer,checked_at
 1663675754,8,1548193893,Runestone Text Editor,Simon B. Støvring,2026-12-25
 1663675754,9,6740740427,Rev for Vercel,FarFetched,2026-12-25
 1663675754,10,1584825745,Web Inspector,And a Dinosaur,2026-12-25
-1666079454,1,6472875910,Holy Bible: Verse&Audio,Pleasant Futures Corporation Limited,2026-12-21
-1666079454,2,6503184925,Blessedid - Bible Verse Study,Forerunner Technology Limited (HK),2026-12-21
-1666079454,3,6503729796,BibleCrew:Quiz & Study Plans,Visions Realm Technology Limited,2026-12-21
-1666079454,4,6742682868,LadiesBible:Made for Her,Visions Realm Technology Limited,2026-12-21
-1666079454,5,6476599889,Pray Daily - KJV Bible & Verse,WOOMBIT,2026-12-21
-1666079454,6,6755150818,Abide-Daily Scripture Study,LEARNOVELTY TECH SDN. BHD.,2026-12-21
-1666079454,7,6751494810,FaithStudy – Bible Study Guide,Forerunner Technology Limited (HK),2026-12-21
-1666079454,8,6743824908,Bible Light - Faith & Prayer,LEARNOVELTY TECH SDN. BHD.,2026-12-21
-1666079454,9,6749408774,GraceNotes – Gratitude Journal,Ai Browser,2026-12-21
-1666079454,10,6756778713,Ember: Scripture & Prayer,Wise Wake Tech Sdn.Bhd.,2026-12-21
+1664719450,1,471112395,Goodbudget Budget Planner,Dayspring Technologies,2026-12-28
+1664719450,2,1460038809,Weekly: Budget Planner & Bills,"Weekly, LLC",2026-12-28
+1664719450,3,548615579,Spending Tracker,MH Riley Ltd,2026-12-28
+1664719450,4,651896614,Daily Budget Original,Christopher Ruttinger,2026-12-28
+1664719450,5,916741290,Pennies: Budget & Bill Tracker,"The App Shop, Inc.",2026-12-28
+1664719450,6,1593868439,Today's Budget: Saving is fun!,Ruttinger Software GmbH,2026-12-28
+1664719450,7,949414211,PocketGuard - Budget App,"PocketGuard, Inc.",2026-12-28
+1664719450,8,932322041,Expenses OK - expenses tracker,Mobion OOO,2026-12-28
+1664719450,9,936422955,Buddy: Budget Planner App,Buddy Budgeting AB,2026-12-28
+1664719450,10,635861140,Spendee: Budget & Expenses,Cleevio s.r.o.,2026-12-28
+1666079454,1,6472875910,Holy Bible: Verse&Audio,Pleasant Futures Corporation Limited,2026-12-28
+1666079454,2,6503184925,Blessedid - Bible Verse Study,Forerunner Technology Limited (HK),2026-12-28
+1666079454,3,6503729796,BibleCrew:Quiz & Study Plans,Visions Realm Technology Limited,2026-12-28
+1666079454,4,6742682868,LadiesBible:Made for Her,Visions Realm Technology Limited,2026-12-28
+1666079454,5,6476599889,Pray Daily - KJV Bible & Verse,WOOMBIT,2026-12-28
+1666079454,6,6755150818,Abide-Daily Scripture Study,LEARNOVELTY TECH SDN. BHD.,2026-12-28
+1666079454,7,6751494810,FaithStudy – Bible Study Guide,Forerunner Technology Limited (HK),2026-12-28
+1666079454,8,6743824908,Bible Light - Faith & Prayer,LEARNOVELTY TECH SDN. BHD.,2026-12-28
+1666079454,9,6749408774,GraceNotes – Gratitude Journal,Ai Browser,2026-12-28
+1666079454,10,1286409899,KJV Bible Offline - Audio KJV,Watchdis Group B.V,2026-12-28
 1666079570,1,6473724440,NOAA Weather Radar Live Map,Lutech-DN,2026-12-26
 1666079570,2,649264704,Weather Radar - NOAA Channel,Impala Studios,2026-12-26
 1666079570,3,1289108781,National Hurricane Center Data,"LW Brands, LLC",2026-12-26
@@ -1359,6 +1379,16 @@ app_id,position,similar_id,name,developer,checked_at
 6458146511,8,1552407475,DeepL Translate,DeepL SE,2026-12-16
 6458146511,9,1454200955,Kana - Hiragana and Katakana,App to Learn Pte. Ltd.,2026-12-16
 6458146511,10,308750436,Dictionary.com: English Words,Curiosity Media,2026-12-16
+6460258044,1,936422955,Buddy: Budget Planner App,Buddy Budgeting AB,2026-12-28
+6460258044,2,1525179720,Budget app - spending tracker,InnerGrow,2026-12-28
+6460258044,3,471112395,Goodbudget Budget Planner,Dayspring Technologies,2026-12-28
+6460258044,4,1460038809,Weekly: Budget Planner & Bills,"Weekly, LLC",2026-12-28
+6460258044,5,1621020173,Fleur - Budget Planner App,Akash Jain,2026-12-28
+6460258044,6,1010865877,YNAB: Budget & Money Planner,You Need A Budget LLC,2026-12-28
+6460258044,7,6747768621,Milo: Your Money Guide,Brite Tech Inc.,2026-12-28
+6460258044,8,6777478123,Monbark: Budget & Money Track,MONBARK LLC,2026-12-28
+6460258044,9,6739215932,Dollarwise: Budget & Tracking,Hammer Media LLC,2026-12-28
+6460258044,10,6466198208,Ditch: Pay Off Debt Faster,Ditch Technologies,2026-12-28
 6464310229,1,6449245166,"FreeFM: Audibooks, Good Novels",FMPROJECT LIMITED,2026-11-29
 6464310229,2,1499605819,Readict - novels and more,"VitalTek, Inc.",2026-11-29
 6464310229,3,6742989602,Lovella: Novels & Audiobooks,FMPROJECT LIMITED,2026-11-29
@@ -1479,16 +1509,16 @@ app_id,position,similar_id,name,developer,checked_at
 6473402739,8,1663483716,Home Garden Lulu & Terrarium,Ekaterina Duma,2026-12-21
 6473402739,9,6443801418,Campfire Cat Cafe,Skyborne Games Inc,2026-12-21
 6473402739,10,6651825685,Tiny Cafe,Nanali Inc.,2026-12-21
-6474100020,1,1638723168,Cysterhood: PCOS Weight Loss,Cysterhood,2026-11-19
-6474100020,2,6749661310,PCOS Polly,Akshaya Dinesh,2026-11-19
-6474100020,3,6444106385,PCOS App,"Caitlin Johnson, RD INC",2026-11-19
-6474100020,4,6739416655,PCOS Tracker App,Healthium Inc.,2026-11-19
-6474100020,5,1564434726,Fig: Food Scanner & Recipes,"Food is Good, Inc.",2026-11-19
-6474100020,6,1660816488,Allara,Allara Health,2026-11-19
-6474100020,7,1610694094,Pregmate Ovulation Tracker,Asteria LLC,2026-11-19
-6474100020,8,1183799668,Inito Fertility Monitor,Samplytics,2026-11-19
-6474100020,9,1482581097,Bearable - Symptom Tracker,Bearable Ltd,2026-11-19
-6474100020,10,6448732070,Nourish: Eating Well Made Easy,Nourish Inc.,2026-11-19
+6474100020,1,6749661310,PCOS Polly,Akshaya Dinesh,2026-12-28
+6474100020,2,1638723168,Cysterhood: PCOS Weight Loss,Cysterhood,2026-12-28
+6474100020,3,6739416655,PCOS Tracker App,Healthium Inc.,2026-12-28
+6474100020,4,1564434726,Fig: Food Scanner & Recipes,"Food is Good, Inc.",2026-12-28
+6474100020,5,1660816488,Allara,Allara Health,2026-12-28
+6474100020,6,1610694094,Pregmate Ovulation Tracker,Asteria LLC,2026-12-28
+6474100020,7,1183799668,Inito Fertility Monitor,Samplytics,2026-12-28
+6474100020,8,1511958049,MyBody: Health & Weight Loss,DIABETES SOLUTIONS UAB,2026-12-28
+6474100020,9,1482581097,Bearable - Symptom Tracker,Bearable Ltd,2026-12-28
+6474100020,10,6448732070,Nourish: Eating Well Made Easy,Nourish Inc.,2026-12-28
 6474134759,1,6476189877,Champions Elite Football 2027,INVINCIBLES STUDIO LTD,2026-11-21
 6474134759,2,1273064549,eFootball™ CHAMPION SQUADS,KONAMI,2026-11-21
 6474134759,3,6745524419,NARUTO: Ninja Cards,Sekai,2026-11-21
@@ -1519,16 +1549,16 @@ app_id,position,similar_id,name,developer,checked_at
 6476067271,8,1612969098,Web Archive Inspector,George Garside,2026-12-13
 6476067271,9,6473839956,Lora Sniffer,ImpactWave Lda,2026-12-13
 6476067271,10,1519592550,WebDebug - Web debugging tool,"Shanghai Dazhuo Information Technology Co., Ltd.",2026-12-13
-6476379307,1,6762985980,Land of Arielia,MEDIAMAP LIMITED SRL,2026-12-21
-6476379307,2,6772872703,Whoa Adventure,Joy Net Games,2026-12-21
-6476379307,3,6747229441,Warriors and Dungeons,WAH YAT FURNITURE (GROUP) LIMITED,2026-12-21
-6476379307,4,6758603008,Ragnarok: Twilight Global,Gravity Game Vision Limited,2026-12-21
-6476379307,5,6742220586,Monmate Master: Idle Adventure,Watt Games,2026-12-21
-6476379307,6,6754965520,Rogue Legend - Roguelike RPG,PocketHaven Games,2026-12-21
-6476379307,7,6748515591,Abyss Hunters,F5 GAME COMPANY LIMITED,2026-12-21
-6476379307,8,6760004571,Mini Tales: GO!,LoadComplete,2026-12-21
-6476379307,9,6754621437,Spirit Summoners,Proficient City Hong Kong,2026-12-21
-6476379307,10,6775568333,Mythic Survivors,Pixery Bilgi Teknolojileri,2026-12-21
+6476379307,1,6772872703,Whoa Adventure,Joy Net Games,2026-12-28
+6476379307,2,6747229441,Warriors and Dungeons,WAH YAT FURNITURE (GROUP) LIMITED,2026-12-28
+6476379307,3,6758603008,Ragnarok: Twilight Global,Gravity Game Vision Limited,2026-12-28
+6476379307,4,6742220586,Monmate Master: Idle Adventure,Watt Games,2026-12-28
+6476379307,5,6748515591,Abyss Hunters,F5 GAME COMPANY LIMITED,2026-12-28
+6476379307,6,6754965520,Rogue Legend - Roguelike RPG,PocketHaven Games,2026-12-28
+6476379307,7,6755716815,Fallen Souls: Idle RPG,HK LOONGCHEER LIMITED,2026-12-28
+6476379307,8,6760004571,Mini Tales: GO!,LoadComplete,2026-12-28
+6476379307,9,6754621437,Spirit Summoners,Proficient City Hong Kong,2026-12-28
+6476379307,10,6775568333,Mythic Survivors,Pixery Bilgi Teknolojileri,2026-12-28
 6478546136,1,6443578246,"Deglaze: Cooking, Simplified",Deglazed LLC,2026-12-22
 6478546136,2,6738133941,Whisk: Recipe Keeper & Planner,Forkflow sp. z o.o.,2026-12-22
 6478546136,3,6740270378,Recipe Notes - My Cookbook,Galaxy Edge Ltd.,2026-12-22
@@ -1869,6 +1899,16 @@ app_id,position,similar_id,name,developer,checked_at
 6737835950,8,6740024098,Pollo AI: AI Video & Image,COCOSOFT TECHNOLOGY PTE. LTD.,2026-12-22
 6737835950,9,6747102687,AI Video Generator - AI Studio,Generative AI Teknoloji Anonim Sirketi,2026-12-22
 6737835950,10,6782184354,PromoCut: AI Video Editor,PromoCut LLC,2026-12-22
+6738000463,1,6795675360,Cocktail Companion,"Delacure Consulting Co., LLC",2026-12-28
+6738000463,2,6502547449,Mix Your Drink!,Jakub Drozd,2026-12-28
+6738000463,3,6751570755,Barsys AI,Barsys LLC,2026-12-28
+6738000463,4,6759073658,BarKeeper: Cocktail Companion,Long Ridge Creative,2026-12-28
+6738000463,5,6740407542,BarGenius - Cocktail Recipes,David Parker,2026-12-28
+6738000463,6,297650041,"8,500+ Drink Recipes",Webworks,2026-12-28
+6738000463,7,6749945803,Cocktail Recipes & Bar - Sipsy,Sonalben Rathod,2026-12-28
+6738000463,8,1384634154,Bartender School,Henrique Bersani,2026-12-28
+6738000463,9,6584513153,Tipsy: Cocktail Recipes,Tipsy App LLC,2026-12-28
+6738000463,10,1514997274,Cocktails App - Drink Database,alfredo scarano,2026-12-28
 6738133941,1,6478546136,Flavorish | Save Any Recipe,Flavorish,2026-12-03
 6738133941,2,6740270378,Recipe Notes - My Cookbook,Galaxy Edge Ltd.,2026-12-03
 6738133941,3,1133637674,Samsung Food: Meal Planner,Whisk food,2026-12-03
@@ -2389,16 +2429,16 @@ app_id,position,similar_id,name,developer,checked_at
 6746768148,8,1463931486,Lowrance: app for anglers,Navico Norway AS,2026-11-15
 6746768148,9,1116089313,ActiveCaptain®,Garmin,2026-11-15
 6746768148,10,1305237481,BaseMap: 3D Hunting Maps & GPS,BaseMap Inc,2026-11-15
-6746864440,1,6761975936,Party Roulette Group: PartyGo,Rohitkumar Kansagra,2026-12-21
-6746864440,2,6755069139,TapRush: Party word game,Rmb Studios,2026-12-21
-6746864440,3,1475069754,Hexa Jigsaw Puzzle ®,Ilyon Dynamics Ltd.,2026-12-21
-6746864440,4,6757776346,Taco Car Ghost Cheers Pizza,Two4Tea,2026-12-21
-6746864440,5,1509475852,Password Group Party Game,DH3 Games,2026-12-21
-6746864440,6,6757359487,Imposter - Adult Party Games,Iorda Tech Services,2026-12-21
-6746864440,7,6737725447,5 sec to name 3 things game,Silvia Lang,2026-12-21
-6746864440,8,6753659486,Perfect Match: Headsynch,Rmb Studios,2026-12-21
-6746864440,9,6758512466,Spectrum: Mind Reading Game,Zinance Inc.,2026-12-21
-6746864440,10,1633537144,Only Girls — For the Girls,Artem Tischenko,2026-12-21
+6746864440,1,6761975936,Party Roulette Group: PartyGo,Rohitkumar Kansagra,2026-12-28
+6746864440,2,6755069139,TapRush: Party word game,Rmb Studios,2026-12-28
+6746864440,3,1475069754,Hexa Jigsaw Puzzle ®,Ilyon Dynamics Ltd.,2026-12-28
+6746864440,4,6757359487,Imposter - Adult Party Games,Iorda Tech Services,2026-12-28
+6746864440,5,1509475852,Password Group Party Game,DH3 Games,2026-12-28
+6746864440,6,6757776346,Taco Car Ghost Cheers Pizza,Two4Tea,2026-12-28
+6746864440,7,1515733893,Guess It 3D,Playcus Limited,2026-12-28
+6746864440,8,6737725447,5 sec to name 3 things game,Silvia Lang,2026-12-28
+6746864440,9,6759070227,Odd Games: Two Players,Zeynep Aslan,2026-12-28
+6746864440,10,1633537144,Only Girls — For the Girls,Artem Tischenko,2026-12-28
 6746973263,1,6761450293,Goodlist: Recipe Manager,Jonathan Garcia,2026-12-13
 6746973263,2,6760093386,Cravie: Recipe Keeper,Arvine Labs,2026-12-13
 6746973263,3,6765468706,TastySave,Yaniv Ben Bassat,2026-12-13
@@ -2779,6 +2819,15 @@ app_id,position,similar_id,name,developer,checked_at
 6754201652,8,6748907301,Mr Greedy: Tricky Riddles,CBJ Studios Ltd,2026-12-19
 6754201652,9,6744692463,Secret Word - Contexto Guess,Luis Gualandi,2026-12-19
 6754201652,10,6746467206,Train Tracks Puzzle,Aliaksandr Uvarau,2026-12-19
+6754345637,1,6447112647,Expense Tracker - MonAi,Florian Vates,2026-12-28
+6754345637,2,6752889575,"Midatacrédito: Puntaje, Alerta",Experian Colombia S A,2026-12-28
+6754345637,3,1513826307,trii,Trii,2026-12-28
+6754345637,4,1588315170,APP Porvenir,Porvenir S.A.,2026-12-28
+6754345637,5,1621137101,Pluxee Colombia,Pluxee International,2026-12-28
+6754345637,6,1138892675,FNA Móvil Ágil,Fondo Nacional del Ahorro,2026-12-28
+6754345637,7,1605543375,dale! Colombia,AVAL SOLUCIONES DIGITALES S.A,2026-12-28
+6754345637,8,1150133320,Banco Falabella Colombia,Banco Falabella S A,2026-12-28
+6754345637,9,1489537348,Bold,BOLD.CO S.A.S.,2026-12-28
 6754365181,1,6772875404,NovelMist - Novels & Stories,晓东 王,2026-12-10
 6754365181,2,6801435496,Moonnova: Stories & Webnovels,ELITE HEALTH WESLEY CHAPEL LLC,2026-12-10
 6754365181,3,6763258930,RedChapters,HM Games LLC FZ,2026-12-10
@@ -3089,16 +3138,16 @@ app_id,position,similar_id,name,developer,checked_at
 6757261926,8,6784202492,Beach Bliss: Merge Puzzle,Kite Games,2026-12-15
 6757261926,9,6747435794,Spring Sort: Sorting Puzzle 3D,MOONEE PUBLISHING LTD,2026-12-15
 6757261926,10,6741474981,Crossword Challenge,Nocturnal Games,2026-12-15
-6757691579,1,6757698785,Soul Rest,爽 张,2026-12-21
-6757691579,2,6782061979,VerseTrail-KJV Bible Study,NOVANEST PTE. LTD.,2026-12-21
-6757691579,3,6756778713,Ember: Scripture & Prayer,Wise Wake Tech Sdn.Bhd.,2026-12-21
-6757691579,4,6789502989,Bible Rise:Timeline,Mikoin Limited,2026-12-21
-6757691579,5,6774503500,Daily Bible Word,宗琦 贾,2026-12-21
-6757691579,6,6785862331,KJV Notes,NOVANEST PTE. LTD.,2026-12-21
-6757691579,7,6762327196,BibleSpark-KJV & Bible Quiz,宗琦 贾,2026-12-21
-6757691579,8,6749408774,GraceNotes – Gratitude Journal,Ai Browser,2026-12-21
-6757691579,9,6755150818,Abide-Daily Scripture Study,LEARNOVELTY TECH SDN. BHD.,2026-12-21
-6757691579,10,6805509554,BibleForHer,孟霖 李,2026-12-21
+6757691579,1,6757698785,Soul Rest,爽 张,2026-12-28
+6757691579,2,6782061979,VerseTrail-KJV Bible Study,NOVANEST PTE. LTD.,2026-12-28
+6757691579,3,6756778713,Ember: Scripture & Prayer,Wise Wake Tech Sdn.Bhd.,2026-12-28
+6757691579,4,6789502989,Bible Rise:Timeline,Mikoin Limited,2026-12-28
+6757691579,5,6774503500,Daily Bible Word,宗琦 贾,2026-12-28
+6757691579,6,6785862331,KJV Notes,NOVANEST PTE. LTD.,2026-12-28
+6757691579,7,6749408774,GraceNotes – Gratitude Journal,Ai Browser,2026-12-28
+6757691579,8,6762327196,BibleSpark-KJV & Bible Quiz,宗琦 贾,2026-12-28
+6757691579,9,6755150818,Abide-Daily Scripture Study,LEARNOVELTY TECH SDN. BHD.,2026-12-28
+6757691579,10,6805509554,BibleForHer,孟霖 李,2026-12-28
 6757695187,1,6756641249,hololive Dreams,"QualiArts, Inc.",2026-12-19
 6757695187,2,1335529760,BanG Dream! Girls Band Party!,Bushiroad International,2026-12-19
 6757695187,3,1550248186,D4DJ Groovy Mix,Donuts Co. Ltd.,2026-12-19
@@ -3149,6 +3198,16 @@ app_id,position,similar_id,name,developer,checked_at
 6757859949,8,1594420480,Prompt 3,"Panic, Inc.",2026-12-22
 6757859949,9,1336634154,SSH Client - Secure ShellFish,Anders Borum,2026-12-22
 6757859949,10,6797263135,Heeler: Agent Console,野 张,2026-12-22
+6757964945,1,6760328162,Paycheck Budget - DaTrack,Quoc Phan,2026-12-28
+6757964945,2,6760183749,Monthly: Bill & Budget Planner,Arno Richter,2026-12-28
+6757964945,3,6744707747,BuyBye - Budget Planner,BuyBye Inc.,2026-12-28
+6757964945,4,916741290,Pennies: Budget & Bill Tracker,"The App Shop, Inc.",2026-12-28
+6757964945,5,6777478123,Monbark: Budget & Money Track,MONBARK LLC,2026-12-28
+6757964945,6,6747768621,Milo: Your Money Guide,Brite Tech Inc.,2026-12-28
+6757964945,7,6460258044,Budget Bestie,Budget Bestie Corp.,2026-12-28
+6757964945,8,936422955,Buddy: Budget Planner App,Buddy Budgeting AB,2026-12-28
+6757964945,9,1636460435,Budgeting App - Spend Tracker,The Budgeting Company,2026-12-28
+6757964945,10,6474839193,Bread: Gamified Budget Tracker,Bread Money,2026-12-28
 6758292278,1,6744096826,Duet Night Abyss,"Hong Kong Spiral Rising Technology Co., Limited",2026-12-15
 6758292278,2,6752642477,Arknights: Endfield,GRYPH FRONTIER PTE.LTD.,2026-12-15
 6758292278,3,6443597557,StarSavior,"Studio B Side Co., Ltd",2026-12-15
@@ -3269,16 +3328,16 @@ app_id,position,similar_id,name,developer,checked_at
 6759251875,8,6758575355,RAD Weather: Honest Forecast,Samuel Rozzi,2026-11-27
 6759251875,9,6747597200,WxNerd: Made for Weather Nerds,Timko Labs Inc,2026-11-27
 6759251875,10,6762085849,Weather Goose: Cozy Weather,Troy Husted,2026-11-27
-6759298323,1,6736618823,Faithe: Bible Videos & Stories,"Tightrope Interactive, Inc.",2026-12-21
-6759298323,2,6795921981,Bible Shorts: Watch & Study,"Beijing Parabola Technology Co., Ltd.",2026-12-21
-6759298323,3,6757681354,DivineTV - Christian Streaming,APPSOLUTELY LTDA,2026-12-21
-6759298323,4,6794259330,Vessel: Bible Study & Notes,DUOMO APP LIMITED,2026-12-21
-6759298323,5,6743159952,Bible Note: Sermon Notes,Note AI,2026-12-21
-6759298323,6,6755406222,BibleScroll: Christian Focus,Screen Detox Inc,2026-12-21
-6759298323,7,6736357076,Duomo: Daily Prayer & Bible,DUOMO APP LIMITED,2026-12-21
-6759298323,8,6480235250,BeBlessedMe,Prototipo FZE LLC,2026-12-21
-6759298323,9,6757691579,Bible Voice: Audio&Abide,FunJoy Group,2026-12-21
-6759298323,10,6761764216,Parables: The Bible App,PARABLES LIMITED,2026-12-21
+6759298323,1,6736618823,Faithe: Bible Videos & Stories,"Tightrope Interactive, Inc.",2026-12-28
+6759298323,2,6795921981,Bible Shorts: Watch & Study,"Beijing Parabola Technology Co., Ltd.",2026-12-28
+6759298323,3,6757681354,DivineTV - Christian Streaming,APPSOLUTELY LTDA,2026-12-28
+6759298323,4,6794259330,Vessel: Bible Study & Notes,DUOMO APP LIMITED,2026-12-28
+6759298323,5,6743159952,Bible Note: Sermon Notes,Note AI,2026-12-28
+6759298323,6,6736357076,Duomo: Daily Prayer & Bible,DUOMO APP LIMITED,2026-12-28
+6759298323,7,6755406222,BibleScroll: Christian Focus,Screen Detox Inc,2026-12-28
+6759298323,8,6480235250,BeBlessedMe,Prototipo FZE LLC,2026-12-28
+6759298323,9,6757691579,Bible Voice: Audio&Abide,FunJoy Group,2026-12-28
+6759298323,10,6761764216,Parables: The Bible App,PARABLES LIMITED,2026-12-28
 6759341434,1,6758570441,Aight - Manage your AI Agents,Pangea Roads,2026-11-19
 6759341434,2,6790977764,Hermes Conduit,Long Cheung Ho,2026-11-19
 6759341434,3,6767006319,Hermex,Uzair Ansar,2026-11-19
@@ -3469,16 +3528,16 @@ app_id,position,similar_id,name,developer,checked_at
 6760459330,8,6760642500,Sesori: Remote AI Coding Agent,DigitalBlock Labs LTD,2026-11-29
 6760459330,9,6770260745,AI App Builder Architect,Beniamin Bar Chad,2026-11-29
 6760459330,10,6747304200,AI App Builder: AppForceStudio,Orderax Inc.,2026-11-29
-6760676817,1,6762030901,Talko: Learn English with AI,Soly Limited,2026-12-21
-6760676817,2,6504798650,Bible Path: Widgets & Stories,CODEWAY TECHNOLOGIES - FZCO,2026-12-21
-6760676817,3,6744358897,LangLearn: AI English Tutor,AIFLAME TECHNOLOGY PTE. LTD.,2026-12-21
-6760676817,4,6759759625,From Bible: Bible Widgets,Prizmaly,2026-12-21
-6760676817,5,1550593137,Singit: Learn & Speak English,Singit LTD,2026-12-21
-6760676817,6,6758291757,Pinu – Language Learning,LEAF BOAT TECHNOLOGY LIMITED,2026-12-21
-6760676817,7,1543401574,Master English,Master English,2026-12-21
-6760676817,8,6740779207,Theo: Prayer & Meditation,Familify Corp,2026-12-21
-6760676817,9,6740192624,BetterSpeak: AI Language Tutor,HUBX,2026-12-21
-6760676817,10,6759298323,Sacred Shorts: Bible Videos,Ian Marco Rodriguez,2026-12-21
+6760676817,1,6504798650,Bible Path: Widgets & Stories,CODEWAY TECHNOLOGIES - FZCO,2026-12-28
+6760676817,2,6762030901,Talko: Learn English with AI,Soly Limited,2026-12-28
+6760676817,3,6790119094,Keyla: AI Translator Keyboard,NineG,2026-12-28
+6760676817,4,6744358897,LangLearn: AI English Tutor,AIFLAME TECHNOLOGY PTE. LTD.,2026-12-28
+6760676817,5,6758291757,Pinu – Language Learning,LEAF BOAT TECHNOLOGY LIMITED,2026-12-28
+6760676817,6,6759298323,Sacred Shorts: Bible Videos,Ian Marco Rodriguez,2026-12-28
+6760676817,7,6759759625,From Bible: Bible Widgets,Prizmaly,2026-12-28
+6760676817,8,1550593137,Singit: Learn & Speak English,Singit LTD,2026-12-28
+6760676817,9,6740192624,BetterSpeak: AI Language Tutor,HUBX,2026-12-28
+6760676817,10,6740779207,Theo: Prayer & Meditation,Familify Corp,2026-12-28
 6760681118,1,6748098522,ClaudeCodeQuiz - Practice,Seiya.k,2026-12-04
 6760681118,2,6763599135,Pocket Coder: Remote AI Code,salih berkay kokesmer,2026-12-04
 6760681118,3,6762001047,Tempo For Claude,Cristian Paniagua,2026-12-04
@@ -3519,16 +3578,16 @@ app_id,position,similar_id,name,developer,checked_at
 6761032932,8,6783891369,Monito - Server Monitor & SSH,THE BORING LAB LIMITED,2026-11-27
 6761032932,9,6817167359,Termini - SSH Client,jianjie lian,2026-11-27
 6761032932,10,6764725683,SSH Client – Terminal & SFTP,HANSIFY TECHNOLOGIES,2026-11-27
-6761033889,1,6805060854,Mortal to Immortal: Idle RPG,ACING SURPLUS (HONG KONG) LIMITED,2026-12-21
-6761033889,2,6815960497,Arcane Legion,Philippe Fabre,2026-12-21
-6761033889,3,6803807187,SOUL Warlords: Samkok,KEY YO HONG KONG LIMITED,2026-12-21
-6761033889,4,6762593520,Dawn's Wake,Neptune Company,2026-12-21
-6761033889,5,6776895283,Lootbound Heroes,Longyou (Hong Kong) Technology Limited,2026-12-21
-6761033889,6,6776891493,Dragon Knight: Idle RPG,"Ryong Game Co., Ltd",2026-12-21
-6761033889,7,6804969759,Eternal Shinobi: Shadow Saga,"GREAT TUNG CHING TRADING CO., LTD.",2026-12-21
-6761033889,8,6755716815,Fallen Souls: Idle RPG,HK LOONGCHEER LIMITED,2026-12-21
-6761033889,9,6752323761,Immortal Clan: Grandmastery,Efun Play Company Limited,2026-12-21
-6761033889,10,6768277250,Shovel Squad,Gaia Games Technology Limited,2026-12-21
+6761033889,1,6784496377,Soul Land: New World,LRGame Inc.,2026-12-28
+6761033889,2,6767434212,Dragonbound: Wings of Magic,Efun Global Company Limited,2026-12-28
+6761033889,3,6755186220,Invokers: Titan Legacy,HitZone Inc.,2026-12-28
+6761033889,4,6761152684,Divine Throne: Idle RPG,LUCKYSTAR NETWORK LIMITED,2026-12-28
+6761033889,5,6797805969,Girls Echo,HOWLYO HONG KONG LIMITED,2026-12-28
+6761033889,6,6476379307,Fantamon: Idle RPG,Shengqu Games,2026-12-28
+6761033889,7,6835444082,Soul Stealer : Devouring Blade,"Game Duo Co.,Ltd.",2026-12-28
+6761033889,8,6754979232,Lumi Master,BILIBILI HK LIMITED,2026-12-28
+6761033889,9,6740617332,UnGodly,Azra Games,2026-12-28
+6761033889,10,6793051132,Wolf War,成都新奇互娱科技有限公司,2026-12-28
 6761100688,1,6746191399,Speedometer: MPH Tracker,Orin Light Limited,2026-12-22
 6761100688,2,6742807606,Speedometer GPS: Speed Monitor,"Duyou Technology Co., Limited",2026-12-22
 6761100688,3,6737472826,GPS Speedometer HUD: SpeedAce,"Changsha Liangchao Technology Co., Ltd.",2026-12-22
@@ -3639,6 +3698,16 @@ app_id,position,similar_id,name,developer,checked_at
 6763039347,8,6670216494,Mob: Meal Planner and Recipes,Mouth Group Limited,2026-12-23
 6763039347,9,1492784144,Yoshinoya,"Yoshinoya America, Inc.",2026-12-23
 6763039347,10,6783742855,NeatEat Recipes & Meal Planner,Streamline Merch LLC,2026-12-23
+6763253422,1,6755100083,Imagica Studio:AI Photo Editor,Brainstrom Limited,2026-12-28
+6763253422,2,6459306125,ArtVanta AI Art Photo Creator,LOBSTER BABY PTE.LTD.,2026-12-28
+6763253422,3,6767499295,ChargeLive: 4K Live Wallpapers,Hong Kong Deepscape Technology Limited,2026-12-28
+6763253422,4,357563302,Gemoji: Emoji Maker - AI Emoji,Emoji Apps GmbH,2026-12-28
+6763253422,5,6471030767,Glass Widgets & Themes: Wiggle,SEICHE LAB,2026-12-28
+6763253422,6,6803831146,Maison AI: Home Design,COMPASSMOBI,2026-12-28
+6763253422,7,6751105633,StickerMind,伟 吕,2026-12-28
+6763253422,8,1638678612,DuoTheme: Home & Lock Screen,PIXELSPARK TECHNOLOGY LIMITED,2026-12-28
+6763253422,9,6770401809,Retheme: Top Widget & Theme,Dao thi Ngoc Mai,2026-12-28
+6763253422,10,6752678032,Themerella: Wallpaper & Widget,AI App,2026-12-28
 6763979847,1,6761338192,QuickTUI: AI Agent Terminal,宇雷 廖,2026-12-20
 6763979847,2,6760889044,MT - Mosh Terminal,Jaga Studio,2026-12-20
 6763979847,3,6758785074,MTerm - SSH Terminal,kazuki oinuma,2026-12-20
@@ -3649,16 +3718,16 @@ app_id,position,similar_id,name,developer,checked_at
 6763979847,8,6774512379,SharkTTY: SSH & Mosh,Jingjing Li,2026-12-20
 6763979847,9,6761373528,Lody - Run Code Agent Anywhere,"Shanghai Zhouchan Information Technology Co., Ltd.",2026-12-20
 6763979847,10,6764901326,Nice SSH,Thuc Do Van,2026-12-20
-6764201639,1,6759000921,Idle Dot Shooter!,"INFINITY GAMES, LDA",2026-12-21
-6764201639,2,6759967969,Idle Ball Escape: Smash Rings,Freeplay LLC,2026-12-21
-6764201639,3,6752251959,Harvest King: Farm Defense TD,HOMA GAMES,2026-12-21
-6764201639,4,6779310326,Coin Collector!,Venturesis Teknoloji Anonim Sirketi,2026-12-21
-6764201639,5,6757722046,Butcher Hero: Monster Idle RPG,MULTICAST GAMES LIMITED,2026-12-21
-6764201639,6,6760320168,Galactic Merge Idle,Voodoo,2026-12-21
-6764201639,7,6758199685,Last Extract,Voodoo,2026-12-21
-6764201639,8,6825053673,Coin Bounce!,Mobsmile Games,2026-12-21
-6764201639,9,6755585789,Overgeared Hero: Merge RPG,"5minlab Co., Ltd.",2026-12-21
-6764201639,10,6738657101,Planet Crusher: Mine & Attack,Gryphon Games UG,2026-12-21
+6764201639,1,6759000921,Idle Dot Shooter!,"INFINITY GAMES, LDA",2026-12-28
+6764201639,2,6759967969,Idle Ball Escape: Smash Rings,Freeplay LLC,2026-12-28
+6764201639,3,6752251959,Harvest King: Farm Defense TD,HOMA GAMES,2026-12-28
+6764201639,4,6779310326,Coin Collector!,Venturesis Teknoloji Anonim Sirketi,2026-12-28
+6764201639,5,6760320168,Galactic Merge Idle,Voodoo,2026-12-28
+6764201639,6,6757722046,Butcher Hero: Monster Idle RPG,MULTICAST GAMES LIMITED,2026-12-28
+6764201639,7,6825053673,Coin Bounce!,Mobsmile Games,2026-12-28
+6764201639,8,6755585789,Overgeared Hero: Merge RPG,"5minlab Co., Ltd.",2026-12-28
+6764201639,9,6758199685,Last Extract,Voodoo,2026-12-28
+6764201639,10,6738657101,Planet Crusher: Mine & Attack,Gryphon Games UG,2026-12-28
 6765922336,1,6809028730,Lufthaven: Flight Tracker,Compiler Inc.,2026-12-04
 6765922336,2,6742110324,2Flights - Live Flight Tracker,Ulugbek Muslitdinov,2026-12-04
 6765922336,3,6757955101,Jumpseat: Social Flight Log,ALTITUTE PTE. LTD.,2026-12-04
@@ -3759,16 +3828,16 @@ app_id,position,similar_id,name,developer,checked_at
 6768593043,8,6758667154,VibeShort: AI Short Dramas,AGILE QUADRANT MEDIA LIMITED,2026-12-22
 6768593043,9,6502703406,Tallflix: Short Dramas & Films,Star Radiance Limited,2026-12-22
 6768593043,10,6478104173,ShortsWave: Watch Drama Series,HALOFUN PTE. LTD.,2026-12-22
-6768921423,1,6758237144,Endless Puncher,Rollic Games,2026-12-21
-6768921423,2,6754965520,Rogue Legend - Roguelike RPG,PocketHaven Games,2026-12-21
-6768921423,3,6760320168,Galactic Merge Idle,Voodoo,2026-12-21
-6768921423,4,6787988987,Fish Away: Idle Fishing,Mamboo Entertainment,2026-12-21
-6768921423,5,6758199685,Last Extract,Voodoo,2026-12-21
-6768921423,6,6775568333,Mythic Survivors,Pixery Bilgi Teknolojileri,2026-12-21
-6768921423,7,6505061490,Obsidian Knight: Roguelike RPG,ActFirst Games AB,2026-12-21
-6768921423,8,6754555566,Idle Islands: Age of Sails,"Brightika, Inc.",2026-12-21
-6768921423,9,6808737546,Lucky Scratch!,PlayWill,2026-12-21
-6768921423,10,6758003347,Castle Rivals,Voodoo,2026-12-21
+6768921423,1,6758237144,Endless Puncher,Rollic Games,2026-12-28
+6768921423,2,6754965520,Rogue Legend - Roguelike RPG,PocketHaven Games,2026-12-28
+6768921423,3,6760320168,Galactic Merge Idle,Voodoo,2026-12-28
+6768921423,4,6758199685,Last Extract,Voodoo,2026-12-28
+6768921423,5,6787988987,Fish Away: Idle Fishing,Mamboo Entertainment,2026-12-28
+6768921423,6,6775568333,Mythic Survivors,Pixery Bilgi Teknolojileri,2026-12-28
+6768921423,7,6808737546,Lucky Scratch!,PlayWill,2026-12-28
+6768921423,8,6754555566,Idle Islands: Age of Sails,"Brightika, Inc.",2026-12-28
+6768921423,9,6505061490,Obsidian Knight: Roguelike RPG,ActFirst Games AB,2026-12-28
+6768921423,10,6775713208,Mammoth Hunters: Tribe,KAYAC Inc.,2026-12-28
 6769601354,1,6778760884,Potto - meal planner,Anete Ziedina,2026-12-22
 6769601354,2,6783742855,NeatEat Recipes & Meal Planner,Streamline Merch LLC,2026-12-22
 6769601354,3,1583947369,Pepper - Recipe Organizer,Pepper App Inc.,2026-12-22
@@ -3859,16 +3928,16 @@ app_id,position,similar_id,name,developer,checked_at
 6772875404,8,6801435496,Moonnova: Stories & Webnovels,ELITE HEALTH WESLEY CHAPEL LLC,2026-12-22
 6772875404,9,6756347599,FicTopia-Unlimited Novels,柱斌 温,2026-12-22
 6772875404,10,6802304499,VistaNovel - Novels & Books,ECOX Network,2026-12-22
-6773614649,1,6801429174,"Recipes & Meal Planner,Orienna",FAST N FRESH PTY LTD,2026-12-15
-6773614649,2,6761489669,Kitchy - Cook Smarter,Andrew Gallagher,2026-12-15
-6773614649,3,6751549199,Pantry Buddy: AI Fridge & Food,bonbrain apps,2026-12-15
-6773614649,4,6818174913,mesli - meal planner,Siem Driehuis,2026-12-15
-6773614649,5,6757973440,ChompPrompt: AI Cookbook,Carbon Hands LLC,2026-12-15
-6773614649,6,6757323391,Cooklook: Smart Recipe Manager,Cooklook,2026-12-15
-6773614649,7,6761620692,Sesame: Recipe Vault & Scanner,Julien Rumsey,2026-12-15
-6773614649,8,6761450293,Goodlist: Recipe Manager,Jonathan Garcia,2026-12-15
-6773614649,9,6792559460,MealPot: Meal Plans & Recipes,Vanette's Place Global LLC,2026-12-15
-6773614649,10,591635373,Recipe Cloud: Recipe Saver,Recipe Cloud LLC,2026-12-15
+6773614649,1,6801429174,Orienna Recipes Healthy Meals,FAST N FRESH PTY LTD,2026-12-28
+6773614649,2,6761489669,Kitchy - Cook Smarter,Andrew Gallagher,2026-12-28
+6773614649,3,6818174913,mesli - meal planner,Siem Driehuis,2026-12-28
+6773614649,4,6751549199,Pantry Buddy: Fridge Inventory,bonbrain apps,2026-12-28
+6773614649,5,6757973440,ChompPrompt: AI Cookbook,Carbon Hands LLC,2026-12-28
+6773614649,6,6792559460,MealPot: Meal Plans & Recipes,Vanette's Place Global LLC,2026-12-28
+6773614649,7,6761530998,Chozr: Food & Skincare Scanner,SealSyncAI Inc.,2026-12-28
+6773614649,8,6761620692,Sesame: Recipe Vault & Scanner,Julien Rumsey,2026-12-28
+6773614649,9,6757323391,Cooklook: Smart Recipe Manager,Cooklook,2026-12-28
+6773614649,10,6761450293,Goodlist: Recipe Manager,Jonathan Garcia,2026-12-28
 6775024014,1,6761461266,Python Code App - IDE & Editor,艳 罗,2026-11-06
 6775024014,2,6764676692,Neoo IDE,Noah d'hondt,2026-11-06
 6775024014,3,6783243468,Code Runner: Compiler,Omer Faruk BAGCI,2026-11-06
@@ -3939,6 +4008,16 @@ app_id,position,similar_id,name,developer,checked_at
 6777471316,8,1217456898,"Tasty: Recipes, Cooking Videos",BuzzFeed,2026-12-26
 6777471316,9,974683711,Recipe Keeper,Tudorspan Limited,2026-12-26
 6777471316,10,1133637674,Samsung Food: Meal Planner,Whisk food,2026-12-26
+6777478123,1,6747768621,Milo: Your Money Guide,Brite Tech Inc.,2026-12-28
+6777478123,2,6460258044,Budget Bestie,Budget Bestie Corp.,2026-12-28
+6777478123,3,6466198208,Ditch: Pay Off Debt Faster,Ditch Technologies,2026-12-28
+6777478123,4,6812949147,Blaire: Budget & Savings Goals,"Blaire Labs, Inc",2026-12-28
+6777478123,5,1525179720,Budget app - spending tracker,InnerGrow,2026-12-28
+6777478123,6,6782354938,Bord Money: Budget & Bills,Bord LLC,2026-12-28
+6777478123,7,6484501975,Kiwipop - Payoff Credit Cards,"Kiwipop, Inc.",2026-12-28
+6777478123,8,1460038809,Weekly: Budget Planner & Bills,"Weekly, LLC",2026-12-28
+6777478123,9,6739215932,Dollarwise: Budget & Tracking,Hammer Media LLC,2026-12-28
+6777478123,10,1459319842,Monarch: Budget & Track Money,"Monarch Money, Inc.",2026-12-28
 6778126199,1,6778760884,Potto - meal planner,Anete Ziedina,2026-12-22
 6778126199,2,6777471316,mise - meal planner,TEGS LABS LTD,2026-12-22
 6778126199,3,6783742855,NeatEat Recipes & Meal Planner,Streamline Merch LLC,2026-12-22
@@ -4019,6 +4098,16 @@ app_id,position,similar_id,name,developer,checked_at
 6781655348,8,6467690935,9Weather: Weather forecast,Amobi Lab,2026-12-26
 6781655348,9,980123924,RainViewer: Live Weather Radar,MeteoLab Inc.,2026-12-26
 6781655348,10,1621050235,Rainbow AI: Weather Radar,Weather Forecast Technologies,2026-12-26
+6782354938,1,6812949147,Blaire: Budget & Savings Goals,"Blaire Labs, Inc",2026-12-28
+6782354938,2,6777478123,Monbark: Budget & Money Track,MONBARK LLC,2026-12-28
+6782354938,3,6786802963,PocketPinch: Spend Smarter,Ntafo Group LLC,2026-12-28
+6782354938,4,6747768621,Milo: Your Money Guide,Brite Tech Inc.,2026-12-28
+6782354938,5,6772886245,Clocked In: Budget & Savings,Isaac Fajardo Gregorio,2026-12-28
+6782354938,6,6760183749,Monthly: Bill & Budget Planner,Arno Richter,2026-12-28
+6782354938,7,6460258044,Budget Bestie,Budget Bestie Corp.,2026-12-28
+6782354938,8,1576588253,Bloom: Learn to Invest,"Contour Labs, Inc.",2026-12-28
+6782354938,9,6825474971,Payday Planner: Save & Invest,PEARCE RUSSELL GOODISON,2026-12-28
+6782354938,10,6484501975,Kiwipop - Payoff Credit Cards,"Kiwipop, Inc.",2026-12-28
 6782706682,1,6770866569,AppScout: App Metrics,Andrew Tanchuk,2026-12-17
 6782706682,2,6795971754,AppScope: App Sales & Revenue,OTHMANE MDIDET,2026-12-17
 6782706682,3,6781631782,App Sales & MRR - Appstead,SEOU B HOUNKANRIN,2026-12-17
@@ -4259,16 +4348,16 @@ app_id,position,similar_id,name,developer,checked_at
 6794131613,8,451093694,PRO CHARTS - Marine Navigation,"MiraTrex, Inc.",2026-11-07
 6794131613,9,286616280,iNavX: Marine Navigation,NavX Studios LLC,2026-11-07
 6794131613,10,919552329,Aqua Map Boating,GEC s.r.l.,2026-11-07
-6794259330,1,6760951765,Bible Scroll: Chat & Study,Bickster LLC,2026-12-21
-6794259330,2,6751198660,Rebind Study Bible,"Rebind Publishing, LLC",2026-12-21
-6794259330,3,6743159952,Bible Note: Sermon Notes,Note AI,2026-12-21
-6794259330,4,6795921981,Bible Shorts: Watch & Study,"Beijing Parabola Technology Co., Ltd.",2026-12-21
-6794259330,5,6736618823,Faithe: Bible Videos & Stories,"Tightrope Interactive, Inc.",2026-12-21
-6794259330,6,6757681354,DivineTV - Christian Streaming,APPSOLUTELY LTDA,2026-12-21
-6794259330,7,6736381898,Aura: Bible Study & Prayer App,AURA VENTURES LIMITED,2026-12-21
-6794259330,8,6759298323,Sacred Shorts: Bible Videos,Ian Marco Rodriguez,2026-12-21
-6794259330,9,6755150818,Abide-Daily Scripture Study,LEARNOVELTY TECH SDN. BHD.,2026-12-21
-6794259330,10,6756778713,Ember: Scripture & Prayer,Wise Wake Tech Sdn.Bhd.,2026-12-21
+6794259330,1,6760951765,Bible Scroll: Chat & Study,Bickster LLC,2026-12-28
+6794259330,2,6743159952,Bible Note: Sermon Notes,Note AI,2026-12-28
+6794259330,3,6736618823,Faithe: Bible Videos & Stories,"Tightrope Interactive, Inc.",2026-12-28
+6794259330,4,6751198660,Rebind Study Bible,"Rebind Publishing, LLC",2026-12-28
+6794259330,5,6795921981,Bible Shorts: Watch & Study,"Beijing Parabola Technology Co., Ltd.",2026-12-28
+6794259330,6,6759298323,Sacred Shorts: Bible Videos,Ian Marco Rodriguez,2026-12-28
+6794259330,7,6736381898,Aura: Bible Study & Prayer App,AURA VENTURES LIMITED,2026-12-28
+6794259330,8,6757681354,DivineTV - Christian Streaming,APPSOLUTELY LTDA,2026-12-28
+6794259330,9,6755150818,Abide-Daily Scripture Study,LEARNOVELTY TECH SDN. BHD.,2026-12-28
+6794259330,10,6749408774,GraceNotes – Gratitude Journal,Ai Browser,2026-12-28
 6794501026,1,6803276000,Claude Duet by Anthropic,Anthropic PBC,2026-12-06
 6794501026,2,6749645337,Google AI Edge Gallery,Google,2026-12-06
 6794501026,3,6497229487,Wispr Flow,"Wispr AI, Inc.",2026-12-06
@@ -4299,26 +4388,26 @@ app_id,position,similar_id,name,developer,checked_at
 6795450808,8,6792675360,My Train Defense,SayGames LTD,2026-12-13
 6795450808,9,6798071755,Rumble Beavers,Neptune Company,2026-12-13
 6795450808,10,6670539564,Vampirio: Defend & Survive,Outfit7 Neo Limited,2026-12-13
-6795921981,1,6736618823,Faithe: Bible Videos & Stories,"Tightrope Interactive, Inc.",2026-12-21
-6795921981,2,6759298323,Sacred Shorts: Bible Videos,Ian Marco Rodriguez,2026-12-21
-6795921981,3,6794259330,Vessel: Bible Study & Notes,DUOMO APP LIMITED,2026-12-21
-6795921981,4,6755406222,BibleScroll: Christian Focus,Screen Detox Inc,2026-12-21
-6795921981,5,6743159952,Bible Note: Sermon Notes,Note AI,2026-12-21
-6795921981,6,6747326744,Creed: Bible Chat & Companion,Lemon Tree Labs Inc,2026-12-21
-6795921981,7,6751494810,FaithStudy – Bible Study Guide,Forerunner Technology Limited (HK),2026-12-21
-6795921981,8,6755150818,Abide-Daily Scripture Study,LEARNOVELTY TECH SDN. BHD.,2026-12-21
-6795921981,9,6745900126,Bible Bff-Modern Bible Stories,Idea Garden LLC,2026-12-21
-6795921981,10,6749408774,GraceNotes – Gratitude Journal,Ai Browser,2026-12-21
-6796768752,1,6772619954,Music Life Sim,Salau Abayomi,2026-12-21
-6796768752,2,6757577129,Musician Career Simulator,Simone Miali,2026-12-21
-6796768752,3,6793054775,Starlight Music Life Sim,Evans ONUOHA,2026-12-21
-6796768752,4,6816506156,Hitladder: Rapper Simulator,Omer Ko caolu,2026-12-21
-6796768752,5,6770519881,Music Tycoon: Label Manager,Lars Ghezzi,2026-12-21
-6796768752,6,6744975376,Essential Popstar Life Sim,Fortune Ewuru,2026-12-21
-6796768752,7,6744414147,Charted – Music Star Life Sim,Music Wars LLC,2026-12-21
-6796768752,8,6757384646,NextWave: Build Your Empire,Manuel Oppong,2026-12-21
-6796768752,9,6817179376,SIGNED: Rap Life Simulator,Hard Hustla Muzik LLC,2026-12-21
-6796768752,10,6749171927,BeStar: The Music Game,Daniel Riveros,2026-12-21
+6795921981,1,6736618823,Faithe: Bible Videos & Stories,"Tightrope Interactive, Inc.",2026-12-28
+6795921981,2,6759298323,Sacred Shorts: Bible Videos,Ian Marco Rodriguez,2026-12-28
+6795921981,3,6794259330,Vessel: Bible Study & Notes,DUOMO APP LIMITED,2026-12-28
+6795921981,4,6743159952,Bible Note: Sermon Notes,Note AI,2026-12-28
+6795921981,5,6755406222,BibleScroll: Christian Focus,Screen Detox Inc,2026-12-28
+6795921981,6,6747326744,Creed: Bible Chat & Companion,Lemon Tree Labs Inc,2026-12-28
+6795921981,7,6751494810,FaithStudy – Bible Study Guide,Forerunner Technology Limited (HK),2026-12-28
+6795921981,8,6745900126,Bible Bff-Modern Bible Stories,Idea Garden LLC,2026-12-28
+6795921981,9,6755150818,Abide-Daily Scripture Study,LEARNOVELTY TECH SDN. BHD.,2026-12-28
+6795921981,10,6749408774,GraceNotes – Gratitude Journal,Ai Browser,2026-12-28
+6796768752,1,6772619954,Music Life Sim,Salau Abayomi,2026-12-28
+6796768752,2,6757577129,Musician Career Simulator,Simone Miali,2026-12-28
+6796768752,3,6793054775,Starlight Music Life Sim,Evans ONUOHA,2026-12-28
+6796768752,4,6816506156,Hitladder: Rapper Simulator,Omer Ko caolu,2026-12-28
+6796768752,5,6770519881,Music Tycoon: Label Manager,Lars Ghezzi,2026-12-28
+6796768752,6,6744975376,Essential Popstar Life Sim,Fortune Ewuru,2026-12-28
+6796768752,7,6744414147,Charted – Music Star Life Sim,Music Wars LLC,2026-12-28
+6796768752,8,6757384646,NextWave: Build Your Empire,Manuel Oppong,2026-12-28
+6796768752,9,6817179376,SIGNED: Rap Life Simulator,Hard Hustla Muzik LLC,2026-12-28
+6796768752,10,6825599333,Insania Rap Simulator,steve Cinna,2026-12-28
 6797242077,1,6813969953,MealBright: Meal Planner,Michael Wilson,2026-12-14
 6797242077,2,6757499254,MealsHub,Business & Management Solutions Group,2026-12-14
 6797242077,3,6760870301,Suppa: Meal Planner & Recipes,Trevor Atkinson,2026-12-14
@@ -4349,16 +4438,16 @@ app_id,position,similar_id,name,developer,checked_at
 6798603074,8,6739552149,AI Real-time Translator,FUXIN TECHNOLOGY LIMITED,2026-12-16
 6798603074,9,6504601136,TransQuick - Word Tool,"Shaanxi Zhuowei Network Technology Co., Ltd.",2026-12-16
 6798603074,10,6793043241,Bravel: AI Language Tutor,Speakpoint Limited,2026-12-16
-6799206176,1,6761586723,Scroll the Word: BibleMax,"Max Mode, LLC",2026-12-21
-6799206176,2,6755405918,Bible Break: Screen Time Limit,"Code By Cutting, LLC",2026-12-21
-6799206176,3,6736381898,Aura: Bible Study & Prayer App,AURA VENTURES LIMITED,2026-12-21
-6799206176,4,6754957968,Risen - Modern Bible Stories,ANEMOIA LABS LTD,2026-12-21
-6799206176,5,1617492998,SpeakLife: Pray Like Jesus,DiosEstaAqui LLC,2026-12-21
-6799206176,6,6503560893,Faithtime: Meet Faith Friends,METAVIBE PTE. LTD.,2026-12-21
-6799206176,7,6748240828,Digible: Digital Bible Journal,Digible App LLC,2026-12-21
-6799206176,8,6761357268,Bible Widgets: Verse & Prayer,LITE AI TECHNOLOGY (SINGAPORE) PTE. LTD,2026-12-21
-6799206176,9,6751198660,Rebind Study Bible,"Rebind Publishing, LLC",2026-12-21
-6799206176,10,6747405780,Velora: Bible & Sermon Notes,Everywai,2026-12-21
+6799206176,1,6761586723,Scroll the Word: BibleMax,"Max Mode, LLC",2026-12-28
+6799206176,2,6755405918,Bible Break: Screen Time Limit,"Code By Cutting, LLC",2026-12-28
+6799206176,3,6736381898,Aura: Bible Study & Prayer App,AURA VENTURES LIMITED,2026-12-28
+6799206176,4,6748240828,Digible: Digital Bible Journal,Digible App LLC,2026-12-28
+6799206176,5,6503560893,Faithtime: Meet Faith Friends,METAVIBE PTE. LTD.,2026-12-28
+6799206176,6,6754957968,Risen - Modern Bible Stories,ANEMOIA LABS LTD,2026-12-28
+6799206176,7,6751198660,Rebind Study Bible,"Rebind Publishing, LLC",2026-12-28
+6799206176,8,1617492998,SpeakLife: Pray Like Jesus,DiosEstaAqui LLC,2026-12-28
+6799206176,9,6755406222,BibleScroll: Christian Focus,Screen Detox Inc,2026-12-28
+6799206176,10,6742866659,Bible Study - Manna,BAYMED LIMITED,2026-12-28
 6799906854,1,6743102309,American Football Superstar,军 赵,2026-11-21
 6799906854,2,6797929772,All Dubs,Vaulty Studios Inc.,2026-11-21
 6799906854,3,6786328179,All-Timers: 17-0 & 82-0,AWE Industries LLC,2026-11-21
@@ -4479,26 +4568,26 @@ app_id,position,similar_id,name,developer,checked_at
 6804464432,8,6476420863,Soundmap I Music Discovery Map,VICTORY LABS S.L.,2026-12-19
 6804464432,9,6762548309,LarpBank: Fake Bank and Crypto,Bell Street Software,2026-12-19
 6804464432,10,975364678,SongPop Classic - Music Trivia,FreshPlanet Inc.,2026-12-19
-6804930165,1,6799002491,Hidden Clearances: Penny Deals,Rios LLC,2026-12-21
-6804930165,2,6762319872,Penny: Deal Scanner & Alerts,Rogue Labs LLC (United States),2026-12-21
-6804930165,3,6829435739,"DealsSaver:Claims,Owed,Refund",Esra Yuce,2026-12-21
-6804930165,4,6794188884,Drop: Clearance Finder,PlatePal,2026-12-21
-6804930165,5,6754340285,Christmas Deals Finder 2026,Clicflux Ltd,2026-12-21
-6804930165,6,1229313383,BrickSeek,AKSOLOGY LLC,2026-12-21
-6804930165,7,6802011559,Penny List: Clearance Finder,Alex Gameli Heyman,2026-12-21
-6804930165,8,584632814,Slickdeals: Deals & Discounts,"Slickdeals, LLC",2026-12-21
-6804930165,9,6785759548,ClearanceFinds,nicholas vicino,2026-12-21
-6804930165,10,6455042085,"SellRaze: List, sell, earn",SellRaze Inc,2026-12-21
-6805021521,1,6758603008,Ragnarok: Twilight Global,Gravity Game Vision Limited,2026-12-21
-6805021521,2,6476379307,Fantamon: Idle RPG,Shengqu Games,2026-12-21
-6805021521,3,6447965206,Eidolon Sanctuary,Chulai Linghun,2026-12-21
-6805021521,4,6448350518,Dead Ahead: Enforcers,ABE Entertainment Limited,2026-12-21
-6805021521,5,6797558681,Palmon Adventure,"Guangzhou Shuoli Technology Co., Ltd",2026-12-21
-6805021521,6,6748515591,Abyss Hunters,F5 GAME COMPANY LIMITED,2026-12-21
-6805021521,7,6822333339,Immortal Party: Pixel Quest,Freeplay LLC,2026-12-21
-6805021521,8,6812189088,Age of Stickman: Evolution,Fansipan Limited,2026-12-21
-6805021521,9,6741141103,Dead Ahead: Roadside,ABE Entertainment Limited,2026-12-21
-6805021521,10,6816366031,Fablia AI Dungeon Master & RPG,NİMO LABS YAZILIM VE TİCARET LİMİTED ŞİRKETİ,2026-12-21
+6804930165,1,6799002491,Hidden Clearances: Penny Deals,Rios LLC,2026-12-28
+6804930165,2,6762319872,Penny: Deal Scanner & Alerts,Rogue Labs LLC (United States),2026-12-28
+6804930165,3,6829435739,"DealsSaver:Claims,Owed,Refund",Esra Yuce,2026-12-28
+6804930165,4,6794188884,Drop: Clearance Finder,PlatePal,2026-12-28
+6804930165,5,6754340285,Christmas Deals Finder 2026,Clicflux Ltd,2026-12-28
+6804930165,6,1229313383,BrickSeek,AKSOLOGY LLC,2026-12-28
+6804930165,7,6802011559,Penny List: Clearance Finder,Alex Gameli Heyman,2026-12-28
+6804930165,8,584632814,Slickdeals: Deals & Discounts,"Slickdeals, LLC",2026-12-28
+6804930165,9,6785759548,ClearanceFinds,nicholas vicino,2026-12-28
+6804930165,10,6455042085,"SellRaze: List, sell, earn",SellRaze Inc,2026-12-28
+6805021521,1,6758603008,Ragnarok: Twilight Global,Gravity Game Vision Limited,2026-12-28
+6805021521,2,6476379307,Fantamon: Idle RPG,Shengqu Games,2026-12-28
+6805021521,3,6447965206,Eidolon Sanctuary,Chulai Linghun,2026-12-28
+6805021521,4,6822333339,Immortal Party: Pixel Quest,Freeplay LLC,2026-12-28
+6805021521,5,6448350518,Dead Ahead: Enforcers,ABE Entertainment Limited,2026-12-28
+6805021521,6,6797558681,Palmon Adventure,"Guangzhou Shuoli Technology Co., Ltd",2026-12-28
+6805021521,7,6812189088,Age of Stickman: Evolution,Fansipan Limited,2026-12-28
+6805021521,8,6775568333,Mythic Survivors,Pixery Bilgi Teknolojileri,2026-12-28
+6805021521,9,6748515591,Abyss Hunters,F5 GAME COMPANY LIMITED,2026-12-28
+6805021521,10,6741141103,Dead Ahead: Roadside,ABE Entertainment Limited,2026-12-28
 6805897875,1,6793533650,FlyTrack－Live Flight Tracking,MOR TOSBAA MOBIL COZUMLER ANONIM,2026-12-19
 6805897875,2,6784370261,Vrolu: Flight Tracker & Delays,Vrolu LLC,2026-12-19
 6805897875,3,6819421127,FlyNest - Calm Flight Buddy,Le Super Cent,2026-12-19
@@ -4669,6 +4758,16 @@ app_id,position,similar_id,name,developer,checked_at
 6812483669,8,6443476323,Baby Foods Tracker,Roberto Vieira,2026-12-23
 6812483669,9,6469321012,Starting Solids & Baby Food,WISERAPPS YAZILIM HIZMETLERI ANONIM SIRKETI,2026-12-23
 6812483669,10,1669762026,Baby Led Weaning App - BLW,Drama Labs GmbH,2026-12-23
+6812949147,1,6777478123,Monbark: Budget & Money Track,MONBARK LLC,2026-12-28
+6812949147,2,6747768621,Milo: Your Money Guide,Brite Tech Inc.,2026-12-28
+6812949147,3,6460258044,Budget Bestie,Budget Bestie Corp.,2026-12-28
+6812949147,4,6782354938,Bord Money: Budget & Bills,Bord LLC,2026-12-28
+6812949147,5,1576588253,Bloom: Learn to Invest,"Contour Labs, Inc.",2026-12-28
+6812949147,6,6786802963,PocketPinch: Spend Smarter,Ntafo Group LLC,2026-12-28
+6812949147,7,6761390014,"Undo: Get Cash, Pay Later",Kikoff Inc.,2026-12-28
+6812949147,8,6742382846,Budget Calendar | Forecast,Rainier Paige Dirawatun,2026-12-28
+6812949147,9,6749025834,OweYou - Money That's Yours,404 Archive LLC,2026-12-28
+6812949147,10,6743035682,Profit AI - Trading Assistant,Valenyr Information Technology Consultants FZCO,2026-12-28
 6814978445,1,6759305866,BoatNGo: Marine Weather,BoatNGo LLC,2026-12-27
 6814978445,2,6739193930,SeaLegs AI: Marine Forecasts,SeaLegs LLC,2026-12-27
 6814978445,3,6743423677,SaltWater Scout - Fishing,Anthony Piscopo,2026-12-27
@@ -4729,16 +4828,16 @@ app_id,position,similar_id,name,developer,checked_at
 6819295797,8,6779553740,MotorDex,Matteo Farinacci,2026-11-10
 6819295797,9,6758328352,Scritchy Scratchy,Funday Games ApS,2026-11-10
 6819295797,10,6814630646,Daily Birdie: Three Hole Golf,Spencer Uttley,2026-11-10
-6819421127,1,6809173786,FlyBud – Flight & Turbulence,Jaume Ros,2026-12-20
-6819421127,2,6824269447,BumpCast Flight: Turbulence,Akinyemi & Co Ltd.,2026-12-20
-6819421127,3,6793533650,FlyTrack－Live Flight Tracking,MOR TOSBAA MOBIL COZUMLER ANONIM,2026-12-20
-6819421127,4,6775079471,Airtura - Flight Guide,Awaire Technologies LLC,2026-12-20
-6819421127,5,1458505675,Flight Buddy: Turbulence,Sergey Laptenok,2026-12-20
-6819421127,6,6805897875,Flightsy: AI Flight Tracker,Flame Teknoloji Yatırımları Limited Şirketi,2026-12-20
-6819421127,7,6810720800,Country Days Tracker: Countr,FABERA YAZILIM HIZMETLERI ANONIM SIRKETI,2026-12-20
-6819421127,8,1382240614,Sky Guru: Fear of Flying Help,SkyGuru,2026-12-20
-6819421127,9,1042610682,Flying Calmly,Carlos Aviles Software,2026-12-20
-6819421127,10,6761875552,Turby - Turbulence Forecasts,MOUSTAFA AHMED EL-DAYISTY,2026-12-20
+6819421127,1,6809173786,FlyBud: Turbulence Forecast,Jaume Ros,2026-12-28
+6819421127,2,6840639216,Seatcabin: Flight Seat Map,North Studio,2026-12-28
+6819421127,3,1458505675,Flight Buddy: Turbulence,Sergey Laptenok,2026-12-28
+6819421127,4,6793533650,FlyTrack－Live Flight Tracking,MOR TOSBAA MOBIL COZUMLER ANONIM,2026-12-28
+6819421127,5,1042610682,Flying Calmly,Carlos Aviles Software,2026-12-28
+6819421127,6,6783360043,Fofly,Fofly,2026-12-28
+6819421127,7,6775079471,Airtura - Flight Guide,Awaire Technologies LLC,2026-12-28
+6819421127,8,6824269447,BumpCast Flight: Turbulence,Akinyemi & Co Ltd.,2026-12-28
+6819421127,9,6835285862,Flight Tracker: Air Radar Map,EPIC LAB,2026-12-28
+6819421127,10,6781347945,SeatMap: Flight Seat Info,TravelScript - Flights & Hotels,2026-12-28
 6821114339,1,6790735674,RAVIN Weather Radar,Ultimate Enterprises,2026-12-12
 6821114339,2,6755743104,MesoRadar: Storm & Snow Radar,Ingenio Productions LLC,2026-12-12
 6821114339,3,6756169018,Aguacero: Weather Radar+Models,AguaceroWx L.L.C.,2026-12-12
@@ -4909,16 +5008,16 @@ app_id,position,similar_id,name,developer,checked_at
 6829435739,8,6737444593,SeekerPro,Anthony bartkowski,2026-11-22
 6829435739,9,6757320510,DealHawk: Clearance Finder,DealHawk,2026-11-22
 6829435739,10,6744944189,Pallet Liquidation,"Segistics, LLC",2026-11-22
-6829970428,1,6825025047,Rising Racer,Yigit Oguzhan Atmaca,2026-12-21
-6829970428,2,6782871814,Race Star - Team Manager Game,Gryphon Games UG,2026-12-21
-6829970428,3,6812737461,Wheel Done,Upcasual Games,2026-12-21
-6829970428,4,6787988987,Fish Away: Idle Fishing,Mamboo Entertainment,2026-12-21
-6829970428,5,6827353427,Drag Master: Idle Racing,UDO GAMES OYUN YAZILIM ANONIM SIRKETI,2026-12-21
-6829970428,6,6772801360,Race Hero: Idle Car Tycoon,STREAK GAMES OYUN YAZILIM TEKNOLOJI TICARET LIMITED SIRKETI,2026-12-21
-6829970428,7,6758003347,Castle Rivals,Voodoo,2026-12-21
-6829970428,8,6797758873,Spinner Evolution,HYPERMONK GAMES OYUN YAZILIM PAZARLAMA VE DANISMANLIK ANONIM SIRKETI,2026-12-21
-6829970428,9,6760320168,Galactic Merge Idle,Voodoo,2026-12-21
-6829970428,10,6797715356,Base Demolish,Voodoo,2026-12-21
+6829970428,1,6825025047,Rising Racer,Yigit Oguzhan Atmaca,2026-12-28
+6829970428,2,6782871814,Race Star 27 - Idle Manager,Gryphon Games UG,2026-12-28
+6829970428,3,6787988987,Fish Away: Idle Fishing,Mamboo Entertainment,2026-12-28
+6829970428,4,6812737461,Wheel Done,Upcasual Games,2026-12-28
+6829970428,5,6827353427,Drag Master: Idle Racing,UDO GAMES OYUN YAZILIM ANONIM SIRKETI,2026-12-28
+6829970428,6,6843053859,GAS Racing,STEFANO FANCELLO,2026-12-28
+6829970428,7,6772801360,Race Hero: Idle Car Tycoon,STREAK GAMES OYUN YAZILIM TEKNOLOJI TICARET LIMITED SIRKETI,2026-12-28
+6829970428,8,6758003347,Castle Rivals,Voodoo,2026-12-28
+6829970428,9,6760320168,Galactic Merge Idle,Voodoo,2026-12-28
+6829970428,10,6797758873,Spinner Evolution,HYPERMONK GAMES OYUN YAZILIM PAZARLAMA VE DANISMANLIK ANONIM SIRKETI,2026-12-28
 6830205266,1,6818350595,Guess the Song - Guessing Game,AI Generated Inc.,2026-12-22
 6830205266,2,6779290259,Circa: Daily Trivia Quiz,Gal Fleissig,2026-12-22
 6830205266,3,6754511325,Tapzz: Guess the Song Quiz,Aymeric Granier,2026-12-22
@@ -5099,16 +5198,16 @@ app_id,position,similar_id,name,developer,checked_at
 919979642,8,6468219825,Talkpal - AI Language Learning,"TalkPal, Inc.",2026-12-16
 919979642,9,1225056371,Beelinguapp: Language Learning,Beelinguapp UG (haftungsbeschrankt),2026-12-16
 919979642,10,1200778841,EWA: Learn Languages,Lithium Lab Pte Ltd,2026-12-16
-931396143,1,6755229086,Bible Vod: Audio& Bible Chat,"Life Agents, LLC",2026-12-21
-931396143,2,6785862331,KJV Notes,NOVANEST PTE. LTD.,2026-12-21
-931396143,3,6760951765,Bible Scroll: Chat & Study,Bickster LLC,2026-12-21
-931396143,4,6762327196,BibleSpark-KJV & Bible Quiz,宗琦 贾,2026-12-21
-931396143,5,6782061979,VerseTrail-KJV Bible Study,NOVANEST PTE. LTD.,2026-12-21
-931396143,6,6756778713,Ember: Scripture & Prayer,Wise Wake Tech Sdn.Bhd.,2026-12-21
-931396143,7,6757691579,Bible Voice: Audio&Abide,FunJoy Group,2026-12-21
-931396143,8,6503560893,Faithtime: Meet Faith Friends,METAVIBE PTE. LTD.,2026-12-21
-931396143,9,6774503500,Daily Bible Word,宗琦 贾,2026-12-21
-931396143,10,6757698785,Soul Rest,爽 张,2026-12-21
+931396143,1,6755229086,Bible Vod: Audio& Bible Chat,"Life Agents, LLC",2026-12-28
+931396143,2,6785862331,KJV Notes,NOVANEST PTE. LTD.,2026-12-28
+931396143,3,6760951765,Bible Scroll: Chat & Study,Bickster LLC,2026-12-28
+931396143,4,6762327196,BibleSpark-KJV & Bible Quiz,宗琦 贾,2026-12-28
+931396143,5,6782061979,VerseTrail-KJV Bible Study,NOVANEST PTE. LTD.,2026-12-28
+931396143,6,6757691579,Bible Voice: Audio&Abide,FunJoy Group,2026-12-28
+931396143,7,6756778713,Ember: Scripture & Prayer,Wise Wake Tech Sdn.Bhd.,2026-12-28
+931396143,8,6503560893,Faithtime: Meet Faith Friends,METAVIBE PTE. LTD.,2026-12-28
+931396143,9,6774503500,Daily Bible Word,宗琦 贾,2026-12-28
+931396143,10,6757698785,Soul Rest,爽 张,2026-12-28
 947258826,1,1144557284,TenTen arcade,"AppteenPlanet Co.,Ltd.",2026-12-22
 947258826,2,6475353695,Three Kingdoms Tempest,kikike Corp.,2026-12-22
 947258826,3,892955084,Mafia Mystery,Toast - Apps and Software LLC,2026-12-22

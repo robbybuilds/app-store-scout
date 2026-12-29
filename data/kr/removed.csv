@@ -1,8 +1,15 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-686047945,プレイする怖い話 マルチエンド型ホラーノベルゲーム,"Unframe, Inc.",Games,top-grossing,7018,66,2026-12-14,2026-12-27,,
-6768492528,블로샤퍼,Junho Kyung,Games,top-grossing,7005,68,2026-12-26,2026-12-27,,
-1660407508,Guernika,Guillermo Cique,Graphics & Design,top-paid,6027,69,2026-12-26,2026-12-27,,
-995058068,Aerlink,Guillermo Cique,Utilities,top-paid,6002,82,2026-12-26,2026-12-27,,
+1177346000,백점+ 2027,"GODN Co., Ltd.",Entertainment,top-paid,6016,3,2026-12-27,2026-12-28,,
+1168932344,오즈의타로+,제이이노베이션,Entertainment,top-paid,6016,13,2026-12-27,2026-12-28,,
+6770960653,Nuance AI - Video Chat labs,Govan Mawlood,Business,top-grossing,6000,13,2026-12-22,2026-12-28,,
+6443993125,오토 클릭 - 클릭 도우미,Hamza El karmouni,Productivity,top-free,6007,52,2026-12-27,2026-12-28,,
+607205403,Marvel Unlimited,Disney,Book,top-free,6018,61,2026-12-26,2026-12-28,,
+1507309511,Spck Editor,Zeb Zhao,Developer Tools,top-free,6026,63,2026-12-24,2026-12-28,,
+1480205582,酷狗概念版-酷狗音乐畅听过亿歌曲,"Guangzhou KuGou Technology CO. , LTD",Music,top-grossing,6011,66,2026-11-09,2026-12-28,,
+6766735815,Felinia: 고양이 품종 판별,Abdeljalil Bouchfar,Reference,top-grossing,6006,93,2026-12-16,2026-12-28,,
+686047945,プレイする怖い話 マルチエンド型ホラーノベルゲーム,"Unframe, Inc.",Games,top-grossing,7018,66,2026-12-14,2026-12-27,2026-12-28,
+1660407508,Guernika,Guillermo Cique,Graphics & Design,top-paid,6027,69,2026-12-26,2026-12-27,2026-12-28,
+995058068,Aerlink,Guillermo Cique,Utilities,top-paid,6002,82,2026-12-26,2026-12-27,2026-12-28,
 1478822618,매치매치 야구용병,jujin park,Sports,top-free,6004,56,2026-12-21,2026-12-26,2026-12-27,
 6823128381,人人片单,仪帆 雷,Reference,top-free,6006,52,2026-12-21,2026-12-25,2026-12-26,
 6803308114,해군PTSD알람,Dong Chul Lee,Lifestyle,top-paid,6012,3,2026-12-23,2026-12-24,2026-12-25,
@@ -19,7 +26,6 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6840378063,Fogopi,HUMBLE HUNTERS d.o.o.,Productivity,top-grossing,6007,91,2026-12-23,2026-12-24,2026-12-25,
 313147645,세계 신문 - 200 개 국가,"BoCoSoft,Inc.",News,top-paid,6009,2,2026-12-22,2026-12-23,2026-12-24,
 6839954943,Glive.,ZERINA VERDEL,Graphics & Design,top-grossing,6027,8,2026-12-22,2026-12-23,2026-12-24,
-6770960653,Nuance AI - Video Chat labs,Govan Mawlood,Business,top-grossing,6000,13,2026-12-22,2026-12-23,2026-12-24,2026-12-26
 1594543444,Weather Plus: 대기질및레이더일기예보,AvnTech Inc.,Weather,top-grossing,6001,14,2026-12-22,2026-12-23,2026-12-24,
 6478513085,Creati: Gen AI Content Creator,IMGCreator Limited,Graphics & Design,top-grossing,6027,15,2026-12-22,2026-12-23,2026-12-24,
 6786778037,Hermes Mobile: Leash,Igor Ganapolsky,Productivity,top-paid,6007,26,2026-12-20,2026-12-23,2026-12-24,
@@ -70,7 +76,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6764626781,Hermes Agent: Smart Assistant,Gatis Purmale,Productivity,top-free,6007,62,2026-12-17,2026-12-18,2026-12-19,
 6830543028,ChicGrid,Milan Broek,Lifestyle,top-grossing,6012,65,2026-12-16,2026-12-18,2026-12-19,
 6832894997,Vistal,Clara Mercier,Education,top-grossing,6017,67,2026-12-16,2026-12-18,2026-12-19,
-6787752157,SkyPocket,John Mckay,Navigation,top-paid,6010,86,2026-12-03,2026-12-18,2026-12-19,
+6787752157,SkyPocket,John Mckay,Navigation,top-paid,6010,86,2026-12-03,2026-12-18,2026-12-19,2026-12-28
 6841502734,Umingle : Video Chat Skits,Manan Solanki,Reference,top-free,6006,94,2026-12-16,2026-12-18,2026-12-19,
 1068808996,Pixel Car Racer,"STUDIO FURUKAWA, LLC",Games,top-free,7013,100,2026-12-16,2026-12-18,2026-12-19,2026-12-21
 6781839283,AI Video Heegsfilm: GPX,Ana Horvat,Graphics & Design,top-grossing,6027,79,2026-12-16,2026-12-17,2026-12-18,
@@ -112,7 +118,6 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6794566504,문장사이 - 세계 문학 고전 소설 단어 유추하기,young min jeon,Games,top-free,7019,60,2026-12-10,2026-12-12,2026-12-13,
 6840277290,DraftRelay,Kate Watt,Productivity,top-free,6007,60,2026-12-11,2026-12-12,2026-12-13,
 6475600785,Toca Life Aesthetic Mod Boca,Naji Drissi El Bouzaidi,Games,top-free,7018,64,2026-12-08,2026-12-12,2026-12-13,
-1480205582,酷狗概念版-酷狗音乐畅听过亿歌曲,"Guangzhou KuGou Technology CO. , LTD",Music,top-grossing,6011,66,2026-11-09,2026-12-12,2026-12-13,2026-12-14
 1609584814,PicWish: AI Photo Editor,"Wangxu Technology Co., Ltd",Graphics & Design,top-grossing,6027,81,2026-11-29,2026-12-12,2026-12-13,
 6836760577,Zeta Story Play,Rafael Figueiredo,Graphics & Design,top-free,6027,1,2026-12-10,2026-12-11,2026-12-12,
 6741623453,Live Translator: Translate +,"Yuenhe Innovations Co., Ltd.",Reference,top-free,6006,7,2026-12-10,2026-12-11,2026-12-12,

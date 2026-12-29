@@ -1,5 +1,11 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-6727005420,UFO-Man,Kake Koyo,Games,top-paid,7003,64,2026-12-24,2026-12-27,,
+1512361252,muute｜AIジャーナリング 自己分析や感情日記で自分探し,"Nissay MIRAIQA Co.,Ltd.",Health & Fitness,top-grossing,6013,25,2026-12-27,2026-12-28,,
+810773910,三井のリパーク駐車場検索,"Mitsui Fudosan Realty Co., Ltd.",Navigation,top-free,6010,52,2026-12-16,2026-12-28,,
+998441406,ADOC-H 〜麻痺やケガをした手の日常生活での使用を促すアプリ〜,Kounosuke Tomori,Medical,top-paid,6020,57,2026-12-27,2026-12-28,,
+6770960653,Nuance AI - Video Chat labs,Govan Mawlood,Business,top-grossing,6000,63,2026-12-20,2026-12-28,,
+1507309511,Spckエディター,Zeb Zhao,Developer Tools,top-free,6026,68,2026-12-26,2026-12-28,,
+607205403,Marvel Unlimited,Disney,Book,top-free,6018,94,2026-12-25,2026-12-28,,
+6727005420,UFO-Man,Kake Koyo,Games,top-paid,7003,64,2026-12-24,2026-12-27,2026-12-28,
 1587193214,PROQRコードスキャナー,Best Rating Apps Limited,Business,top-grossing,6000,73,2026-12-25,2026-12-26,2026-12-27,
 6763616488,Surume - PS4 PS3 PS2 VITA XBOX,Dylan Mathurin,Entertainment,top-paid,6016,12,2026-12-23,2026-12-25,2026-12-26,
 1030310599,四駆伝説 - Mini 4WDレーシングシミュゲーム,Twitchy Finger Ltd,Games,top-grossing,7013,40,2026-12-23,2026-12-25,2026-12-26,2026-12-27
@@ -22,7 +28,6 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6839954943,Glive.,ZERINA VERDEL,Graphics & Design,top-grossing,6027,37,2026-12-22,2026-12-23,2026-12-24,
 1449583884,777TOWN mobile パチスロ・パチンコアプリ,"Sammy Networks Co., Ltd.",Games,top-grossing,7006,39,2026-12-22,2026-12-23,2026-12-24,
 1281397460,Jump-Start! 英語は39日でうまくなる！,"PDC, INC.",Education,top-paid,6017,47,2026-12-18,2026-12-23,2026-12-24,
-6770960653,Nuance AI - Video Chat labs,Govan Mawlood,Business,top-grossing,6000,63,2026-12-20,2026-12-23,2026-12-24,2026-12-26
 6478513085,Creati: Gen AI Content Creator,IMGCreator Limited,Graphics & Design,top-grossing,6027,65,2026-12-22,2026-12-23,2026-12-24,
 6744388025,トラックマップ : トラックナビルート,Ekta Undhad,Navigation,top-grossing,6010,76,2026-12-22,2026-12-23,2026-12-24,
 349079731,動物占い®PREMIUM,"Noracom Tokyo Co., Ltd.",Lifestyle,top-paid,6012,2,2026-12-21,2026-12-22,2026-12-23,
@@ -71,14 +76,13 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6841923236,Vollyn,Greda Leonar,Sports,top-grossing,6004,72,2026-12-17,2026-12-18,2026-12-19,
 6842275182,Letrue,Kaden Kiser,Book,top-free,6018,96,2026-12-16,2026-12-18,2026-12-19,
 6844426727,Matora - Track,Viet Huynh Minh,Sports,top-grossing,6004,100,2026-12-17,2026-12-18,2026-12-19,
-810773910,三井のリパーク駐車場検索,"Mitsui Fudosan Realty Co., Ltd.",Navigation,top-free,6010,52,2026-12-16,2026-12-17,2026-12-18,2026-12-19
 833671355,e-l-s-a,Erik Sigth,Music,top-paid,6011,87,2026-12-02,2026-12-17,2026-12-18,2026-12-22
 1627156674,PDFリーダー＆エディタ,ABISHKKING LIMITED.,Business,top-grossing,6000,99,2026-12-15,2026-12-17,2026-12-18,
 335029050,Catan Classic,USM,Games,top-paid,7004,3,2026-12-15,2026-12-16,2026-12-17,
 6760283441,資産運用シミュレーター : FIRE成功率を金融工学で計算,Hiroki Oikawa,Finance,top-paid,6015,13,2026-12-01,2026-12-16,2026-12-17,
 389346381,ひらがななぞり,STX Games,Games,top-paid,7009,36,2026-12-15,2026-12-16,2026-12-17,
 6816091770,カメレオンのかくれんぼゲーム - Chameleon,Ashley Bondzio,Games,top-free,7009,43,2026-12-15,2026-12-16,2026-12-17,
-648668184,Happy Wheels,Jim Bonacci,Games,top-free,7013,48,2026-12-15,2026-12-16,2026-12-17,
+648668184,Happy Wheels,Jim Bonacci,Games,top-free,7013,48,2026-12-15,2026-12-16,2026-12-17,2026-12-28
 6838618811,PUMPIN 友達と一緒に頑張ろう。ビデオ通話でセッションも,Zara Grantham,Health & Fitness,top-free,6013,51,2026-12-08,2026-12-16,2026-12-17,
 6840895696,HARUKANA - 旅の共有とビデオ通話で旅路振り返り,Grace Murdoch,Travel,top-free,6003,63,2026-12-15,2026-12-16,2026-12-17,
 6474233312,Kimi - あなた専用のAIエージェント,Moonshot AI,Productivity,top-grossing,6007,67,2026-12-10,2026-12-16,2026-12-17,
@@ -158,7 +162,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6789843054,Zoom Camera: DSLR Focus & Blur,Janki Panchani,Photo & Video,top-free,6008,100,2026-12-06,2026-12-08,2026-12-10,
 6839183960,Sifted.,"Affiliated Resource Group, Inc.",Food & Drink,top-grossing,6023,14,2026-12-04,2026-12-05,2026-12-06,
 6841408618,ツナゴゴゴ!!!,Takumi Hikawa,Games,top-paid,7012,18,2026-12-04,2026-12-05,2026-12-06,2026-12-14
-6738026699,RSS-Filter – News Feed Reader,Volker Koch,News,top-paid,6009,69,2026-12-04,2026-12-05,2026-12-06,
+6738026699,RSS-Filter – News Feed Reader,Volker Koch,News,top-paid,6009,69,2026-12-04,2026-12-05,2026-12-06,2026-12-28
 6837278479,Doglog-,TANNE PAES,Lifestyle,top-grossing,6012,69,2026-12-04,2026-12-05,2026-12-06,
 6820753346,Emborio,Mucahit KOKDEMIR,Games,top-paid,7017,92,2026-11-24,2026-12-05,2026-12-06,
 6828782668,Veylumi,Tripta Dixit,Graphics & Design,top-free,6027,97,2026-12-04,2026-12-05,2026-12-06,

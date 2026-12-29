@@ -1,5 +1,11 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-6761747036,Liberty Fuel Mate,Giora Lichtenstein,Navigation,top-free,6010,67,2026-12-23,2026-12-27,,
+382494400,Sound Board - Funny Sounds!,Wendy Bernfeld,Entertainment,top-paid,6016,18,2026-12-27,2026-12-28,,
+392534671,Scroll 'n Roll Text Scrolling,Wendy Bernfeld,Entertainment,top-paid,6016,18,2026-12-23,2026-12-28,,
+607205403,Marvel Unlimited,Disney,Book,top-free,6018,27,2026-12-27,2026-12-28,,
+6746798716,TCL Remote Control: Home & TV,Remote Control Systems,Utilities,top-grossing,6002,63,2026-12-27,2026-12-28,,
+1507309511,Spck Editor,Zeb Zhao,Developer Tools,top-free,6026,69,2026-12-22,2026-12-28,,
+6770960653,Nuance AI - Video Chat labs,Govan Mawlood,Business,top-grossing,6000,91,2026-12-19,2026-12-28,,
+6761747036,Liberty Fuel Mate,Giora Lichtenstein,Navigation,top-free,6010,67,2026-12-23,2026-12-27,2026-12-28,
 1342877846,Finish The Lyrics,Daniel Baczkowski,Games,top-free,7011,64,2026-12-25,2026-12-26,2026-12-27,
 6743632115,NSW Emergency: Incident Alerts,Harrison Johnston,News,top-free,6009,17,2026-12-24,2026-12-25,2026-12-26,2026-12-27
 1030310599,Mini Legend - 4WD Sim Racing,Twitchy Finger Ltd,Games,top-grossing,7013,57,2026-12-24,2026-12-25,2026-12-26,2026-12-27
@@ -23,7 +29,6 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6791874017,Peria - Talk & Share Moments,INSEL YAPI VE TEKNIK DONATIM SISTEMLERI LIMITED SIRKETI,Sports,top-grossing,6004,65,2026-12-21,2026-12-23,2026-12-24,
 6446857329,Portae – Virtual Wardrobe AU,Rotate Technology Pty Ltd,Shopping,top-paid,6024,84,2026-12-22,2026-12-23,2026-12-24,
 6743958037,القرآن الكريم - رحلة أعمق,AvnTech Inc.,Book,top-free,6018,91,2026-12-13,2026-12-23,2026-12-24,
-6770960653,Nuance AI - Video Chat labs,Govan Mawlood,Business,top-grossing,6000,91,2026-12-19,2026-12-23,2026-12-24,2026-12-26
 6474804328,Upload Simulator 2,EnigmaDev Studios,Games,top-paid,7015,97,2026-12-14,2026-12-23,2026-12-24,
 6670479357,Future Self Face Aging Changer,AvnTech Inc.,Graphics & Design,top-free,6027,99,2026-12-21,2026-12-23,2026-12-24,
 6821066394,Antigravity: Mobile Editor,Salih Etka Akagunduz,Developer Tools,top-free,6026,25,2026-12-21,2026-12-22,2026-12-23,
@@ -89,7 +94,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6781126648,Peach: Video & Chat & Dance,TARHAN KAYA ORME KUMASCILIK SANAYI TICARET LIMITED SIRKETI,Entertainment,top-grossing,6016,94,2026-12-10,2026-12-17,2026-12-18,
 335029050,Catan Classic,USM,Games,top-paid,7004,4,2026-12-15,2026-12-16,2026-12-17,
 390851563,Japanese Tracing : Katakana,STX Games,Education,top-paid,6017,15,2026-12-15,2026-12-16,2026-12-17,
-648668184,Happy Wheels,Jim Bonacci,Games,top-free,7013,43,2026-12-15,2026-12-16,2026-12-17,
+648668184,Happy Wheels,Jim Bonacci,Games,top-free,7013,43,2026-12-15,2026-12-16,2026-12-17,2026-12-28
 6816912772,Geode Mods,NATHAN BAILEY,News,top-free,6009,86,2026-12-05,2026-12-16,2026-12-17,
 6743198562,Mystical Graffiti Forest,DAYLEN DIAZ,Games,top-free,7002,87,2026-12-15,2026-12-16,2026-12-17,
 6474233312,Kimi - Your Personal AI Agent,Moonshot AI,Productivity,top-grossing,6007,88,2026-12-10,2026-12-16,2026-12-17,
@@ -332,7 +337,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6758005480,Pyroid,TERMUX LIMITED LIABILITY COMPANY,Developer Tools,top-grossing,6026,29,2026-11-18,2026-11-19,2026-11-20,
 1452122489,Pic Warp - Geometry Editor,Dongwook Cho,Photo & Video,top-paid,6008,33,2026-11-09,2026-11-19,2026-11-20,
 6757705352,Poly Character AI: Boyfriend,Tangent Apps,Entertainment,top-free,6016,47,2026-11-13,2026-11-19,2026-11-20,
-6450861684,Stopwatch Full Screen,Dmytro Plekhotkin,Utilities,top-paid,6002,53,2026-11-18,2026-11-19,2026-11-20,
+6450861684,Stopwatch Full Screen,Dmytro Plekhotkin,Utilities,top-paid,6002,53,2026-11-18,2026-11-19,2026-11-20,2026-12-28
 1611983535,Imposter Spy Party Game,TGTOOLS LTD,Games,top-grossing,7019,63,2026-11-13,2026-11-19,2026-11-20,2026-12-03
 799117004,Paleo Plate Pro,Burleigh Creative,Food & Drink,top-paid,6023,66,2026-11-18,2026-11-19,2026-11-20,
 799125311,Garden Plate Pro,Burleigh Creative,Food & Drink,top-paid,6023,78,2026-11-18,2026-11-19,2026-11-20,

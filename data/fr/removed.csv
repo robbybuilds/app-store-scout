@@ -1,5 +1,10 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-6813449641,Football Regency 2027,AHMET MELIH OZGENCOGLU,Games,top-free,7016,92,2026-12-26,2026-12-27,,
+858130725,The Sandbox EDU,PIXOWL INC.,Education,top-paid,6017,21,2026-12-27,2026-12-28,,
+382494400,Sound Board - Funny Sounds!,Wendy Bernfeld,Entertainment,top-paid,6016,38,2026-12-27,2026-12-28,,
+6746798716,Télécommande TCL TV,Remote Control Systems,Utilities,top-grossing,6002,41,2026-12-26,2026-12-28,,
+607205403,Marvel Unlimited,Disney,Book,top-free,6018,53,2026-12-26,2026-12-28,,
+1507309511,Spck Editor,Zeb Zhao,Developer Tools,top-free,6026,68,2026-12-24,2026-12-28,,
+6813449641,Football Regency 2027,AHMET MELIH OZGENCOGLU,Games,top-free,7016,92,2026-12-26,2026-12-27,2026-12-28,
 1342877846,Complétez Les Paroles,Daniel Baczkowski,Games,top-free,7011,40,2026-12-25,2026-12-26,2026-12-27,
 472197425,Antibiogarde,AGM Multimédia,Medical,top-grossing,6020,42,2026-12-25,2026-12-26,2026-12-27,
 6745137400,Superchargeurs pour Tesla - EV,Arda Sen,Travel,top-grossing,6003,87,2026-12-20,2026-12-26,2026-12-27,
@@ -83,7 +88,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6828398456,Pinora.,RUNA TECH SOLUTIONS S.R.L.,Travel,top-grossing,6003,82,2026-12-16,2026-12-19,2026-12-20,
 6739144001,Card Counting App,Cleto May,Games,top-paid,7006,92,2026-12-18,2026-12-19,2026-12-20,
 6815992572,Momento AI Video Generator,"Jieshou Yiguan Network Technology Co., Ltd",Utilities,top-grossing,6002,96,2026-12-18,2026-12-19,2026-12-20,
-6787752157,SkyPocket,John Mckay,Navigation,top-paid,6010,9,2026-12-10,2026-12-18,2026-12-19,
+6787752157,SkyPocket,John Mckay,Navigation,top-paid,6010,9,2026-12-10,2026-12-18,2026-12-19,2026-12-28
 1068808996,Pixel Car Racer,"STUDIO FURUKAWA, LLC",Games,top-free,7013,27,2026-12-17,2026-12-18,2026-12-19,2026-12-21
 6739668223,3DMockups - Créer Vêtements,Endder Sabino,Graphics & Design,top-grossing,6027,43,2026-12-15,2026-12-18,2026-12-19,2026-12-21
 1641291989,Amerigo Musique-Offline Music,Offline Music Limited,Utilities,top-free,6002,47,2026-12-17,2026-12-18,2026-12-19,
@@ -105,7 +110,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6744272615,Alpine Quest Pro: Tactical GPS,Ivan Blajic,Navigation,top-grossing,6010,20,2026-12-15,2026-12-16,2026-12-17,2026-12-18
 6760764479,Alpin Quest PRO – Outdoor GPS,mustafa pistofoglu,Navigation,top-grossing,6010,21,2026-12-15,2026-12-16,2026-12-17,
 6474233312,Kimi,Moonshot AI,Productivity,top-grossing,6007,60,2026-12-15,2026-12-16,2026-12-17,
-648668184,Happy Wheels,Jim Bonacci,Games,top-free,7013,63,2026-12-15,2026-12-16,2026-12-17,
+648668184,Happy Wheels,Jim Bonacci,Games,top-free,7013,63,2026-12-15,2026-12-16,2026-12-17,2026-12-28
 818616139,myMoney - Gestion des dépenses,astrovicApps,Finance,top-paid,6015,63,2026-12-15,2026-12-16,2026-12-17,
 6741078963,CraftNote - IA Prise de Notes,Joyolabs Dijital Hizmetler Anonim Sirketi,Productivity,top-grossing,6007,74,2026-12-01,2026-12-16,2026-12-17,
 6822704718,Chimebarrage,Ben Scholtz,Games,top-free,7012,74,2026-12-15,2026-12-16,2026-12-17,

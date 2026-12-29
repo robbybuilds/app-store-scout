@@ -1,10 +1,16 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-6470841771,SnoTel Mapper - Snow Data,Jason Flaherty,Reference,top-paid,6006,23,2026-12-19,2026-12-27,,
-6770586266,Military PCS Pay,Hugo Andrada,Finance,top-paid,6015,25,2026-12-21,2026-12-27,,
-6773974615,Teacher Retirement Calculator,Hugo Andrada,Finance,top-paid,6015,29,2026-12-21,2026-12-27,,
-6847652487,Flagstaff Ski Map: Lift Status,Carter Jensen,Navigation,top-paid,6010,53,2026-12-22,2026-12-27,,
-6781546627,Military Calc Pro,Hugo Andrada,Finance,top-paid,6015,58,2026-12-21,2026-12-27,,
-6840821891,Nival: Kart,UNIVERSAL FLOORINGS SDN. BHD.,Games,top-grossing,7013,80,2026-12-26,2026-12-27,,
+607205403,Marvel Unlimited,Disney,Book,top-free,6018,21,2026-12-27,2026-12-28,,
+1396126409,Morels,MOSSBARK GAMES LLC,Games,top-paid,7005,35,2026-12-17,2026-12-28,,
+382494400,Sound Board - Funny Sounds!,Wendy Bernfeld,Entertainment,top-paid,6016,54,2026-12-18,2026-12-28,,
+6443993125,Auto Clicker - Click Assistant,Hamza El karmouni,Productivity,top-free,6007,75,2026-12-27,2026-12-28,,
+1507309511,Spck Editor,Zeb Zhao,Developer Tools,top-free,6026,77,2026-12-23,2026-12-28,,
+1481614074,Trinity Health MyChart,Trinity Health Corporation,Medical,top-free,6020,90,2026-12-24,2026-12-28,,
+6470841771,SnoTel Mapper - Snow Data,Jason Flaherty,Reference,top-paid,6006,23,2026-12-19,2026-12-27,2026-12-28,
+6770586266,Military PCS Pay,Hugo Andrada,Finance,top-paid,6015,25,2026-12-21,2026-12-27,2026-12-28,
+6773974615,Teacher Retirement Calculator,Hugo Andrada,Finance,top-paid,6015,29,2026-12-21,2026-12-27,2026-12-28,
+6847652487,Flagstaff Ski Map: Lift Status,Carter Jensen,Navigation,top-paid,6010,53,2026-12-22,2026-12-27,2026-12-28,
+6781546627,Military Calc Pro,Hugo Andrada,Finance,top-paid,6015,58,2026-12-21,2026-12-27,2026-12-28,
+6840821891,Nival: Kart,UNIVERSAL FLOORINGS SDN. BHD.,Games,top-grossing,7013,80,2026-12-26,2026-12-27,2026-12-28,
 6756678460,A.T.O.C.,Jacob Knight,Business,top-paid,6000,10,2026-12-25,2026-12-26,2026-12-27,
 1342877846,Finish The Lyrics,Daniel Baczkowski,Games,top-free,7011,63,2026-12-25,2026-12-26,2026-12-27,
 6757738867,Texas Hold’em Poker Timer,Joachim Svendsrød,Games,top-paid,7005,93,2026-12-23,2026-12-26,2026-12-27,
@@ -69,7 +75,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 1442509969,Eye Charts,zijian huang,Medical,top-paid,6020,58,2026-12-17,2026-12-21,2026-12-22,2026-12-25
 1582163347,Dynamic Flying Compulsories,Adam Mattacola,Games,top-paid,7016,64,2026-12-20,2026-12-21,2026-12-22,
 1072158444,iDStretch,Jon Harman,Photo & Video,top-paid,6008,71,2026-12-14,2026-12-21,2026-12-22,
-1533688509,Common App,The Common Application,Education,top-free,6017,72,2026-12-16,2026-12-21,2026-12-22,
+1533688509,Common App,The Common Application,Education,top-free,6017,72,2026-12-16,2026-12-21,2026-12-22,2026-12-28
 1165705517,Holy Rosary Audio Deluxe(Rosary and Divine Mercy),小芳 李,Reference,top-paid,6006,76,2026-11-10,2026-12-21,2026-12-22,
 6755875248,Deco My Tree: Christmas Notes,"Nexa Labs, LLC",Social Networking,top-free,6005,82,2026-12-20,2026-12-21,2026-12-22,
 776190893,Sleep Bug Kids,Arnt-Henning Moberg,Games,top-paid,7011,86,2026-12-20,2026-12-21,2026-12-22,
@@ -105,7 +111,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 755998890,Dog Decoder,jill breitner,Education,top-paid,6017,58,2026-12-15,2026-12-17,2026-12-18,
 6751531247,Family Handbook +,BLESS YOUR LITTLE ART LLC,Social Networking,top-grossing,6005,99,2026-12-04,2026-12-17,2026-12-18,
 335029050,Catan Classic,USM,Games,top-paid,7004,3,2026-12-15,2026-12-16,2026-12-17,
-648668184,Happy Wheels,Jim Bonacci,Games,top-free,7013,26,2026-12-15,2026-12-16,2026-12-17,
+648668184,Happy Wheels,Jim Bonacci,Games,top-free,7013,26,2026-12-15,2026-12-16,2026-12-17,2026-12-28
 6827696059,Club Cassette,Paul Cribb,Music,top-paid,6011,38,2026-12-15,2026-12-16,2026-12-17,
 6817681776,Brvada Weather Captain,Matthew Wheeler,Weather,top-free,6001,63,2026-12-15,2026-12-16,2026-12-17,
 6844247263,Monkey: Talk with Friends,GILES ASQUITH,Utilities,top-free,6002,74,2026-12-15,2026-12-16,2026-12-17,
@@ -229,7 +235,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6757653475,FloodRoute,"Axiomic, LLC",Weather,top-free,6001,41,2026-11-26,2026-11-27,2026-11-28,
 1151579375,Watch Cam for Nest Cam,Marko Radakovic,Lifestyle,top-paid,6012,43,2026-11-26,2026-11-27,2026-11-28,
 6759188481,Open Minis,森 王,Productivity,top-free,6007,87,2026-11-26,2026-11-27,2026-11-28,
-6451123091,DateMetriX - Dating App,DNA Romance LTD,Lifestyle,top-paid,6012,88,2026-11-25,2026-11-27,2026-11-28,
+6451123091,DateMetriX - Dating App,DNA Romance LTD,Lifestyle,top-paid,6012,88,2026-11-25,2026-11-27,2026-11-28,2026-12-28
 6739747450,BeFreed: Get Smarter Daily!,"beFreed, Inc",Book,top-grossing,6018,90,2026-11-12,2026-11-27,2026-11-28,
 6807340819,제로 압력‌,娟 冯,Lifestyle,top-paid,6012,98,2026-11-25,2026-11-27,2026-11-28,2026-12-04
 6834665549,Krillion.io,MARIA SHEININ,Games,top-free,7018,9,2026-11-25,2026-11-26,2026-11-27,
