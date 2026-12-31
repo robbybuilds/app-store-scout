@@ -1,13 +1,16 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-877586536,Range Finder Tool,Natalia Gavrylova,Navigation,top-paid,6010,12,2026-12-29,2026-12-30,,
-1550802233,Heron Derivation Dictionary,"Synthesized Software, LLC",Reference,top-paid,6006,15,2026-12-29,2026-12-30,,
-6836285199,Clock Out On Time!,CHAOWEN LIN,Games,top-paid,7003,40,2026-12-19,2026-12-30,,
-497880658,J23 - Release Dates & Restocks,"Plan23, LLC",Sports,top-paid,6004,45,2026-12-29,2026-12-30,,
-6739980793,Google Search for Watch,Malik Hamza Khalid,Education,top-paid,6017,47,2026-12-22,2026-12-30,,
-1659019968,Santa Christmas Gift Fun Game,elinx technologies,Games,top-free,7011,49,2026-12-28,2026-12-30,,
-327742738,聖經(和合本)(繁體中英對照),清芳 张,Book,top-paid,6018,59,2026-12-29,2026-12-30,,
-779697486,Reporter App,ReporterApp Inc.,Lifestyle,top-paid,6012,77,2026-12-29,2026-12-30,,
-1633590206,NBA Infinite - PvP Basketball,Level Infinite,Games,top-grossing,7016,94,2026-12-24,2026-12-30,,
+6801094167,NovelO - Read Books & Novels,Kynix Group Limited,Book,top-free,6018,7,2026-12-30,2026-12-31,,
+1052577247,Text To Group! Send text to Group and Contacts Manager,Hoan Ngo,Productivity,top-paid,6007,14,2026-12-30,2026-12-31,,
+1241570625,StarryCamera2,康行 Nagasima,Photo & Video,top-paid,6008,37,2026-12-27,2026-12-31,,
+877586536,Range Finder Tool,Natalia Gavrylova,Navigation,top-paid,6010,12,2026-12-29,2026-12-30,2026-12-31,
+1550802233,Heron Derivation Dictionary,"Synthesized Software, LLC",Reference,top-paid,6006,15,2026-12-29,2026-12-30,2026-12-31,
+6836285199,Clock Out On Time!,CHAOWEN LIN,Games,top-paid,7003,40,2026-12-19,2026-12-30,2026-12-31,
+497880658,J23 - Release Dates & Restocks,"Plan23, LLC",Sports,top-paid,6004,45,2026-12-29,2026-12-30,2026-12-31,
+6739980793,Google Search for Watch,Malik Hamza Khalid,Education,top-paid,6017,47,2026-12-22,2026-12-30,2026-12-31,
+1659019968,Santa Christmas Gift Fun Game,elinx technologies,Games,top-free,7011,49,2026-12-28,2026-12-30,2026-12-31,
+327742738,聖經(和合本)(繁體中英對照),清芳 张,Book,top-paid,6018,59,2026-12-29,2026-12-30,2026-12-31,
+779697486,Reporter App,ReporterApp Inc.,Lifestyle,top-paid,6012,77,2026-12-29,2026-12-30,2026-12-31,
+1633590206,NBA Infinite - PvP Basketball,Level Infinite,Games,top-grossing,7016,94,2026-12-24,2026-12-30,2026-12-31,
 6817458105,Spin Street: Graffiti Slots,ROKER67 LTD,Games,top-free,7006,4,2026-12-24,2026-12-29,2026-12-30,
 1239146891,Pulk,Giuseppe Cigala,Social Networking,top-paid,6005,6,2026-12-28,2026-12-29,2026-12-30,
 513184827,ABC Circus - Learn Alphabets,JP Game LLC,Games,top-paid,7018,11,2026-12-28,2026-12-29,2026-12-30,
@@ -36,7 +39,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 607205403,Marvel Unlimited,Disney,Book,top-free,6018,27,2026-12-27,2026-12-28,2026-12-29,
 6746798716,TCL Remote Control: Home & TV,Remote Control Systems,Utilities,top-grossing,6002,63,2026-12-27,2026-12-28,2026-12-29,
 1507309511,Spck Editor,Zeb Zhao,Developer Tools,top-free,6026,69,2026-12-22,2026-12-28,2026-12-29,
-6770960653,Nuance AI - Video Chat labs,Govan Mawlood,Business,top-grossing,6000,91,2026-12-19,2026-12-28,2026-12-29,
+6770960653,Nuance AI - Video Chat labs,Govan Mawlood,Business,top-grossing,6000,91,2026-12-19,2026-12-28,2026-12-29,2026-12-31
 6761747036,Liberty Fuel Mate,Giora Lichtenstein,Navigation,top-free,6010,67,2026-12-23,2026-12-27,2026-12-28,
 1342877846,Finish The Lyrics,Daniel Baczkowski,Games,top-free,7011,64,2026-12-25,2026-12-26,2026-12-27,
 6743632115,NSW Emergency: Incident Alerts,Harrison Johnston,News,top-free,6009,17,2026-12-24,2026-12-25,2026-12-26,2026-12-27
@@ -197,7 +200,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6786329673,Sheru Bhai: Drifting Wheels,Muhammad Waqas Anwar,Games,top-free,7014,22,2026-12-08,2026-12-10,2026-12-11,
 1275493456,喜马拉雅国际版Himalaya：听书听剧听小说，有声书电台,Himalaya Media Inc.,Book,top-grossing,6018,23,2026-12-08,2026-12-10,2026-12-11,
 1019081776,Cheats for GTA SA,Krystian Rosinski,Reference,top-paid,6006,26,2026-12-04,2026-12-10,2026-12-11,
-985378916,Mileage Logbook by Everlance,Everlance Inc.,Finance,top-grossing,6015,29,2026-12-08,2026-12-10,2026-12-11,
+985378916,Mileage Logbook by Everlance,Everlance Inc.,Finance,top-grossing,6015,29,2026-12-08,2026-12-10,2026-12-11,2026-12-31
 6838735626,Sheru Bhai Life Simulator Game,umair sultan,Games,top-free,7009,30,2026-12-08,2026-12-10,2026-12-11,
 571863178,AudioStretch,Cognosonic Pte Ltd,Music,top-paid,6011,32,2026-11-22,2026-12-10,2026-12-11,2026-12-16
 6772679678,Royal City: Sheru Bhai Vibe,APPS TREE (SMC PRIVATE) LIMITED,Games,top-free,7014,32,2026-12-08,2026-12-10,2026-12-11,

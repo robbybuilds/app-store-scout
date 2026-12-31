@@ -1,10 +1,12 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-877586536,Range Finder Tool,Natalia Gavrylova,Navigation,top-paid,6010,5,2026-12-29,2026-12-30,,
-497880658,J23 - Release Dates & Restocks,"Plan23, LLC",Sports,top-paid,6004,28,2026-12-29,2026-12-30,,
-1593408218,ChargingTime Charging Stations,On Your Route GmbH,Navigation,top-grossing,6010,29,2026-12-21,2026-12-30,,
-1659019968,Père Noël Cadeau Livraison Jeu,elinx technologies,Games,top-free,7011,32,2026-12-27,2026-12-30,,
-6826867900,Pink Target,Baiba Zarina,Games,top-free,7001,51,2026-12-27,2026-12-30,,
-779697486,Reporter App,ReporterApp Inc.,Lifestyle,top-paid,6012,63,2026-12-29,2026-12-30,,
+6444068649,Codepoint,App ahead GmbH,Graphics & Design,top-paid,6027,40,2026-12-30,2026-12-31,,
+6801094167,NovelO - Read Books & Novels,Kynix Group Limited,Book,top-grossing,6018,80,2026-12-30,2026-12-31,,
+6784084106,Auto Clicker™: Automatic Tap,Muhammad Fatthullah Bin Iskandar,Productivity,top-free,6007,90,2026-12-24,2026-12-31,,
+877586536,Range Finder Tool,Natalia Gavrylova,Navigation,top-paid,6010,5,2026-12-29,2026-12-30,2026-12-31,
+497880658,J23 - Release Dates & Restocks,"Plan23, LLC",Sports,top-paid,6004,28,2026-12-29,2026-12-30,2026-12-31,
+1659019968,Père Noël Cadeau Livraison Jeu,elinx technologies,Games,top-free,7011,32,2026-12-27,2026-12-30,2026-12-31,
+6826867900,Pink Target,Baiba Zarina,Games,top-free,7001,51,2026-12-27,2026-12-30,2026-12-31,
+779697486,Reporter App,ReporterApp Inc.,Lifestyle,top-paid,6012,63,2026-12-29,2026-12-30,2026-12-31,
 6817458105,Spin Street: Graffiti Slots,ROKER67 LTD,Games,top-free,7006,4,2026-12-24,2026-12-29,2026-12-30,
 6849940656,Smartest Country,ZH Tech LLC,Games,top-free,7018,6,2026-12-28,2026-12-29,2026-12-30,
 287917148,Additifs Alimentaires 2,IGRASS PTY LTD,Food & Drink,top-paid,6023,11,2026-12-28,2026-12-29,2026-12-30,
@@ -32,7 +34,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6813449641,Football Regency 2027,AHMET MELIH OZGENCOGLU,Games,top-free,7016,92,2026-12-26,2026-12-27,2026-12-28,
 1342877846,Complétez Les Paroles,Daniel Baczkowski,Games,top-free,7011,40,2026-12-25,2026-12-26,2026-12-27,
 472197425,Antibiogarde,AGM Multimédia,Medical,top-grossing,6020,42,2026-12-25,2026-12-26,2026-12-27,
-6745137400,Superchargeurs pour Tesla - EV,Arda Sen,Travel,top-grossing,6003,87,2026-12-20,2026-12-26,2026-12-27,
+6745137400,Superchargeurs pour Tesla - EV,Arda Sen,Travel,top-grossing,6003,87,2026-12-20,2026-12-26,2026-12-27,2026-12-31
 6763616488,Surume - PS4 PS3 PS2 VITA XBOX,Dylan Mathurin,Entertainment,top-paid,6016,11,2026-12-24,2026-12-25,2026-12-26,
 495670686,Rally Timer,NewsClassicRacing,Sports,top-paid,6004,34,2026-12-24,2026-12-25,2026-12-26,
 6475424238,Actu Afrique Pro,BSMART COMPANY,News,top-paid,6009,36,2026-12-24,2026-12-25,2026-12-26,2026-12-30

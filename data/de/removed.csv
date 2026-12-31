@@ -1,27 +1,31 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-1593408218,ChargingTime - Ladestationen,On Your Route GmbH,Navigation,top-grossing,6010,8,2026-12-29,2026-12-30,,
-965226033,21 Tage Stoffwechselkur,Arno Schikowsky und Maria Schikowsky,Health & Fitness,top-paid,6013,14,2026-12-29,2026-12-30,,
-6758960270,GitSync.md: Git-Client,Cody Russell Bontecou,Developer Tools,top-grossing,6026,23,2026-12-29,2026-12-30,,
-6739980793,Google Search for Watch,Malik Hamza Khalid,Education,top-paid,6017,24,2026-12-28,2026-12-30,,
-1247499440,Ostwind,Blue Ocean Entertainment AG,Games,top-paid,7009,41,2026-12-26,2026-12-30,,
-464228677,Ryotei - GPS-Tracker,Thirdware.jp,Navigation,top-paid,6010,46,2026-12-16,2026-12-30,,
-580663202,Blaulicht HD,MWAY DIGITAL GmbH,Utilities,top-paid,6002,51,2026-12-23,2026-12-30,,
-957335241,Haushaltsbuch to go,Dieter Bartsch,Finance,top-paid,6015,55,2026-12-29,2026-12-30,,
-6761960794,Whereday: Location History,Cody Russell Bontecou,Navigation,top-grossing,6010,59,2026-12-23,2026-12-30,,
-1659019968,Glücklicher Weihnachtsmann 3D,elinx technologies,Games,top-free,7011,68,2026-12-24,2026-12-30,,
-497880658,J23 - Release Dates & Restocks,"Plan23, LLC",Sports,top-paid,6004,74,2026-12-29,2026-12-30,,
-1641016966,Dot3D - LiDAR 3D Scanning,DotProduct LLC,Photo & Video,top-grossing,6008,88,2026-12-21,2026-12-30,,
-847558442,GPSSpeed Scooter: Das GPS Tool,MWAY DIGITAL GmbH,Navigation,top-paid,6010,90,2026-12-26,2026-12-30,,
+6801094167,NovelO - Read Books & Novels,Kynix Group Limited,Book,top-free,6018,5,2026-12-30,2026-12-31,,
+6809205998,Mundito,Zafiro Labs,Travel,top-paid,6003,6,2026-12-30,2026-12-31,,
+6759450894,FixBudget,Patrick Lochthowe,Finance,top-paid,6015,11,2026-12-30,2026-12-31,,
+6444068649,Codepoint,App ahead GmbH,Graphics & Design,top-paid,6027,49,2026-12-30,2026-12-31,,
+716860501,Snood Adventure,"Snood, LLC",Games,top-paid,7009,58,2026-12-21,2026-12-31,,
+6784084106,Auto Clicker™: Automatic Tap,Muhammad Fatthullah Bin Iskandar,Productivity,top-free,6007,83,2026-12-30,2026-12-31,,
+1325166360,Schach: Fritz und Fertig Free,Lemi Consulting GmbH,Games,top-grossing,7009,98,2026-12-19,2026-12-31,,
+965226033,21 Tage Stoffwechselkur,Arno Schikowsky und Maria Schikowsky,Health & Fitness,top-paid,6013,14,2026-12-29,2026-12-30,2026-12-31,
+6758960270,GitSync.md: Git-Client,Cody Russell Bontecou,Developer Tools,top-grossing,6026,23,2026-12-29,2026-12-30,2026-12-31,
+6739980793,Google Search for Watch,Malik Hamza Khalid,Education,top-paid,6017,24,2026-12-28,2026-12-30,2026-12-31,
+1247499440,Ostwind,Blue Ocean Entertainment AG,Games,top-paid,7009,41,2026-12-26,2026-12-30,2026-12-31,
+464228677,Ryotei - GPS-Tracker,Thirdware.jp,Navigation,top-paid,6010,46,2026-12-16,2026-12-30,2026-12-31,
+957335241,Haushaltsbuch to go,Dieter Bartsch,Finance,top-paid,6015,55,2026-12-29,2026-12-30,2026-12-31,
+6761960794,Whereday: Location History,Cody Russell Bontecou,Navigation,top-grossing,6010,59,2026-12-23,2026-12-30,2026-12-31,
+1659019968,Glücklicher Weihnachtsmann 3D,elinx technologies,Games,top-free,7011,68,2026-12-24,2026-12-30,2026-12-31,
+497880658,J23 - Release Dates & Restocks,"Plan23, LLC",Sports,top-paid,6004,74,2026-12-29,2026-12-30,2026-12-31,
+1641016966,Dot3D - LiDAR 3D Scanning,DotProduct LLC,Photo & Video,top-grossing,6008,88,2026-12-21,2026-12-30,2026-12-31,
 657304280,Meine Ausgaben- Budgetüberwach,Jaroslaw Pawlak MAJATECH,Finance,top-paid,6015,18,2026-12-18,2026-12-29,2026-12-30,
 6817458105,Spin Street: Graffiti Slots,ROKER67 LTD,Games,top-free,7006,19,2026-12-27,2026-12-29,2026-12-30,
 1557428212,Alarmi - Die Mini-Alarmanlage,Ralf Andrae,Travel,top-paid,6003,22,2026-12-27,2026-12-29,2026-12-30,
-306898327,Gas Tanken (LPG-Edition),ise solutions,Navigation,top-paid,6010,22,2026-12-28,2026-12-29,2026-12-30,
+306898327,Gas Tanken (LPG-Edition),ise solutions,Navigation,top-paid,6010,22,2026-12-28,2026-12-29,2026-12-30,2026-12-31
 982330732,Babynamen | Vornamen PRO,Kigorosa UG (haftungsbeschr�nkt),Book,top-paid,6018,26,2026-12-28,2026-12-29,2026-12-30,
 287917148,Lebensmittelzusatzstoffe 2,IGRASS PTY LTD,Food & Drink,top-paid,6023,28,2026-12-28,2026-12-29,2026-12-30,
 6793341183,Last Putt: Mini Golf Roguelite,Luis Herskovic,Games,top-paid,7016,31,2026-12-16,2026-12-29,2026-12-30,
 517738983,iAudiobooks,Marco Rademacher,Book,top-paid,6018,33,2026-12-28,2026-12-29,2026-12-30,
 374855720,Little Ben,"Curved Design, LLC",Lifestyle,top-paid,6012,41,2026-12-26,2026-12-29,2026-12-30,
-330442924,Wetter-Warner,ise solutions,Weather,top-grossing,6001,44,2026-12-28,2026-12-29,2026-12-30,
+330442924,Wetter-Warner,ise solutions,Weather,top-grossing,6001,44,2026-12-28,2026-12-29,2026-12-30,2026-12-31
 6822982674,Security Camera: Überwachung,PDF EDITOR,Lifestyle,top-grossing,6012,44,2026-12-25,2026-12-29,2026-12-30,
 718067692,Tenvis FC,Kevin Siml,Utilities,top-paid,6002,50,2026-12-18,2026-12-29,2026-12-30,
 362074119,Nordic Radar,Harald Sodemann,Weather,top-paid,6001,61,2026-12-28,2026-12-29,2026-12-30,
@@ -43,7 +47,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6844254580,Thoka: Microhouse Loops,Patryk Twardowski,Music,top-paid,6011,84,2026-12-25,2026-12-27,2026-12-28,
 6739941931,CONUS,CONUS Medical Solutions,Medical,top-grossing,6020,91,2026-12-21,2026-12-27,2026-12-28,2026-12-30
 1661287901,Blutzucker Tagebuch Deutsch!,Florian Hainka,Medical,top-grossing,6020,63,2026-12-25,2026-12-26,2026-12-27,
-6745137400,Supercharger für Tesla: Elektr,Arda Sen,Travel,top-grossing,6003,64,2026-12-23,2026-12-26,2026-12-27,
+6745137400,Supercharger für Tesla: Elektr,Arda Sen,Travel,top-grossing,6003,64,2026-12-23,2026-12-26,2026-12-27,2026-12-31
 6761451136,Nova Bitcoin Pool,Nimuben Kotadiya,Finance,top-grossing,6015,64,2026-12-24,2026-12-26,2026-12-27,
 1451462480,Wetter Meteogramm,Patrick Hinrichs,Weather,top-paid,6001,69,2026-12-25,2026-12-26,2026-12-27,
 1527402891,Tindoo Dating App: Chat & Date,Planet Mobile Services Ltd.,Lifestyle,top-grossing,6012,85,2026-12-20,2026-12-26,2026-12-27,
@@ -123,7 +127,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 6670756782,AcciDent 4.0,Andreas Filippi,Medical,top-grossing,6020,94,2026-12-20,2026-12-21,2026-12-22,2026-12-23
 6737232538,Hinkel,Bäckerei Hinkel GmbH & Co. KG,Food & Drink,top-free,6023,97,2026-12-18,2026-12-21,2026-12-22,2026-12-28
 838959352,VERO MODA: Women's Fashion,BESTSELLER Stores AS,Shopping,top-free,6024,98,2026-12-05,2026-12-21,2026-12-22,2026-12-23
-6840667988,Yonder: Map Quiz,Lufi,Games,top-grossing,7018,81,2026-12-17,2026-12-20,2026-12-21,
+6840667988,Yonder: Map Quiz,Lufi,Games,top-grossing,7018,81,2026-12-17,2026-12-20,2026-12-21,2026-12-31
 602989060,Dark Sky Meter,DDQ,Utilities,top-paid,6002,84,2026-12-05,2026-12-20,2026-12-21,
 6777955485,Echo - Community&Share,欣欣 黄,Travel,top-grossing,6003,8,2026-12-18,2026-12-19,2026-12-20,
 928918285,Tangle Patterns Mega Pack,Maria Fernanda de Barros e Azevedo,Reference,top-paid,6006,15,2026-12-13,2026-12-19,2026-12-20,2026-12-22

@@ -1,13 +1,17 @@
 app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,missing_since,confirmed_on,returned_on
-6739980793,Google Search for Watch,Malik Hamza Khalid,Education,top-paid,6017,3,2026-12-29,2026-12-30,,
-6454721011,Studio Era,Madelaine Rascan,Health & Fitness,top-grossing,6013,27,2026-12-29,2026-12-30,,
-497880658,J23 - Release Dates & Restocks,"Plan23, LLC",Sports,top-paid,6004,34,2026-12-29,2026-12-30,,
-1659019968,Santa Christmas Gift Fun Game,elinx technologies,Games,top-free,7011,40,2026-12-28,2026-12-30,,
-327742738,聖經(和合本)(繁體中英對照),清芳 张,Book,top-paid,6018,62,2026-12-29,2026-12-30,,
-779697486,Reporter App,ReporterApp Inc.,Lifestyle,top-paid,6012,63,2026-12-29,2026-12-30,,
-325486873,Santa Biblia Version Reina Valera (con audio),清芳 张,Book,top-paid,6018,75,2026-12-29,2026-12-30,,
-335582395,聖經 (繁體 和合本 真人朗讀發聲)(Cantonese)(粵語),清芳 张,Book,top-paid,6018,84,2026-12-29,2026-12-30,,
-6736555010,WWE 2K25: Netflix Edition,"Netflix, Inc.",Games,top-free,7016,93,2026-12-27,2026-12-30,,
+6801094167,NovelO - Read Books & Novels,Kynix Group Limited,Book,top-free,6018,11,2026-12-30,2026-12-31,,
+1616808239,MLB Perfect Inning 26,"Com2uS USA, Inc.",Games,top-grossing,7016,68,2026-12-28,2026-12-31,,
+1241570625,StarryCamera2,康行 Nagasima,Photo & Video,top-paid,6008,86,2026-12-17,2026-12-31,,
+1133712164,The Godfather Game,"Hitcents.com, Inc.",Games,top-grossing,7014,95,2026-12-23,2026-12-31,,
+6739980793,Google Search for Watch,Malik Hamza Khalid,Education,top-paid,6017,3,2026-12-29,2026-12-30,2026-12-31,
+6454721011,Studio Era,Madelaine Rascan,Health & Fitness,top-grossing,6013,27,2026-12-29,2026-12-30,2026-12-31,
+497880658,J23 - Release Dates & Restocks,"Plan23, LLC",Sports,top-paid,6004,34,2026-12-29,2026-12-30,2026-12-31,
+1659019968,Santa Christmas Gift Fun Game,elinx technologies,Games,top-free,7011,40,2026-12-28,2026-12-30,2026-12-31,
+327742738,聖經(和合本)(繁體中英對照),清芳 张,Book,top-paid,6018,62,2026-12-29,2026-12-30,2026-12-31,
+779697486,Reporter App,ReporterApp Inc.,Lifestyle,top-paid,6012,63,2026-12-29,2026-12-30,2026-12-31,
+325486873,Santa Biblia Version Reina Valera (con audio),清芳 张,Book,top-paid,6018,75,2026-12-29,2026-12-30,2026-12-31,
+335582395,聖經 (繁體 和合本 真人朗讀發聲)(Cantonese)(粵語),清芳 张,Book,top-paid,6018,84,2026-12-29,2026-12-30,2026-12-31,
+6736555010,WWE 2K25: Netflix Edition,"Netflix, Inc.",Games,top-free,7016,93,2026-12-27,2026-12-30,2026-12-31,
 297105174,Interval Run,Delta Vee,Health & Fitness,top-paid,6013,11,2026-12-24,2026-12-29,2026-12-30,
 6817458105,Spin Street: Graffiti Slots,ROKER67 LTD,Games,top-free,7006,17,2026-12-23,2026-12-29,2026-12-30,
 513184827,ABC Circus - Learn Alphabets,JP Game LLC,Games,top-paid,7018,21,2026-12-28,2026-12-29,2026-12-30,
@@ -29,10 +33,10 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 1396126409,Morels,MOSSBARK GAMES LLC,Games,top-paid,7004,17,2026-12-20,2026-12-28,2026-12-29,
 607205403,Marvel Unlimited,Disney,Book,top-free,6018,23,2026-12-27,2026-12-28,2026-12-29,
 1562639954,Drug Infusion emergency mdcalc,SmartMedic LTDA,Medical,top-paid,6020,27,2026-12-23,2026-12-28,2026-12-29,
-6770960653,Nuance AI - Video Chat labs,Govan Mawlood,Business,top-grossing,6000,74,2026-12-16,2026-12-28,2026-12-29,
+6770960653,Nuance AI - Video Chat labs,Govan Mawlood,Business,top-grossing,6000,74,2026-12-16,2026-12-28,2026-12-29,2026-12-31
 1507309511,Spck Editor,Zeb Zhao,Developer Tools,top-free,6026,95,2026-12-25,2026-12-28,2026-12-29,
 1357465979,"iReader-Story, Novel & E-book",HK IReader Technology Limited,Book,top-grossing,6018,99,2026-12-24,2026-12-28,2026-12-29,
-6745137400,Supercharger for Tesla: Elektr,Arda Sen,Travel,top-grossing,6003,40,2026-12-24,2026-12-26,2026-12-27,
+6745137400,Supercharger for Tesla: Elektr,Arda Sen,Travel,top-grossing,6003,40,2026-12-24,2026-12-26,2026-12-27,2026-12-31
 1342877846,Finish The Lyrics,Daniel Baczkowski,Games,top-free,7011,86,2026-12-21,2026-12-26,2026-12-27,
 6475424238,Actu Afrique Pro,BSMART COMPANY,News,top-paid,6009,78,2026-12-24,2026-12-25,2026-12-26,2026-12-30
 6756138691,Notiva: Sight Reading Trainer,ALEXANDER MONTGOMERY SMITH,Music,top-paid,6011,81,2026-12-18,2026-12-25,2026-12-26,
@@ -95,7 +99,7 @@ app_id,name,publisher,genre,best_chart,best_genre_id,best_rank,last_charted,miss
 776190893,Sleep Bug Kids,Arnt-Henning Moberg,Games,top-paid,7011,76,2026-12-20,2026-12-21,2026-12-22,
 6499583865,Music Tiles Ball 3D- Race Ball,Vivek Radadiya,Games,top-free,7011,90,2026-12-12,2026-12-21,2026-12-22,
 6689517943,QOTMII 2024 US Elections Pro,QOTMII TECHNOLOGIES INC,News,top-paid,6009,90,2026-12-20,2026-12-21,2026-12-22,
-6840667988,Yonder: Map Quiz,Lufi,Games,top-grossing,7018,90,2026-12-19,2026-12-20,2026-12-21,
+6840667988,Yonder: Map Quiz,Lufi,Games,top-grossing,7018,90,2026-12-19,2026-12-20,2026-12-21,2026-12-31
 928918285,Tangle Patterns Mega Pack,Maria Fernanda de Barros e Azevedo,Reference,top-paid,6006,8,2026-12-08,2026-12-19,2026-12-20,2026-12-22
 6740814979,Follow the meaning,Second Maze,Games,top-paid,7012,24,2026-12-18,2026-12-19,2026-12-20,2026-12-21
 6828398456,Pinora.,RUNA TECH SOLUTIONS S.R.L.,Travel,top-grossing,6003,29,2026-12-18,2026-12-19,2026-12-20,
