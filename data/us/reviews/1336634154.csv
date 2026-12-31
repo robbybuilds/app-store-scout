@@ -32,6 +32,7 @@ id,rating,version,date,title,body
 9452165688,4,2022.65,2022-12-30,ShellFish for Mac,I hope to add Side margins & Top/bottom margins...
 8917891321,4,2022.38,2022-07-27,Almost perfect—needs agent forwarding,"The only thing keeping this from becoming my daily driver is the lack of SSH agent forwarding. I refuse to upload my private keys to intermediate servers, so I have to do without proxying through bastions and SSH git authentication. Ship this feature and this’ll be an indispensable five-star app. Thanks!"
 7010670276,4,2021.8,2021-02-18,"I wanna pay for this, I really do...","but the lack of ftp support for at least the files app is kinda unfortunate. I know this app is meant to be a shell, but the files app integration is really what I need it for. So only supporting sftp is kinda shooting this app in the foot."
+14973467384,5,2026.40,2026-12-29,Honestly a great App,Simple to use and very similar to Terminal on desktop so no learning curve. Highly rec!
 14960814276,5,2026.40,2026-12-26,Great help on the road!,"My hobby is creating tools for my homelab, and ShellFish has been a tremendous help—simple to use and, at times, faster than using my MacBook."
 14958809292,5,2026.40,2026-12-26,Awesome SSH Client,Works great connecting back to my Mac Studio terminal or my Ubuntu Linux Workstation while away from home. Easy to use with MacOS and iOS.
 14954858794,5,2026.40,2026-12-24,Amazing tool,This is by far the best ssh client I’ve ever used!
